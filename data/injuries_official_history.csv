@@ -6490,3 +6490,36 @@ report_et,report_utc,game_date_et,game_time_et,matchup,team,player_raw,player_no
 2026-11-27T20:45-05:00,2026-11-28T01:45+00:00,2026-11-27,21:30,LAL@SA,SA,"Fox,De'Aaron",deaaron fox,Available,-,2026-11-27_08_45PM,2
 2026-11-27T20:45-05:00,2026-11-28T01:45+00:00,2026-11-27,21:30,LAL@SA,SA,"Harper,Dylan",dylan harper,Available,-,2026-11-27_08_45PM,2
 2026-11-27T20:45-05:00,2026-11-28T01:45+00:00,2026-11-27,21:30,LAL@SA,SA,"JonesGarcia,David",david jonesgarcia,Out,GLeague-Two-Way,2026-11-27_08_45PM,2
+2026-11-28T12:30-05:00,2026-11-28T17:30+00:00,2026-11-28,20:30,PHI@HOU,HOU,"Adams,Steven",steven adams,Out,Injury/Illness-RightPatellofemoral Pain,2026-11-28_12_30PM,2
+2026-11-28T13:00-05:00,2026-11-28T18:00+00:00,2026-11-28,18:00,BKN@CHA,BKN,"Bilodeau,Tyler",tyler bilodeau,Out,GLeague-Two-Way,2026-11-28_01_00PM,2
+2026-11-28T13:00-05:00,2026-11-28T18:00+00:00,2026-11-28,18:00,BKN@CHA,BKN,"Jefferson,Joshua",joshua jefferson,Out,GLeague-OnAssignment,2026-11-28_01_00PM,2
+2026-11-28T13:00-05:00,2026-11-28T18:00+00:00,2026-11-28,18:00,BKN@CHA,BKN,"Powell,Drake",drake powell,Out,GLeague-OnAssignment,2026-11-28_01_00PM,2
+2026-11-28T13:00-05:00,2026-11-28T18:00+00:00,2026-11-28,18:00,BKN@CHA,BKN,"Traore,Nolan",nolan traore,Out,Injury/Illness-RightHamstringStrain,2026-11-28_01_00PM,2
+2026-11-28T13:00-05:00,2026-11-28T18:00+00:00,2026-11-28,18:00,BKN@CHA,BKN,"Wagner,Moritz",moritz wagner,Out,Injury/Illness-LeftKneeInjury Management,2026-11-28_01_00PM,2
+2026-11-28T13:00-05:00,2026-11-28T18:00+00:00,2026-11-28,18:00,BKN@CHA,CHA,"Allen,Grayson",grayson allen,Probable,ConcussionProtocol,2026-11-28_01_00PM,2
+2026-11-28T13:00-05:00,2026-11-28T18:00+00:00,2026-11-28,18:00,BKN@CHA,CHA,"Kalkbrenner,Ryan",ryan kalkbrenner,Available,Injury/Illness-LeftHipSoreness/ Tightness,2026-11-28_01_00PM,2
+2026-11-28T13:15-05:00,2026-11-28T18:15+00:00,2026-11-28,20:00,IND@CHI,CHI,"Giddey,Josh",josh giddey,Questionable,Injury/Illness-RightAnkleSoreness,2026-11-28_01_15PM,2
+2026-11-28T13:15-05:00,2026-11-28T18:15+00:00,2026-11-28,20:00,IND@CHI,CHI,"Swain,Dailyn",dailyn swain,Questionable,GLeague-OnAssignment,2026-11-28_01_15PM,2
+2026-11-28T14:00-05:00,2026-11-28T19:00+00:00,2026-11-28,20:00,IND@CHI,IND,"Furphy,Johnny",johnny furphy,Out,Injury/Illness-RightACLRepair/ Surgery,2026-11-28_02_00PM,2
+2026-11-28T14:00-05:00,2026-11-28T19:00+00:00,2026-11-28,20:00,IND@CHI,IND,"Haliburton,Tyrese",tyrese haliburton,Out,Injury/Illness-LeftHamstringStrain,2026-11-28_02_00PM,2
+2026-11-28T14:00-05:00,2026-11-28T19:00+00:00,2026-11-28,20:00,IND@CHI,IND,"Jackson,Quenton",quenton jackson,Out,PersonalReasons,2026-11-28_02_00PM,2
+2026-11-28T14:00-05:00,2026-11-28T19:00+00:00,2026-11-28,20:00,IND@CHI,IND,"McConnell,T.J.",tj mcconnell,Questionable,Injury/Illness-LeftHamstringInjury Management,2026-11-28_02_00PM,2
+2026-11-28T14:00-05:00,2026-11-28T19:00+00:00,2026-11-28,20:00,IND@CHI,IND,"Sheppard,Ben",ben sheppard,Out,Injury/Illness-LeftMeniscusSurgery,2026-11-28_02_00PM,2
+2026-11-28T14:00-05:00,2026-11-28T19:00+00:00,2026-11-28,20:30,PHI@HOU,PHI,"Barlow,Dominick",dominick barlow,Out,Injury/Illness-LowBackInjury,2026-11-28_02_00PM,2
+2026-11-28T14:00-05:00,2026-11-28T19:00+00:00,2026-11-28,20:30,PHI@HOU,PHI,"Brown,Jaylen",jaylen brown,Out,Management Injury/Illness-LeftHamstringInjury Management,2026-11-28_02_00PM,2
+2026-11-28T14:00-05:00,2026-11-28T19:00+00:00,2026-11-28,20:30,PHI@HOU,PHI,"Caldwell-Pope,Kentavious",kentavious caldwell pope,Questionable,Injury/Illness-LeftHandSprain,2026-11-28_02_00PM,2
+2026-11-28T14:00-05:00,2026-11-28T19:00+00:00,2026-11-28,20:30,PHI@HOU,PHI,"Embiid,Joel",joel embiid,Out,Injury/Illness-RightFootPlantar,2026-11-28_02_00PM,2
+2026-11-28T14:00-05:00,2026-11-28T19:00+00:00,2026-11-28,20:30,PHI@HOU,PHI,"Hukporti,Ariel",ariel hukporti,Out,FasciaInjuryManagement Injury/Illness-RightAchillesTendon,2026-11-28_02_00PM,2
+2026-11-28T14:00-05:00,2026-11-28T19:00+00:00,2026-11-28,20:30,PHI@HOU,PHI,"James,LeBron",lebron james,Out,Rupture/Tear Injury/Illness-LowBack/Sciatica,2026-11-28_02_00PM,2
+2026-11-28T14:00-05:00,2026-11-28T19:00+00:00,2026-11-28,20:30,PHI@HOU,PHI,"Wade,Dean",dean wade,Out,Management Injury/Illness-LeftHamstringInjury,2026-11-28_02_00PM,2
+2026-11-28T14:00-05:00,2026-11-28T19:00+00:00,2026-11-28,20:30,PHI@HOU,HOU,"Adams,Steven",steven adams,Out,Management Injury/Illness-RightPatellofemoral Pain,2026-11-28_02_00PM,2
+2026-11-28T14:30-05:00,2026-11-28T19:30+00:00,2026-11-28,20:00,OKC@MIL,MIL,"Herro,Tyler",tyler herro,Out,Injury/Illness-RightFoot,2026-11-28_02_30PM,2
+2026-11-28T14:30-05:00,2026-11-28T19:30+00:00,2026-11-28,20:00,OKC@MIL,MIL,"Jakucionis,Kasparas",kasparas jakucionis,Out,Inflammation/Soreness Injury/Illness-LeftAnkle,2026-11-28_02_30PM,2
+2026-11-28T14:30-05:00,2026-11-28T19:30+00:00,2026-11-28,20:00,OKC@MIL,MIL,"JaquezJr.,Jaime",jaime jaquez,Out,Tenosynovitis Injury/Illness-RightAnkle,2026-11-28_02_30PM,2
+2026-11-28T14:30-05:00,2026-11-28T19:30+00:00,2026-11-28,20:00,OKC@MIL,MIL,"Kuzma,Kyle",kyle kuzma,Out,Impingement Injury/Illness-LeftFoot Inflammation/Soreness,2026-11-28_02_30PM,2
+2026-11-28T14:30-05:00,2026-11-28T19:30+00:00,2026-11-28,20:00,OKC@MIL,MIL,"Markovic,Bogoljub",bogoljub markovic,Out,GLeague-OnAssignment,2026-11-28_02_30PM,2
+2026-11-28T15:00-05:00,2026-11-28T20:00+00:00,2026-11-29,15:30,MIA@CLE,CLE,"Austin,Zack",zack austin,Out,GLeague-Two-Way,2026-11-28_03_00PM,2
+2026-11-28T15:00-05:00,2026-11-28T20:00+00:00,2026-11-29,15:30,MIA@CLE,CLE,"Diop,Khalifa",khalifa diop,Out,GLeague-OnAssignment,2026-11-28_03_00PM,2
+2026-11-28T15:00-05:00,2026-11-28T20:00+00:00,2026-11-29,15:30,MIA@CLE,CLE,"Mobley,Evan",evan mobley,Out,Injury/Illness-LeftGreatToeSprain,2026-11-28_03_00PM,2
+2026-11-28T15:00-05:00,2026-11-28T20:00+00:00,2026-11-29,15:30,MIA@CLE,CLE,"Tomlin,Nae'Qwan",naeqwan tomlin,Out,Injury/Illness-LowBackStress Reaction,2026-11-28_03_00PM,2
+2026-11-28T15:00-05:00,2026-11-28T20:00+00:00,2026-11-29,15:30,MIA@CLE,CLE,"UdehJr.,Ernest",ernest udeh,Out,GLeague-Two-Way,2026-11-28_03_00PM,2
