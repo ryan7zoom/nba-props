@@ -1,12 +1,49 @@
 {
- "generated_utc": "2026-11-29T03:46Z",
- "generated": "29/11/2026 11:46 GMT+8",
+ "generated_utc": "2026-11-29T07:42Z",
+ "generated": "29/11/2026 15:42 GMT+8",
  "top_n": 5,
  "locked_by_manual_run": false,
  "days": [
   {
    "game_date": "2026-11-29",
    "value": [
+    {
+     "game_date": "2026-11-29",
+     "team": "ORL",
+     "opp": "DET",
+     "player": "Franz Wagner",
+     "athlete_id": "4566434",
+     "market": "ast",
+     "line": 7.5,
+     "side": "u",
+     "book": "fanduel",
+     "price": -108,
+     "our_p": 0.5662,
+     "raw_p": 0.7537,
+     "market_p": 0.4858,
+     "dec": 1.926,
+     "edge": 0.0904,
+     "mean": 5.81,
+     "p_play": 1.0,
+     "p_appear": 0.888,
+     "tipoff_utc": "2026-11-29T23:00Z",
+     "event_id": "401910055",
+     "blend_p": 0.5662,
+     "all_lines": [
+      [
+       7.5,
+       -108,
+       -122
+      ]
+     ],
+     "list": "value",
+     "frozen": "0",
+     "locked": false,
+     "logged_utc": "2026-11-29T07:42Z",
+     "calibration": "market blend only",
+     "level": null,
+     "market_label": "assists"
+    },
     {
      "game_date": "2026-11-29",
      "team": "LAL",
@@ -17,69 +54,143 @@
      "line": 11.5,
      "side": "o",
      "book": "fanduel",
-     "price": -118,
-     "our_p": 0.5739,
+     "price": -112,
+     "our_p": 0.5751,
      "raw_p": 0.7322,
-     "market_p": 0.5061,
-     "dec": 1.847,
-     "edge": 0.0603,
+     "market_p": 0.5077,
+     "dec": 1.893,
+     "edge": 0.0885,
      "mean": 16.3,
      "p_play": 0.766,
      "p_appear": 0.766,
      "tipoff_utc": "2026-11-29T21:00Z",
      "event_id": "401910051",
-     "blend_p": 0.5739,
+     "blend_p": 0.5751,
      "all_lines": [
       [
        11.5,
-       -112,
-       -118
+       -105,
+       -112
       ]
      ],
      "list": "value",
      "frozen": "0",
      "locked": false,
-     "logged_utc": "2026-11-29T03:46Z",
+     "logged_utc": "2026-11-29T07:42Z",
      "calibration": "market blend only",
      "level": null,
      "market_label": "P+R"
     },
     {
      "game_date": "2026-11-29",
-     "team": "LAL",
-     "opp": "MEM",
-     "player": "Jake LaRavia",
-     "athlete_id": "4592691",
-     "market": "reb",
-     "line": 3.5,
-     "side": "o",
-     "book": "fanduel",
+     "team": "LAC",
+     "opp": "GS",
+     "player": "Brandon Ingram",
+     "athlete_id": "3913176",
+     "market": "pts",
+     "line": 19.5,
+     "side": "u",
+     "book": "draftkings",
      "price": -114,
-     "our_p": 0.5537,
-     "raw_p": 0.6789,
-     "market_p": 0.5,
+     "our_p": 0.5704,
+     "raw_p": 0.7297,
+     "market_p": 0.5021,
      "dec": 1.877,
-     "edge": 0.0393,
-     "mean": 4.82,
+     "edge": 0.0707,
+     "mean": 15.63,
      "p_play": 1.0,
      "p_appear": 0.888,
-     "tipoff_utc": "2026-11-29T21:00Z",
-     "event_id": "401910051",
-     "blend_p": 0.5537,
+     "tipoff_utc": "2026-11-30T01:30Z",
+     "event_id": "401910059",
+     "blend_p": 0.5704,
      "all_lines": [
       [
-       3.5,
+       19.5,
        -114,
-       -114
+       -112
       ]
      ],
      "list": "value",
      "frozen": "0",
      "locked": false,
-     "logged_utc": "2026-11-29T03:46Z",
+     "logged_utc": "2026-11-29T07:42Z",
      "calibration": "market blend only",
      "level": null,
-     "market_label": "rebounds"
+     "market_label": "points"
+    },
+    {
+     "game_date": "2026-11-29",
+     "team": "ATL",
+     "opp": "NY",
+     "player": "Nickeil Alexander-Walker",
+     "athlete_id": "4278039",
+     "market": "pts",
+     "line": 19.5,
+     "side": "u",
+     "book": "fanduel",
+     "price": -106,
+     "our_p": 0.5504,
+     "raw_p": 0.6974,
+     "market_p": 0.4873,
+     "dec": 1.943,
+     "edge": 0.0696,
+     "mean": 16.4,
+     "p_play": 1.0,
+     "p_appear": 0.888,
+     "tipoff_utc": "2026-11-29T23:00Z",
+     "event_id": "401910056",
+     "blend_p": 0.5504,
+     "all_lines": [
+      [
+       19.5,
+       -106,
+       -118
+      ]
+     ],
+     "list": "value",
+     "frozen": "0",
+     "locked": false,
+     "logged_utc": "2026-11-29T07:42Z",
+     "calibration": "market blend only",
+     "level": null,
+     "market_label": "points"
+    },
+    {
+     "game_date": "2026-11-29",
+     "team": "DET",
+     "opp": "ORL",
+     "player": "Daniss Jenkins",
+     "athlete_id": "5107199",
+     "market": "ar",
+     "line": 11.5,
+     "side": "u",
+     "book": "fanduel",
+     "price": -132,
+     "our_p": 0.6085,
+     "raw_p": 0.7865,
+     "market_p": 0.5323,
+     "dec": 1.758,
+     "edge": 0.0695,
+     "mean": 8.89,
+     "p_play": 1.0,
+     "p_appear": 0.888,
+     "tipoff_utc": "2026-11-29T23:00Z",
+     "event_id": "401910055",
+     "blend_p": 0.6085,
+     "all_lines": [
+      [
+       11.5,
+       -132,
+       100
+      ]
+     ],
+     "list": "value",
+     "frozen": "0",
+     "locked": false,
+     "logged_utc": "2026-11-29T07:42Z",
+     "calibration": "market blend only",
+     "level": null,
+     "market_label": "A+R"
     }
    ],
    "safe": []
@@ -88,7 +199,7 @@
  "calibration": {
   "mode": "market blend only",
   "rows": 6144,
-  "fitted_at": "29/11/2026 11:46 GMT+8"
+  "fitted_at": "29/11/2026 15:42 GMT+8"
  },
  "rules": {
   "min_edge": 0.03,
