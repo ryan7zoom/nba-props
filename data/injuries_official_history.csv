@@ -6637,3 +6637,26 @@ report_et,report_utc,game_date_et,game_time_et,matchup,team,player_raw,player_no
 2026-11-29T10:45-05:00,2026-11-29T15:45+00:00,2026-11-29,15:30,MIA@CLE,CLE,"Diop,Khalifa",khalifa diop,Available,-,2026-11-29_10_45AM,2
 2026-11-29T10:45-05:00,2026-11-29T15:45+00:00,2026-11-29,15:30,MIA@CLE,CLE,"Omier,Norchad",norchad omier,Questionable,GLeague-Two-Way,2026-11-29_10_45AM,2
 2026-11-29T11:00-05:00,2026-11-29T16:00+00:00,2026-11-29,16:00,LAL@MEM,MEM,"Edey,Zach",zach edey,Out,Injury/Illness-LeftAnkleSoreness,2026-11-29_11_00AM,2
+2026-11-29T12:15-05:00,2026-11-29T17:15+00:00,2026-11-29,18:00,NO@POR,NO,"Mathurin,Bennedict",bennedict mathurin,Out,Injury/Illness-LeftPlantarFasciitis,2026-11-29_12_15PM,2
+2026-11-29T12:30-05:00,2026-11-29T17:30+00:00,2026-11-29,18:00,ATL@NY,NY,"Clarkson,Jordan",jordan clarkson,Probable,Injury/Illness-RightPlantarFasciitis,2026-11-29_12_30PM,2
+2026-11-29T12:30-05:00,2026-11-29T17:30+00:00,2026-11-29,18:00,ATL@NY,NY,"McBride,Miles",miles mcbride,Probable,Injury/Illness-LeftAthleticPubalgia,2026-11-29_12_30PM,2
+2026-11-29T12:45-05:00,2026-11-29T17:45+00:00,2026-11-29,18:00,NO@POR,POR,"Youngblood,Chris",chris youngblood,Out,Injury/Illness-RightHeelContusion/,2026-11-29_12_45PM,2
+2026-11-29T12:45-05:00,2026-11-29T17:45+00:00,2026-11-29,18:00,ORL@DET,ORL,"Banchero,Paolo",paolo banchero,Out,BoneBruise Injury/Illness-RightHighAnkle Sprain,2026-11-29_12_45PM,2
+2026-11-29T12:45-05:00,2026-11-29T17:45+00:00,2026-11-29,18:00,ORL@DET,ORL,"Black,Anthony",anthony black,Questionable,Injury/Illness-Backsoreness,2026-11-29_12_45PM,2
+2026-11-29T12:45-05:00,2026-11-29T17:45+00:00,2026-11-29,18:00,ORL@DET,ORL,"Castleton,Colin",colin castleton,Out,GLeague-Two-Way,2026-11-29_12_45PM,2
+2026-11-29T12:45-05:00,2026-11-29T17:45+00:00,2026-11-29,18:00,ORL@DET,ORL,"Isaac,Jonathan",jonathan isaac,Out,Injury/Illness-LeftKneeInjury,2026-11-29_12_45PM,2
+2026-11-29T12:45-05:00,2026-11-29T17:45+00:00,2026-11-29,18:00,ORL@DET,ORL,"Nelson,Izaiyah",izaiyah nelson,Out,Management Injury/Illness-LeftAnkleinjury,2026-11-29_12_45PM,2
+2026-11-29T12:45-05:00,2026-11-29T17:45+00:00,2026-11-29,18:00,ORL@DET,ORL,"Penda,Noah",noah penda,Out,recovery Injury/Illness-RightPartiallytorn,2026-11-29_12_45PM,2
+2026-11-29T12:45-05:00,2026-11-29T17:45+00:00,2026-11-29,18:00,ORL@DET,ORL,"PorterJr.,Kevin",kevin porter,Out,hamstring ReturntoCompetition,2026-11-29_12_45PM,2
+2026-11-29T12:45-05:00,2026-11-29T17:45+00:00,2026-11-29,18:00,ORL@DET,DET,"Cunningham,Cade",cade cunningham,Out,Reconditioning Injury/Illness-RightKnee Tendinopathy,2026-11-29_12_45PM,2
+2026-11-29T12:45-05:00,2026-11-29T17:45+00:00,2026-11-29,18:00,ORL@DET,DET,"Robinson,Duncan",duncan robinson,Out,Injury/Illness-LeftQuadricepsStrain,2026-11-29_12_45PM,2
+2026-11-29T13:45-05:00,2026-11-29T18:45+00:00,2026-11-29,15:30,MIA@CLE,CLE,"Austin,Zack",zack austin,Available,GLeague-Two-Way,2026-11-29_01_45PM,2
+2026-11-29T13:45-05:00,2026-11-29T18:45+00:00,2026-11-29,15:30,MIA@CLE,CLE,"Omier,Norchad",norchad omier,Out,GLeague-Two-Way,2026-11-29_01_45PM,2
+2026-11-29T14:45-05:00,2026-11-29T19:45+00:00,2026-11-29,16:00,BOS@SA,BOS,"Robinson,Mitchell",mitchell robinson,Out,Injury/Illness-Illness,2026-11-29_02_45PM,2
+2026-11-29T14:45-05:00,2026-11-29T19:45+00:00,2026-11-29,16:00,BOS@SA,BOS,"Williams,Amari",amari williams,Available,GLeague-Two-Way,2026-11-29_02_45PM,2
+2026-11-29T14:45-05:00,2026-11-29T19:45+00:00,2026-11-29,21:00,MIN@SAC,SAC,"LaVine,Zach",zach lavine,Out,Injury/Illness-RightKneeSoreness,2026-11-29_02_45PM,2
+2026-11-29T15:00-05:00,2026-11-29T20:00+00:00,2026-11-29,16:00,BOS@SA,SA,"Brown,Maliq",maliq brown,Out,GLeague-Two-Way,2026-11-29_03_00PM,2
+2026-11-29T15:00-05:00,2026-11-29T20:00+00:00,2026-11-29,16:00,BOS@SA,SA,"Gillespie,Ja'Kobi",jakobi gillespie,Out,GLeague-Two-Way,2026-11-29_03_00PM,2
+2026-11-29T15:00-05:00,2026-11-29T20:00+00:00,2026-11-29,16:00,BOS@SA,SA,"Johnson,Keldon",keldon johnson,Available,-,2026-11-29_03_00PM,2
+2026-11-29T15:00-05:00,2026-11-29T20:00+00:00,2026-11-29,16:00,BOS@SA,SA,"JonesGarcia,David",david jonesgarcia,Out,GLeague-Two-Way,2026-11-29_03_00PM,2
+2026-11-29T15:15-05:00,2026-11-29T20:15+00:00,2026-11-29,16:00,LAL@MEM,MEM,"Stewart,Isaiah",isaiah stewart,Available,Injury/Illness-RightHipSoreness,2026-11-29_03_15PM,2
