@@ -81,4 +81,5 @@ game_date,player,team,opp,market,line,book,price,our_p,market_p,blend_p,edge,tip
 2026-11-28,Myles Turner,MIL,OKC,pts,8.5,draftkings,-121,0.5781,0.5227,0.5781,0.0558,2026-11-29T01:00Z,1,2026-11-28T20:08Z,"[[8.5, 100, -121]]",12.71,1.0,o,value,,,market blend only,0.887
 2026-11-28,Tyrese Maxey,PHI,HOU,ar,10.5,fanduel,-108,0.5551,0.5,0.5551,0.069,2026-11-29T01:30Z,1,2026-11-28T20:08Z,"[[10.5, -108, -108]]",9.07,1.0,u,value,,,market blend only,0.887
 2026-11-28,VJ Edgecombe,PHI,HOU,pr,23.5,fanduel,-112,0.5527,0.4939,0.5527,0.0461,2026-11-29T01:30Z,1,2026-11-28T20:08Z,"[[22.5, -109, -121], [23.5, -112, -118]]",20.38,1.0,u,value,,,market blend only,0.887
-2026-11-29,Jake LaRavia,LAL,MEM,reb,3.5,fanduel,-114,0.5537,0.5,0.5537,0.0393,2026-11-29T21:00Z,0,2026-11-29T02:00Z,"[[3.5, -114, -114]]",4.83,1.0,o,value,,,market blend only,0.887
+2026-11-29,Jake LaRavia,LAL,MEM,reb,3.5,fanduel,-114,0.5537,0.5,0.5537,0.0393,2026-11-29T21:00Z,0,2026-11-29T03:46Z,"[[3.5, -114, -114]]",4.82,1.0,o,value,,,market blend only,0.888
+2026-11-29,Quentin Grimes,LAL,MEM,pr,11.5,fanduel,-118,0.5739,0.5061,0.5739,0.0603,2026-11-29T21:00Z,0,2026-11-29T03:46Z,"[[11.5, -112, -118]]",16.3,0.766,o,value,,,market blend only,0.766

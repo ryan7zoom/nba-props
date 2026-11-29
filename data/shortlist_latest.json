@@ -1,12 +1,49 @@
 {
- "generated_utc": "2026-11-29T02:00Z",
- "generated": "29/11/2026 10:00 GMT+8",
+ "generated_utc": "2026-11-29T03:46Z",
+ "generated": "29/11/2026 11:46 GMT+8",
  "top_n": 5,
  "locked_by_manual_run": false,
  "days": [
   {
    "game_date": "2026-11-29",
    "value": [
+    {
+     "game_date": "2026-11-29",
+     "team": "LAL",
+     "opp": "MEM",
+     "player": "Quentin Grimes",
+     "athlete_id": "4397014",
+     "market": "pr",
+     "line": 11.5,
+     "side": "o",
+     "book": "fanduel",
+     "price": -118,
+     "our_p": 0.5739,
+     "raw_p": 0.7322,
+     "market_p": 0.5061,
+     "dec": 1.847,
+     "edge": 0.0603,
+     "mean": 16.3,
+     "p_play": 0.766,
+     "p_appear": 0.766,
+     "tipoff_utc": "2026-11-29T21:00Z",
+     "event_id": "401910051",
+     "blend_p": 0.5739,
+     "all_lines": [
+      [
+       11.5,
+       -112,
+       -118
+      ]
+     ],
+     "list": "value",
+     "frozen": "0",
+     "locked": false,
+     "logged_utc": "2026-11-29T03:46Z",
+     "calibration": "market blend only",
+     "level": null,
+     "market_label": "P+R"
+    },
     {
      "game_date": "2026-11-29",
      "team": "LAL",
@@ -23,9 +60,9 @@
      "market_p": 0.5,
      "dec": 1.877,
      "edge": 0.0393,
-     "mean": 4.83,
+     "mean": 4.82,
      "p_play": 1.0,
-     "p_appear": 0.887,
+     "p_appear": 0.888,
      "tipoff_utc": "2026-11-29T21:00Z",
      "event_id": "401910051",
      "blend_p": 0.5537,
@@ -39,7 +76,7 @@
      "list": "value",
      "frozen": "0",
      "locked": false,
-     "logged_utc": "2026-11-29T02:00Z",
+     "logged_utc": "2026-11-29T03:46Z",
      "calibration": "market blend only",
      "level": null,
      "market_label": "rebounds"
@@ -50,8 +87,8 @@
  ],
  "calibration": {
   "mode": "market blend only",
-  "rows": 5945,
-  "fitted_at": "29/11/2026 09:59 GMT+8"
+  "rows": 6144,
+  "fitted_at": "29/11/2026 11:46 GMT+8"
  },
  "rules": {
   "min_edge": 0.03,

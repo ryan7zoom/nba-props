@@ -1,5 +1,5 @@
 {
-  "run": "29/11/2026 09:59 GMT+8",
+  "run": "29/11/2026 11:46 GMT+8",
   "ok": true,
   "errors": [],
   "warnings": [
@@ -11,8 +11,6 @@
     "ATL at NY: no player lines posted yet (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])",
     "DEN at TOR: nothing for the full market list, retrying points + PRA only",
     "DEN at TOR: no player lines posted yet (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])",
-    "NO at POR: nothing for the full market list, retrying points + PRA only",
-    "NO at POR: no player lines posted yet (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])",
     "LAC at GS: nothing for the full market list, retrying points + PRA only",
     "LAC at GS: no player lines posted yet (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])",
     "MIN at SAC: nothing for the full market list, retrying points + PRA only",
@@ -32,25 +30,27 @@
     "NO at SAC: nothing for the full market list, retrying points + PRA only",
     "NO at SAC: no player lines posted yet (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])"
   ],
-  "warning_count": 28,
-  "events_listed": 52,
+  "warning_count": 26,
+  "events_listed": 57,
   "events_upcoming": 17,
-  "games_with_lines": 3,
-  "players_with_lines": 41,
-  "book_players_unmatched": 0,
-  "unmatched_examples": [],
-  "requests_this_run": 32,
+  "games_with_lines": 4,
+  "players_with_lines": 52,
+  "book_players_unmatched": 1,
+  "unmatched_examples": [
+    "ja morant"
+  ],
+  "requests_this_run": 31,
   "games_reused_from_cache": 0,
-  "requests_left_today": 977,
+  "requests_left_today": 908,
   "daily_limit": 1000,
-  "history_rows_added": 235,
+  "history_rows_added": 306,
   "markets_priced": {
-    "pts": 41,
-    "pra": 29,
-    "reb": 39,
-    "ast": 29,
-    "pr": 39,
-    "pa": 29,
-    "ar": 29
+    "pts": 52,
+    "pra": 39,
+    "reb": 49,
+    "ast": 39,
+    "pr": 49,
+    "pa": 39,
+    "ar": 39
   }
 }

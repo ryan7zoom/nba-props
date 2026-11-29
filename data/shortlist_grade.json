@@ -1,18 +1,18 @@
 {
- "graded_utc": "2026-11-29T02:00Z",
- "bets": 78,
- "wins": 39,
- "losses": 39,
+ "graded_utc": "2026-11-29T03:46Z",
+ "bets": 81,
+ "wins": 41,
+ "losses": 40,
  "pushes": 0,
- "win_rate": 0.5,
+ "win_rate": 0.506,
  "win_rate_95ci": [
-  0.392,
-  0.608
+  0.4,
+  0.612
  ],
- "avg_decimal_price": 1.839,
- "break_even": 0.544,
- "units_won": -6.1,
- "return_per_bet": -0.078,
+ "avg_decimal_price": 1.84,
+ "break_even": 0.543,
+ "units_won": -5.29,
+ "return_per_bet": -0.065,
  "by_day": {
   "2026-11-04": {
    "w": 4,
@@ -107,32 +107,32 @@
    "l": 2
   },
   "2026-11-28": {
-   "w": 1,
-   "l": 1
+   "w": 3,
+   "l": 2
   }
  },
  "by_list": {
   "value": {
-   "w": 39,
-   "l": 39,
-   "units": -6.1
+   "w": 41,
+   "l": 40,
+   "units": -5.29
   }
  },
  "by_side": {
   "o": {
    "w": 3,
-   "l": 1,
-   "units": 1.6
+   "l": 2,
+   "units": 0.6
   },
   "u": {
-   "w": 36,
+   "w": 38,
    "l": 38,
-   "units": -7.71
+   "units": -5.89
   }
  },
  "every_main_line_under_baseline": {
-  "bets": 5945,
-  "win_rate": 0.521
+  "bets": 6144,
+  "win_rate": 0.523
  },
  "bets_needed_note": "A 95% interval is about +/-6 points at 60 bets and +/-3 points at 250. Judge on 250+ bets, not 60.",
  "verdict": "undecided: the interval still covers break-even, keep logging"
