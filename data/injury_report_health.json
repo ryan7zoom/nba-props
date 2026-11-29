@@ -1,14 +1,14 @@
 {
-  "run_at": "29/11/2026 16:10 UTC",
+  "run_at": "29/11/2026 16:19 UTC",
   "mode": "fetch",
   "ok": true,
   "days": "27/11/2026 to 29/11/2026",
-  "slots_probed": 34,
-  "reports_found": 34,
+  "slots_probed": 1,
+  "reports_found": 1,
   "probe_errors": 0,
   "warnings": [],
   "errors": [],
-  "latest_report_et": "29/11/2026 11:00 ET",
+  "latest_report_et": "29/11/2026 11:15 ET",
   "latest_rows": 97,
-  "latest_report_age_hours": 0.2
+  "latest_report_age_hours": 0.1
 }
