@@ -1,5 +1,5 @@
 {
-  "run": "30/11/2026 22:06 GMT+8",
+  "run": "01/12/2026 03:01 GMT+8",
   "games_with_lines": 7,
   "warnings": [
     "WSH at CHA: no team total lines (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys []); using game total and spread",
@@ -26,9 +26,10 @@
     "LAL at NO: no game lines (spread/total/moneyline) in the answer (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])",
     "NY at MIL: no game lines (spread/total/moneyline) in the answer (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])",
     "TOR at SA: no game lines (spread/total/moneyline) in the answer (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])",
-    "SAC at PHX: no game lines (spread/total/moneyline) in the answer (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])"
+    "SAC at PHX: no game lines (spread/total/moneyline) in the answer (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])",
+    "MIN at LAC: no game lines (spread/total/moneyline) in the answer (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])"
   ],
-  "requests": 51,
+  "requests": 53,
   "raw_totals_sample": [
     {
       "game": "WSH at CHA",
@@ -39,7 +40,7 @@
           null,
           "Over",
           213.5,
-          -107
+          -113
         ],
         [
           "draftkings",
@@ -47,7 +48,7 @@
           null,
           "Under",
           213.5,
-          -113
+          -107
         ],
         [
           "draftkings",
@@ -55,7 +56,7 @@
           null,
           "Over",
           100.5,
-          -377
+          -373
         ],
         [
           "draftkings",
@@ -63,7 +64,7 @@
           null,
           "Under",
           100.5,
-          281
+          278
         ],
         [
           "draftkings",
@@ -71,7 +72,7 @@
           null,
           "Over",
           100.5,
-          -222
+          -230
         ],
         [
           "draftkings",
@@ -79,7 +80,7 @@
           null,
           "Under",
           100.5,
-          174
+          181
         ],
         [
           "draftkings",
@@ -87,7 +88,7 @@
           null,
           "Over",
           101.5,
-          -319
+          -318
         ],
         [
           "draftkings",
@@ -95,7 +96,7 @@
           null,
           "Under",
           101.5,
-          243
+          242
         ],
         [
           "draftkings",
@@ -103,7 +104,7 @@
           null,
           "Over",
           101.5,
-          -189
+          -198
         ],
         [
           "draftkings",
@@ -111,7 +112,7 @@
           null,
           "Under",
           101.5,
-          150
+          157
         ],
         [
           "draftkings",
@@ -119,7 +120,7 @@
           null,
           "Over",
           102.5,
-          -271
+          -270
         ],
         [
           "draftkings",
@@ -127,7 +128,7 @@
           null,
           "Under",
           102.5,
-          210
+          209
         ],
         [
           "draftkings",
@@ -135,7 +136,7 @@
           null,
           "Over",
           102.5,
-          -164
+          -170
         ],
         [
           "draftkings",
@@ -143,7 +144,7 @@
           null,
           "Under",
           102.5,
-          131
+          136
         ]
       ]
     },
@@ -156,7 +157,7 @@
           null,
           "Over",
           100.5,
-          -350
+          -349
         ],
         [
           "draftkings",
@@ -164,7 +165,7 @@
           null,
           "Under",
           100.5,
-          264
+          262
         ],
         [
           "draftkings",
@@ -172,7 +173,7 @@
           null,
           "Over",
           100.5,
-          -455
+          -499
         ],
         [
           "draftkings",
@@ -180,7 +181,7 @@
           null,
           "Under",
           100.5,
-          329
+          355
         ],
         [
           "draftkings",
@@ -188,7 +189,7 @@
           null,
           "Over",
           101.5,
-          -301
+          -299
         ],
         [
           "draftkings",
@@ -196,7 +197,7 @@
           null,
           "Under",
           101.5,
-          231
+          229
         ],
         [
           "draftkings",
@@ -204,7 +205,7 @@
           null,
           "Over",
           101.5,
-          -389
+          -426
         ],
         [
           "draftkings",
@@ -212,7 +213,7 @@
           null,
           "Under",
           101.5,
-          288
+          311
         ],
         [
           "draftkings",
@@ -220,7 +221,7 @@
           null,
           "Over",
           102.5,
-          -259
+          -255
         ],
         [
           "draftkings",
@@ -228,7 +229,7 @@
           null,
           "Under",
           102.5,
-          201
+          198
         ],
         [
           "draftkings",
@@ -236,7 +237,7 @@
           null,
           "Over",
           102.5,
-          -334
+          -361
         ],
         [
           "draftkings",
@@ -244,7 +245,7 @@
           null,
           "Under",
           102.5,
-          253
+          270
         ],
         [
           "draftkings",
@@ -252,7 +253,7 @@
           null,
           "Over",
           103.5,
-          -222
+          -218
         ],
         [
           "draftkings",
@@ -260,7 +261,7 @@
           null,
           "Under",
           103.5,
-          175
+          172
         ]
       ]
     }

@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-11-30T14:06Z",
- "generated": "30/11/2026 22:06 GMT+8",
+ "generated_utc": "2026-11-30T19:01Z",
+ "generated": "01/12/2026 03:01 GMT+8",
  "top_n": 5,
  "locked_by_manual_run": true,
  "days": [
@@ -9,63 +9,20 @@
    "value": [
     {
      "game_date": "2026-11-30",
-     "team": "BOS",
-     "opp": "DAL",
-     "player": "Jayson Tatum",
-     "athlete_id": "4065648",
-     "market": "pts",
-     "line": 27.5,
-     "side": "u",
-     "book": "draftkings",
-     "price": -114,
-     "our_p": 0.5549,
-     "raw_p": 0.6768,
-     "market_p": 0.5087,
-     "dec": 1.877,
-     "edge": 0.0417,
-     "mean": 23.98,
-     "p_play": 1.0,
-     "p_appear": 0.89,
-     "tipoff_utc": "2026-12-01T01:00Z",
-     "event_id": "401910065",
-     "blend_p": 0.5549,
-     "all_lines": [
-      [
-       27.5,
-       -114,
-       -106
-      ]
-     ],
-     "list": "value",
-     "frozen": "1",
-     "locked": true,
-     "logged_utc": "2026-11-30T14:06Z",
-     "calibration": "market blend only",
-     "level": null,
-     "market_label": "points"
-    },
-    {
-     "game_date": "2026-11-30",
+     "player": "Jaime Jaquez Jr.",
      "team": "MIL",
      "opp": "SA",
-     "player": "Jaime Jaquez Jr.",
-     "athlete_id": "4432848",
      "market": "ast",
      "line": 2.5,
-     "side": "o",
      "book": "fanduel",
      "price": -118,
      "our_p": 0.5592,
-     "raw_p": 0.7048,
      "market_p": 0.504,
-     "dec": 1.847,
-     "edge": 0.0331,
-     "mean": 3.82,
-     "p_play": 1.0,
-     "p_appear": 0.89,
-     "tipoff_utc": "2026-12-01T01:00Z",
-     "event_id": "401910066",
      "blend_p": 0.5592,
+     "edge": 0.0331,
+     "tipoff_utc": "2026-12-01T01:00Z",
+     "frozen": "1",
+     "logged_utc": "2026-11-30T14:06Z",
      "all_lines": [
       [
        2.5,
@@ -73,13 +30,50 @@
        -118
       ]
      ],
+     "mean": 3.82,
+     "p_play": 1.0,
+     "side": "o",
      "list": "value",
-     "frozen": "1",
-     "locked": true,
-     "logged_utc": "2026-11-30T14:06Z",
-     "calibration": "market blend only",
      "level": null,
+     "source": "",
+     "calibration": "market blend only",
+     "p_appear": 0.89,
+     "locked": true,
      "market_label": "assists"
+    },
+    {
+     "game_date": "2026-11-30",
+     "player": "Jayson Tatum",
+     "team": "BOS",
+     "opp": "DAL",
+     "market": "pts",
+     "line": 27.5,
+     "book": "draftkings",
+     "price": -114,
+     "our_p": 0.5549,
+     "market_p": 0.5087,
+     "blend_p": 0.5549,
+     "edge": 0.0417,
+     "tipoff_utc": "2026-12-01T01:00Z",
+     "frozen": "1",
+     "logged_utc": "2026-11-30T14:06Z",
+     "all_lines": [
+      [
+       27.5,
+       -114,
+       -106
+      ]
+     ],
+     "mean": 23.98,
+     "p_play": 1.0,
+     "side": "u",
+     "list": "value",
+     "level": null,
+     "source": "",
+     "calibration": "market blend only",
+     "p_appear": 0.89,
+     "locked": true,
+     "market_label": "points"
     }
    ],
    "safe": []
@@ -88,7 +82,7 @@
  "calibration": {
   "mode": "market blend only",
   "rows": 6885,
-  "fitted_at": "30/11/2026 22:06 GMT+8"
+  "fitted_at": "01/12/2026 03:01 GMT+8"
  },
  "rules": {
   "min_edge": 0.03,
