@@ -7,8 +7,8 @@
     ],
     "c": [
       0.9913,
-      0.9913,
-      1.012
+      0.9914,
+      1.0119
     ],
     "phi": [
       2.5,
@@ -35,11 +35,11 @@
     },
     "pts_zero_share": {
       "best_share": 0.01,
-      "loglik_gain": 174.0,
+      "loglik_gain": 173.8,
       "kept": true
     }
   },
-  "fit_rows": 34190,
+  "fit_rows": 34209,
   "fitted_through": "29/11/2026",
-  "fitted_at": "30/11/2026 12:16 GMT+8"
+  "fitted_at": "30/11/2026 16:43 GMT+8"
 }
