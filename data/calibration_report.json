@@ -1,32 +1,32 @@
 {
-  "fitted_at": "30/11/2026 04:35 GMT+8",
-  "rows": 6144,
+  "fitted_at": "30/11/2026 10:40 GMT+8",
+  "rows": 6746,
   "skipped_integer_lines": 0,
-  "skipped_no_result": 1103,
+  "skipped_no_result": 501,
   "holdout": {
     "split_date": "2026-11-18",
     "train_rows": 3070,
-    "test_rows": 3074,
+    "test_rows": 3676,
     "scores": {
       "raw model": {
-        "logloss": 0.6935,
-        "brier": 0.25007,
-        "rows": 3074
+        "logloss": 0.69313,
+        "brier": 0.24988,
+        "rows": 3676
       },
       "market blend only": {
-        "logloss": 0.6884,
-        "brier": 0.24765,
-        "rows": 3074
+        "logloss": 0.68801,
+        "brier": 0.24746,
+        "rows": 3676
       },
       "recalibrated": {
-        "logloss": 0.68991,
-        "brier": 0.24839,
-        "rows": 3074
+        "logloss": 0.69012,
+        "brier": 0.2485,
+        "rows": 3676
       },
       "recalibrated + market blend": {
-        "logloss": 0.68872,
-        "brier": 0.2478,
-        "rows": 3074
+        "logloss": 0.68856,
+        "brier": 0.24772,
+        "rows": 3676
       }
     },
     "chosen": "market blend only",
@@ -34,7 +34,7 @@
   },
   "calibration": {
     "mode": "market blend only",
-    "rows": 6144,
+    "rows": 6746,
     "global": {
       "knots": [],
       "w": 0.3
@@ -43,13 +43,13 @@
       "pts": {
         "knots": [],
         "w": 0.3,
-        "rows": 2596,
+        "rows": 2692,
         "reliability": []
       },
       "pra": {
         "knots": [],
         "w": 0.3,
-        "rows": 2105,
+        "rows": 2186,
         "reliability": []
       }
     }

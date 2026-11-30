@@ -1,179 +1,179 @@
 {
-  "graded_at": "30/11/2026 04:35 GMT+8",
+  "graded_at": "30/11/2026 10:40 GMT+8",
   "rows_in_history": null,
-  "player_market_days": 6144,
-  "lines_graded": 6144,
-  "game_days": 28,
+  "player_market_days": 6746,
+  "lines_graded": 6746,
+  "game_days": 29,
   "enough_data": true,
   "skipped_integer_lines": 0,
-  "skipped_no_result": 1103,
-  "over_win_rate": 0.478,
+  "skipped_no_result": 501,
+  "over_win_rate": 0.48,
   "accuracy": {
-    "brier_ours": 0.2518,
-    "brier_market": 0.2487,
-    "brier_best_blend": 0.2481,
-    "logloss_ours": 0.6971,
-    "logloss_market": 0.6906,
-    "logloss_best_blend": 0.6893,
+    "brier_ours": 0.2515,
+    "brier_market": 0.2486,
+    "brier_best_blend": 0.2479,
+    "logloss_ours": 0.6966,
+    "logloss_market": 0.6903,
+    "logloss_best_blend": 0.689,
     "best_weight_on_our_model": 0.3,
     "note": "lower is better. weight 0 = trust the market only, 1 = trust our model only. One row per player-game, at the closing line."
   },
   "bets_by_raw_edge": {
     "raw edge above 0%": {
       "all": {
-        "bets": 4230,
-        "win_rate": 0.525,
-        "return_per_unit": -0.015
+        "bets": 4581,
+        "win_rate": 0.526,
+        "return_per_unit": -0.013
       },
       "overs only": {
-        "bets": 1192,
-        "win_rate": 0.502,
-        "return_per_unit": -0.056
+        "bets": 1337,
+        "win_rate": 0.506,
+        "return_per_unit": -0.048
       },
       "unders only": {
-        "bets": 3038,
-        "win_rate": 0.534,
-        "return_per_unit": 0.001
+        "bets": 3244,
+        "win_rate": 0.535,
+        "return_per_unit": 0.002
       }
     },
     "raw edge above 5%": {
       "all": {
-        "bets": 2947,
-        "win_rate": 0.53,
-        "return_per_unit": -0.004
+        "bets": 3173,
+        "win_rate": 0.532,
+        "return_per_unit": -0.0
       },
       "overs only": {
-        "bets": 725,
-        "win_rate": 0.497,
-        "return_per_unit": -0.063
+        "bets": 817,
+        "win_rate": 0.504,
+        "return_per_unit": -0.046
       },
       "unders only": {
-        "bets": 2222,
+        "bets": 2356,
         "win_rate": 0.541,
-        "return_per_unit": 0.015
+        "return_per_unit": 0.016
       }
     },
     "raw edge above 10%": {
       "all": {
-        "bets": 1905,
-        "win_rate": 0.533,
-        "return_per_unit": 0.005
+        "bets": 2035,
+        "win_rate": 0.53,
+        "return_per_unit": -0.001
       },
       "overs only": {
-        "bets": 376,
-        "win_rate": 0.521,
-        "return_per_unit": -0.011
+        "bets": 425,
+        "win_rate": 0.511,
+        "return_per_unit": -0.029
       },
       "unders only": {
-        "bets": 1529,
-        "win_rate": 0.536,
-        "return_per_unit": 0.009
+        "bets": 1610,
+        "win_rate": 0.535,
+        "return_per_unit": 0.006
       }
     },
     "raw edge above 20%": {
       "all": {
-        "bets": 640,
-        "win_rate": 0.541,
-        "return_per_unit": 0.025
+        "bets": 679,
+        "win_rate": 0.538,
+        "return_per_unit": 0.019
       },
       "overs only": {
-        "bets": 99,
-        "win_rate": 0.485,
-        "return_per_unit": -0.077
+        "bets": 115,
+        "win_rate": 0.478,
+        "return_per_unit": -0.086
       },
       "unders only": {
-        "bets": 541,
-        "win_rate": 0.551,
-        "return_per_unit": 0.043
+        "bets": 564,
+        "win_rate": 0.55,
+        "return_per_unit": 0.041
       }
     }
   },
   "bets_by_blended_edge": {
     "blended edge above 3% (weight 0.3)": {
-      "bets": 336,
-      "win_rate": 0.548,
-      "return_per_unit": 0.033
+      "bets": 364,
+      "win_rate": 0.538,
+      "return_per_unit": 0.016
     }
   },
   "unders_by_under_price": {
     "under price -200 to -140": {
-      "under won": 0.621,
-      "break_even": 0.611,
-      "bets": 161
+      "under won": 0.607,
+      "break_even": 0.613,
+      "bets": 219
     },
     "under price -140 to -120": {
-      "under won": 0.538,
-      "break_even": 0.561,
-      "bets": 1852
+      "under won": 0.539,
+      "break_even": 0.562,
+      "bets": 2011
     },
     "under price -120 to -110": {
-      "under won": 0.535,
+      "under won": 0.532,
       "break_even": 0.535,
-      "bets": 1962
+      "bets": 2128
     },
     "under price -110 to -101": {
-      "under won": 0.499,
+      "under won": 0.495,
       "break_even": 0.514,
-      "bets": 1644
+      "bets": 1776
     },
     "under price -100 to 300": {
-      "under won": 0.451,
-      "break_even": 0.483,
-      "bets": 512
+      "under won": 0.45,
+      "break_even": 0.482,
+      "bets": 596
     }
   },
   "every_main_line_over": {
-    "bets": 6144,
-    "win_rate": 0.478,
-    "return_per_unit": -0.104
+    "bets": 6746,
+    "win_rate": 0.48,
+    "return_per_unit": -0.1
   },
   "every_main_line_under": {
-    "bets": 6144,
-    "win_rate": 0.522,
-    "return_per_unit": -0.025
+    "bets": 6746,
+    "win_rate": 0.52,
+    "return_per_unit": -0.029
   },
   "by_market": {
     "pts": {
-      "rows": 2596,
-      "brier_ours": 0.2533,
+      "rows": 2692,
+      "brier_ours": 0.2534,
       "brier_market": 0.2491,
-      "over_rate": 0.472
+      "over_rate": 0.473
     },
     "reb": {
-      "rows": 310,
-      "brier_ours": 0.242,
-      "brier_market": 0.2421,
-      "over_rate": 0.49
+      "rows": 402,
+      "brier_ours": 0.2408,
+      "brier_market": 0.242,
+      "over_rate": 0.485
     },
     "ast": {
-      "rows": 270,
-      "brier_ours": 0.2408,
-      "brier_market": 0.2397,
-      "over_rate": 0.489
+      "rows": 347,
+      "brier_ours": 0.2388,
+      "brier_market": 0.2383,
+      "over_rate": 0.507
     },
     "pr": {
-      "rows": 311,
-      "brier_ours": 0.2508,
-      "brier_market": 0.2482,
-      "over_rate": 0.498
+      "rows": 405,
+      "brier_ours": 0.2518,
+      "brier_market": 0.2481,
+      "over_rate": 0.496
     },
     "pa": {
-      "rows": 277,
-      "brier_ours": 0.2466,
-      "brier_market": 0.2486,
-      "over_rate": 0.487
+      "rows": 358,
+      "brier_ours": 0.2495,
+      "brier_market": 0.2488,
+      "over_rate": 0.483
     },
     "ar": {
-      "rows": 275,
-      "brier_ours": 0.2472,
-      "brier_market": 0.2509,
-      "over_rate": 0.487
+      "rows": 356,
+      "brier_ours": 0.2483,
+      "brier_market": 0.2527,
+      "over_rate": 0.494
     },
     "pra": {
-      "rows": 2105,
-      "brier_ours": 0.2543,
-      "brier_market": 0.2502,
-      "over_rate": 0.477
+      "rows": 2186,
+      "brier_ours": 0.2541,
+      "brier_market": 0.2501,
+      "over_rate": 0.478
     }
   }
 }
