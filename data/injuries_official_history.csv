@@ -6730,3 +6730,28 @@ report_et,report_utc,game_date_et,game_time_et,matchup,team,player_raw,player_no
 2026-11-30T14:00-05:00,2026-11-30T19:00+00:00,2026-11-30,19:30,LAL@HOU,LAL,"James,Bronny",bronny james,Out,GLeague-OnAssignment,2026-11-30_02_00PM,2
 2026-11-30T14:00-05:00,2026-11-30T19:00+00:00,2026-11-30,19:30,LAL@HOU,HOU,"Adams,Steven",steven adams,Available,Injury/Illness-RightPatellofemoral Pain,2026-11-30_02_00PM,2
 2026-11-30T14:00-05:00,2026-11-30T19:00+00:00,2026-11-30,19:30,LAL@HOU,HOU,"Crawford,Isaiah",isaiah crawford,Out,Injury/Illness-LeftKnee Hyperextension,2026-11-30_02_00PM,2
+2026-11-30T14:15-05:00,2026-11-30T19:15+00:00,2026-11-30,20:00,SA@MIL,SA,"Harper,Dylan",dylan harper,Out,Injury/Illness-LeftHipExternal RotatorManagement,2026-11-30_02_15PM,2
+2026-11-30T14:15-05:00,2026-11-30T19:15+00:00,2026-11-30,20:00,SA@MIL,SA,"Harris,Tobias",tobias harris,Out,Injury/Illness-LeftCalfStrain,2026-11-30_02_15PM,2
+2026-11-30T14:15-05:00,2026-11-30T19:15+00:00,2026-11-30,20:00,SA@MIL,SA,"Johnson,Keldon",keldon johnson,Questionable,Injury/Illness-LeftKneeSoreness,2026-11-30_02_15PM,2
+2026-11-30T14:15-05:00,2026-11-30T19:15+00:00,2026-11-30,20:00,SA@MIL,SA,"Quaintance,Jayden",jayden quaintance,Out,Injury/Illness-RightKneeSurgery,2026-11-30_02_15PM,2
+2026-11-30T14:15-05:00,2026-11-30T19:15+00:00,2026-11-30,20:00,SA@MIL,SA,"Wembanyama,Victor",victor wembanyama,Out,Injury/Illness-LowBack,2026-11-30_02_15PM,2
+2026-11-30T14:15-05:00,2026-11-30T19:15+00:00,2026-11-30,20:00,SA@MIL,MIL,"Jakucionis,Kasparas",kasparas jakucionis,Out,Management Injury/Illness-LeftAnkle,2026-11-30_02_15PM,2
+2026-11-30T14:15-05:00,2026-11-30T19:15+00:00,2026-11-30,20:00,SA@MIL,MIL,"JaquezJr.,Jaime",jaime jaquez,Questionable,Tenosynovitis Injury/Illness-RightAnkle Impingement,2026-11-30_02_15PM,2
+2026-11-30T14:15-05:00,2026-11-30T19:15+00:00,2026-11-30,20:00,SA@MIL,MIL,"Jones,Kam",kam jones,Out,GLeague-Two-Way,2026-11-30_02_15PM,2
+2026-11-30T14:15-05:00,2026-11-30T19:15+00:00,2026-11-30,20:00,SA@MIL,MIL,"Markovic,Bogoljub",bogoljub markovic,Out,GLeague-OnAssignment,2026-11-30_02_15PM,2
+2026-11-30T14:15-05:00,2026-11-30T19:15+00:00,2026-11-30,20:00,SA@MIL,MIL,"Ryan,Cormac",cormac ryan,Out,GLeague-Two-Way,2026-11-30_02_15PM,2
+2026-11-30T14:15-05:00,2026-11-30T19:15+00:00,2026-11-30,20:00,SA@MIL,MIL,"Turner,Myles",myles turner,Out,Injury/Illness-RightMCLSprain,2026-11-30_02_15PM,2
+2026-11-30T14:30-05:00,2026-11-30T19:30+00:00,2026-11-30,20:00,BOS@DAL,BOS,"Carter,Devin",devin carter,Out,GLeague-Two-Way,2026-11-30_02_30PM,2
+2026-11-30T14:30-05:00,2026-11-30T19:30+00:00,2026-11-30,20:00,BOS@DAL,BOS,"George,Paul",paul george,Out,Rest,2026-11-30_02_30PM,2
+2026-11-30T14:30-05:00,2026-11-30T19:30+00:00,2026-11-30,20:00,BOS@DAL,BOS,"Mitchell,Dillon",dillon mitchell,Out,GLeague-Two-Way,2026-11-30_02_30PM,2
+2026-11-30T14:30-05:00,2026-11-30T19:30+00:00,2026-11-30,20:00,BOS@DAL,BOS,"Robinson,Mitchell",mitchell robinson,Questionable,Injury/Illness-Illness,2026-11-30_02_30PM,2
+2026-11-30T14:30-05:00,2026-11-30T19:30+00:00,2026-11-30,20:00,SA@MIL,SA,"Harper,Dylan",dylan harper,Out,Injury/Illness-LeftHipExternal RotatorInjuryManagement,2026-11-30_02_30PM,2
+2026-11-30T14:30-05:00,2026-11-30T19:30+00:00,2026-11-30,20:00,SA@MIL,SA,"Wembanyama,Victor",victor wembanyama,Out,Injury/Illness-LowBackInjury,2026-11-30_02_30PM,2
+2026-11-30T15:15-05:00,2026-11-30T20:15+00:00,2026-11-30,22:00,NO@SAC,NO,"Dia,Malik",malik dia,Out,GLeague-Two-Way,2026-11-30_03_15PM,2
+2026-11-30T15:15-05:00,2026-11-30T20:15+00:00,2026-11-30,22:00,NO@SAC,NO,"Jones,Herbert",herbert jones,Out,Injury/Illness-RightKneeTendinitis,2026-11-30_03_15PM,2
+2026-11-30T15:15-05:00,2026-11-30T20:15+00:00,2026-11-30,22:00,NO@SAC,NO,"Mathurin,Bennedict",bennedict mathurin,Probable,Injury/Illness-LeftPlantarFasciitis,2026-11-30_03_15PM,2
+2026-11-30T15:15-05:00,2026-11-30T20:15+00:00,2026-11-30,22:00,NO@SAC,NO,"Missi,Yves",yves missi,Out,Injury/Illness-LeftKneeSoreness,2026-11-30_03_15PM,2
+2026-11-30T15:15-05:00,2026-11-30T20:15+00:00,2026-11-30,22:00,NO@SAC,NO,"MurphyIII,Trey",trey murphy,Out,Injury/Illness-BilateralPatellar Tendinopathy,2026-11-30_03_15PM,2
+2026-11-30T15:15-05:00,2026-11-30T20:15+00:00,2026-11-30,22:00,NO@SAC,NO,"Murray,Dejounte",dejounte murray,Out,Injury/Illness-LeftAnkleSprain,2026-11-30_03_15PM,2
+2026-11-30T15:15-05:00,2026-11-30T20:15+00:00,2026-11-30,22:00,NO@SAC,NO,"PierreJr.,Jaron",jaron pierre,Probable,GLeague-Two-Way,2026-11-30_03_15PM,2
+2026-11-30T15:15-05:00,2026-11-30T20:15+00:00,2026-11-30,22:00,NO@SAC,NO,"Reese,Julian",julian reese,Out,GLeague-Two-Way,2026-11-30_03_15PM,2
