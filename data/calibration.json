@@ -1,7 +1,7 @@
 {
   "mode": "market blend only",
-  "fitted_at": "30/11/2026 10:40 GMT+8",
-  "rows": 6746,
+  "fitted_at": "30/11/2026 12:17 GMT+8",
+  "rows": 6817,
   "game_days": 29,
   "global": {
     "knots": [],
@@ -11,13 +11,13 @@
     "pts": {
       "knots": [],
       "w": 0.3,
-      "rows": 2692,
+      "rows": 2705,
       "reliability": []
     },
     "pra": {
       "knots": [],
       "w": 0.3,
-      "rows": 2186,
+      "rows": 2194,
       "reliability": []
     }
   },

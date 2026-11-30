@@ -86,3 +86,4 @@ game_date,player,team,opp,market,line,book,price,our_p,market_p,blend_p,edge,tip
 2026-11-29,Franz Wagner,ORL,DET,ast,7.5,fanduel,-108,0.5665,0.4858,0.5665,0.0909,2026-11-29T23:00Z,1,2026-11-29T16:11Z,"[[7.5, -108, -122]]",5.82,1.0,u,value,,,market blend only,0.888
 2026-11-29,Jake LaRavia,LAL,MEM,pra,11.5,draftkings,-107,0.5524,0.4838,0.5524,0.0686,2026-11-29T21:00Z,1,2026-11-29T16:11Z,"[[11.5, -123, -107]]",15.26,1.0,o,value,,,market blend only,0.888
 2026-11-29,Quentin Grimes,LAL,MEM,pr,11.5,fanduel,-112,0.5743,0.5077,0.5743,0.087,2026-11-29T21:00Z,1,2026-11-29T16:11Z,"[[11.5, -105, -112]]",16.29,0.767,o,value,,,market blend only,0.767
+2026-11-30,Egor Demin,BKN,OKC,pts,11.5,draftkings,-122,0.5699,0.5176,0.5699,0.0371,2026-12-01T00:30Z,0,2026-11-30T04:17Z,"[[11.5, -122, -105]]",9.32,1.0,u,value,,,market blend only,0.89

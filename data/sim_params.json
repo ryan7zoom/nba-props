@@ -6,9 +6,9 @@
       0.0
     ],
     "c": [
-      0.9914,
       0.9913,
-      1.0118
+      0.9913,
+      1.012
     ],
     "phi": [
       2.5,
@@ -30,16 +30,16 @@
     },
     "ast_coupling": {
       "best_exponent": 0.04,
-      "deviance_gain": 0.00028,
+      "deviance_gain": 0.00029,
       "kept": false
     },
     "pts_zero_share": {
       "best_share": 0.01,
-      "loglik_gain": 174.3,
+      "loglik_gain": 174.0,
       "kept": true
     }
   },
-  "fit_rows": 34169,
+  "fit_rows": 34190,
   "fitted_through": "29/11/2026",
-  "fitted_at": "30/11/2026 10:40 GMT+8"
+  "fitted_at": "30/11/2026 12:16 GMT+8"
 }

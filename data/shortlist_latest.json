@@ -1,13 +1,57 @@
 {
- "generated_utc": "2026-11-30T02:40Z",
- "generated": "30/11/2026 10:40 GMT+8",
+ "generated_utc": "2026-11-30T04:17Z",
+ "generated": "30/11/2026 12:17 GMT+8",
  "top_n": 5,
  "locked_by_manual_run": false,
- "days": [],
+ "days": [
+  {
+   "game_date": "2026-11-30",
+   "value": [
+    {
+     "game_date": "2026-11-30",
+     "team": "BKN",
+     "opp": "OKC",
+     "player": "Egor Demin",
+     "athlete_id": "5175643",
+     "market": "pts",
+     "line": 11.5,
+     "side": "u",
+     "book": "draftkings",
+     "price": -122,
+     "our_p": 0.5699,
+     "raw_p": 0.6921,
+     "market_p": 0.5176,
+     "dec": 1.82,
+     "edge": 0.0371,
+     "mean": 9.32,
+     "p_play": 1.0,
+     "p_appear": 0.89,
+     "tipoff_utc": "2026-12-01T00:30Z",
+     "event_id": "401910063",
+     "blend_p": 0.5699,
+     "all_lines": [
+      [
+       11.5,
+       -122,
+       -105
+      ]
+     ],
+     "list": "value",
+     "frozen": "0",
+     "locked": false,
+     "logged_utc": "2026-11-30T04:17Z",
+     "calibration": "market blend only",
+     "level": null,
+     "market_label": "points"
+    }
+   ],
+   "safe": []
+  }
+ ],
  "calibration": {
   "mode": "market blend only",
-  "rows": 6746,
-  "fitted_at": "30/11/2026 10:40 GMT+8"
+  "rows": 6817,
+  "fitted_at": "30/11/2026 12:17 GMT+8"
  },
  "rules": {
   "min_edge": 0.03,
