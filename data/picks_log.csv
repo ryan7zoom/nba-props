@@ -89,3 +89,8 @@ game_date,player,team,opp,market,line,book,price,our_p,market_p,blend_p,edge,tip
 2026-11-30,De'Aaron Fox,SA,MIL,pts,12.5,fanduel,-108,0.5517,0.4858,0.5517,0.0625,2026-12-01T01:00Z,1,2026-11-30T20:20Z,"[[12.5, -122, -108]]",17.75,1.0,o,value,,,market blend only,0.89
 2026-11-30,Jaime Jaquez Jr.,MIL,SA,ast,2.5,fanduel,-118,0.5592,0.504,0.5592,0.0331,2026-12-01T01:00Z,1,2026-11-30T14:06Z,"[[2.5, -114, -118]]",3.82,1.0,o,value,,,market blend only,0.89
 2026-11-30,Jayson Tatum,BOS,DAL,pts,27.5,draftkings,-114,0.5549,0.5087,0.5549,0.0417,2026-12-01T01:00Z,1,2026-11-30T14:06Z,"[[27.5, -114, -106]]",23.98,1.0,u,value,,,market blend only,0.89
+2026-12-01,Brandon Ingram,LAC,PHX,pra,27.5,draftkings,-110,0.5513,0.4958,0.5513,0.0525,2026-12-02T02:00Z,0,2026-12-01T09:54Z,"[[27.5, -110, -114]]",23.71,1.0,u,value,,,market blend only,0.891
+2026-12-01,Ivica Zubac,IND,CLE,pra,27.5,draftkings,-106,0.5548,0.5,0.5548,0.0783,2026-12-02T00:00Z,0,2026-12-01T09:54Z,"[[27.5, -106, -106]]",23.45,1.0,u,value,,,market blend only,0.891
+2026-12-01,Keyonte George,UTAH,GS,ast,5.5,fanduel,-118,0.5735,0.5378,0.5735,0.0595,2026-12-02T03:00Z,0,2026-12-01T09:54Z,"[[5.5, 115, -118]]",6.98,1.0,o,value,,,market blend only,0.891
+2026-12-01,Reed Sheppard,HOU,TOR,pa,15.5,fanduel,-108,0.5893,0.507,0.5893,0.1349,2026-12-02T01:30Z,0,2026-12-01T09:54Z,"[[15.5, -108, -102]]",10.32,1.0,u,value,,,market blend only,0.818
+2026-12-01,Tari Eason,HOU,TOR,pr,17.5,draftkings,-106,0.5638,0.4873,0.5638,0.0956,2026-12-02T01:30Z,0,2026-12-01T09:54Z,"[[17.5, -106, -118]]",12.9,1.0,u,value,,,market blend only,0.891

@@ -1,13 +1,205 @@
 {
- "generated_utc": "2026-12-01T02:11Z",
- "generated": "01/12/2026 10:11 GMT+8",
+ "generated_utc": "2026-12-01T09:54Z",
+ "generated": "01/12/2026 17:54 GMT+8",
  "top_n": 5,
  "locked_by_manual_run": false,
- "days": [],
+ "days": [
+  {
+   "game_date": "2026-12-01",
+   "value": [
+    {
+     "game_date": "2026-12-01",
+     "team": "HOU",
+     "opp": "TOR",
+     "player": "Reed Sheppard",
+     "athlete_id": "4711272",
+     "market": "pa",
+     "line": 15.5,
+     "side": "u",
+     "book": "fanduel",
+     "price": -108,
+     "our_p": 0.5893,
+     "raw_p": 0.8062,
+     "market_p": 0.507,
+     "dec": 1.926,
+     "edge": 0.1349,
+     "mean": 10.32,
+     "p_play": 1.0,
+     "p_appear": 0.818,
+     "tipoff_utc": "2026-12-02T01:30Z",
+     "event_id": "401910072",
+     "blend_p": 0.5893,
+     "all_lines": [
+      [
+       15.5,
+       -108,
+       -102
+      ]
+     ],
+     "list": "value",
+     "frozen": "0",
+     "locked": false,
+     "logged_utc": "2026-12-01T09:54Z",
+     "calibration": "market blend only",
+     "level": null,
+     "market_label": "P+A"
+    },
+    {
+     "game_date": "2026-12-01",
+     "team": "HOU",
+     "opp": "TOR",
+     "player": "Tari Eason",
+     "athlete_id": "4433192",
+     "market": "pr",
+     "line": 17.5,
+     "side": "u",
+     "book": "draftkings",
+     "price": -106,
+     "our_p": 0.5638,
+     "raw_p": 0.7652,
+     "market_p": 0.4873,
+     "dec": 1.943,
+     "edge": 0.0956,
+     "mean": 12.9,
+     "p_play": 1.0,
+     "p_appear": 0.891,
+     "tipoff_utc": "2026-12-02T01:30Z",
+     "event_id": "401910072",
+     "blend_p": 0.5638,
+     "all_lines": [
+      [
+       17.5,
+       -106,
+       -118
+      ]
+     ],
+     "list": "value",
+     "frozen": "0",
+     "locked": false,
+     "logged_utc": "2026-12-01T09:54Z",
+     "calibration": "market blend only",
+     "level": null,
+     "market_label": "P+R"
+    },
+    {
+     "game_date": "2026-12-01",
+     "team": "IND",
+     "opp": "CLE",
+     "player": "Ivica Zubac",
+     "athlete_id": "4017837",
+     "market": "pra",
+     "line": 27.5,
+     "side": "u",
+     "book": "draftkings",
+     "price": -106,
+     "our_p": 0.5548,
+     "raw_p": 0.6994,
+     "market_p": 0.5,
+     "dec": 1.943,
+     "edge": 0.0783,
+     "mean": 23.45,
+     "p_play": 1.0,
+     "p_appear": 0.891,
+     "tipoff_utc": "2026-12-02T00:00Z",
+     "event_id": "401910068",
+     "blend_p": 0.5548,
+     "all_lines": [
+      [
+       27.5,
+       -106,
+       -106
+      ]
+     ],
+     "list": "value",
+     "frozen": "0",
+     "locked": false,
+     "logged_utc": "2026-12-01T09:54Z",
+     "calibration": "market blend only",
+     "level": null,
+     "market_label": "PRA"
+    },
+    {
+     "game_date": "2026-12-01",
+     "team": "UTAH",
+     "opp": "GS",
+     "player": "Keyonte George",
+     "athlete_id": "4433627",
+     "market": "ast",
+     "line": 5.5,
+     "side": "o",
+     "book": "fanduel",
+     "price": -118,
+     "our_p": 0.5735,
+     "raw_p": 0.6675,
+     "market_p": 0.5378,
+     "dec": 1.847,
+     "edge": 0.0595,
+     "mean": 6.98,
+     "p_play": 1.0,
+     "p_appear": 0.891,
+     "tipoff_utc": "2026-12-02T03:00Z",
+     "event_id": "401910075",
+     "blend_p": 0.5735,
+     "all_lines": [
+      [
+       5.5,
+       115,
+       -118
+      ]
+     ],
+     "list": "value",
+     "frozen": "0",
+     "locked": false,
+     "logged_utc": "2026-12-01T09:54Z",
+     "calibration": "market blend only",
+     "level": null,
+     "market_label": "assists"
+    },
+    {
+     "game_date": "2026-12-01",
+     "team": "LAC",
+     "opp": "PHX",
+     "player": "Brandon Ingram",
+     "athlete_id": "3913176",
+     "market": "pra",
+     "line": 27.5,
+     "side": "u",
+     "book": "draftkings",
+     "price": -110,
+     "our_p": 0.5513,
+     "raw_p": 0.6976,
+     "market_p": 0.4958,
+     "dec": 1.909,
+     "edge": 0.0525,
+     "mean": 23.71,
+     "p_play": 1.0,
+     "p_appear": 0.891,
+     "tipoff_utc": "2026-12-02T02:00Z",
+     "event_id": "401910073",
+     "blend_p": 0.5513,
+     "all_lines": [
+      [
+       27.5,
+       -110,
+       -114
+      ]
+     ],
+     "list": "value",
+     "frozen": "0",
+     "locked": false,
+     "logged_utc": "2026-12-01T09:54Z",
+     "calibration": "market blend only",
+     "level": null,
+     "market_label": "PRA"
+    }
+   ],
+   "safe": []
+  }
+ ],
  "calibration": {
   "mode": "market blend only",
-  "rows": 6885,
-  "fitted_at": "01/12/2026 10:11 GMT+8"
+  "rows": 7291,
+  "fitted_at": "01/12/2026 17:54 GMT+8"
  },
  "rules": {
   "min_edge": 0.03,
