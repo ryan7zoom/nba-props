@@ -1,107 +1,6 @@
 {
- "generated": "2026-12-01T02:10Z",
+ "generated": "2026-12-01T19:27Z",
  "games": {
-  "401910067": {
-   "home": {
-    "team": "SAC",
-    "l5": [
-     [
-      "11/20",
-      "LAL",
-      0,
-      104,
-      106
-     ],
-     [
-      "11/21",
-      "BOS",
-      1,
-      97,
-      96
-     ],
-     [
-      "11/23",
-      "SA",
-      1,
-      107,
-      123
-     ],
-     [
-      "11/25",
-      "GS",
-      0,
-      110,
-      129
-     ],
-     [
-      "11/29",
-      "MIN",
-      1,
-      98,
-      116
-     ]
-    ],
-    "lines": [
-     "Last 10 games: 1-9 \u00b7 scored 104.1 points a game, allowed 116.4",
-     "Speed: 99.3 possessions a game (a possession = one trip down the court) = average (league average 99.7)",
-     "Offense: 104.8 points per 100 possessions = 30th best of 30 (league average 112.9)",
-     "Defense: lets in 117.2 points per 100 possessions = 26th best of 30 (lower is better)",
-     "Opponents faced: defenses averaged 10th, offenses 12th of 30. Scored 4.6 per 100 below what those defenses usually allow; allowed 3.9 per 100 more than those offenses usually score",
-     "Home 1-11 (point margin -12.4 per 100 possessions) \u00b7 Road 1-6 (point margin -14.1 per 100 possessions) (this season) \u00b7 played yesterday (back-to-back)",
-     "Injury list (official report): Out: Zach Lavine (18 pts, 32 min), Maxime Raynaud (17 pts, 33 min), Jonathan Mogbo (3 pts, 14 min) \u00b7 about 36 points a night of rotation scoring is out"
-    ]
-   },
-   "away": {
-    "team": "NO",
-    "l5": [
-     [
-      "11/20",
-      "OKC",
-      0,
-      120,
-      126
-     ],
-     [
-      "11/21",
-      "SA",
-      0,
-      91,
-      114
-     ],
-     [
-      "11/23",
-      "PHX",
-      1,
-      119,
-      123
-     ],
-     [
-      "11/27",
-      "LAC",
-      0,
-      105,
-      104
-     ],
-     [
-      "11/29",
-      "POR",
-      0,
-      109,
-      112
-     ]
-    ],
-    "lines": [
-     "Last 10 games: 2-8 \u00b7 scored 109.8 points a game, allowed 119.8",
-     "Speed: 102.3 possessions a game (a possession = one trip down the court) = fast (league average 99.7)",
-     "Offense: 107.4 points per 100 possessions = 27th best of 30 (league average 112.9)",
-     "Defense: lets in 117.2 points per 100 possessions = 25th best of 30 (lower is better)",
-     "Opponents faced: defenses averaged 14th, offenses 13th of 30. Scored 4.0 per 100 below what those defenses usually allow; allowed 4.1 per 100 more than those offenses usually score",
-     "Home 4-8 (point margin -4.0 per 100 possessions) \u00b7 Road 2-7 (point margin -11.2 per 100 possessions) (this season) \u00b7 played yesterday (back-to-back)",
-     "Injury list (official report): Out: Trey Murphy (18 pts, 33 min), Dejounte Murray (12 pts, 30 min), Herbert Jones (7 pts, 28 min), Yves Missi (7 pts, 25 min) \u00b7 about 43 points a night of rotation scoring is out"
-    ]
-   },
-   "matchup": "NO offense 27th vs SAC defense 26th \u00b7 SAC offense 30th vs NO defense 25th (last 10 games, of 30)"
-  },
   "401910068": {
    "home": {
     "team": "CLE",
@@ -144,10 +43,10 @@
     ],
     "lines": [
      "Last 10 games: 4-6 \u00b7 scored 117.9 points a game, allowed 120.6",
-     "Speed: 100.5 possessions a game (a possession = one trip down the court) = average (league average 99.7)",
+     "Speed: 100.5 possessions a game (a possession = one trip down the court) = average (league average 99.6)",
      "Offense: 117.3 points per 100 possessions = 5th best of 30 (league average 112.9)",
-     "Defense: lets in 120.0 points per 100 possessions = 29th best of 30 (lower is better)",
-     "Opponents faced: defenses averaged 16th, offenses 15th of 30. Scored 5.0 per 100 above what those defenses usually allow; allowed 8.1 per 100 more than those offenses usually score",
+     "Defense: lets in 120.0 points per 100 possessions = 28th best of 30 (lower is better)",
+     "Opponents faced: defenses averaged 16th, offenses 16th of 30. Scored 4.9 per 100 above what those defenses usually allow; allowed 8.1 per 100 more than those offenses usually score",
      "Home 7-4 (point margin +4.0 per 100 possessions) \u00b7 Road 2-7 (point margin -4.7 per 100 possessions) (this season) \u00b7 1 day rest",
      "Injury list (official report): Out: Evan Mobley (16 pts, 32 min), Norchad Omier (3 pts, 12 min) \u00b7 about 16 points a night of rotation scoring is out"
     ]
@@ -193,15 +92,15 @@
     ],
     "lines": [
      "Last 10 games: 3-7 \u00b7 scored 111.4 points a game, allowed 116.0",
-     "Speed: 101.4 possessions a game (a possession = one trip down the court) = fast (league average 99.7)",
-     "Offense: 109.9 points per 100 possessions = 24th best of 30 (league average 112.9)",
+     "Speed: 101.4 possessions a game (a possession = one trip down the court) = fast (league average 99.6)",
+     "Offense: 109.9 points per 100 possessions = 25th best of 30 (league average 112.9)",
      "Defense: lets in 114.4 points per 100 possessions = 18th best of 30 (lower is better)",
-     "Opponents faced: defenses averaged 15th, offenses 13th of 30. Scored 1.8 per 100 below what those defenses usually allow; allowed 1.4 per 100 more than those offenses usually score",
+     "Opponents faced: defenses averaged 15th, offenses 13th of 30. Scored 2.0 per 100 below what those defenses usually allow; allowed 1.5 per 100 more than those offenses usually score",
      "Home 3-7 (point margin -6.4 per 100 possessions) \u00b7 Road 3-7 (point margin -2.0 per 100 possessions) (this season) \u00b7 2 days rest",
      "Injury list (official report): Out: Ben Sheppard (7 pts, 19 min), Johnny Furphy (5 pts, 21 min) \u00b7 about 12 points a night of rotation scoring is out"
     ]
    },
-   "matchup": "IND offense 24th vs CLE defense 29th \u00b7 CLE offense 5th vs IND defense 18th (last 10 games, of 30)"
+   "matchup": "IND offense 25th vs CLE defense 28th \u00b7 CLE offense 5th vs IND defense 18th (last 10 games, of 30)"
   },
   "401910069": {
    "home": {
@@ -245,10 +144,10 @@
     ],
     "lines": [
      "Last 10 games: 7-3 \u00b7 scored 116.9 points a game, allowed 117.7",
-     "Speed: 98.6 possessions a game (a possession = one trip down the court) = average (league average 99.7)",
+     "Speed: 98.6 possessions a game (a possession = one trip down the court) = average (league average 99.6)",
      "Offense: 118.6 points per 100 possessions = 4th best of 30 (league average 112.9)",
-     "Defense: lets in 119.4 points per 100 possessions = 28th best of 30 (lower is better)",
-     "Opponents faced: defenses averaged 16th, offenses 16th of 30. Scored 6.2 per 100 above what those defenses usually allow; allowed 7.3 per 100 more than those offenses usually score",
+     "Defense: lets in 119.4 points per 100 possessions = 27th best of 30 (lower is better)",
+     "Opponents faced: defenses averaged 16th, offenses 15th of 30. Scored 6.2 per 100 above what those defenses usually allow; allowed 7.1 per 100 more than those offenses usually score",
      "Home 8-3 (point margin +1.7 per 100 possessions) \u00b7 Road 8-2 (point margin +0.7 per 100 possessions) (this season) \u00b7 2 days rest",
      "Injury list (official report): Out: Jaylen Brown (22 pts, 31 min), Dean Wade (5 pts, 26 min) \u00b7 about 28 points a night of rotation scoring is out"
     ]
@@ -294,15 +193,15 @@
     ],
     "lines": [
      "Last 10 games: 8-2 \u00b7 scored 119.3 points a game, allowed 108.4",
-     "Speed: 98.6 possessions a game (a possession = one trip down the court) = average (league average 99.7)",
+     "Speed: 98.6 possessions a game (a possession = one trip down the court) = average (league average 99.6)",
      "Offense: 120.9 points per 100 possessions = 2nd best of 30 (league average 112.9)",
-     "Defense: lets in 109.9 points per 100 possessions = 7th best of 30 (lower is better)",
-     "Opponents faced: defenses averaged 17th, offenses 18th of 30. Scored 8.7 per 100 above what those defenses usually allow; allowed 1.1 per 100 less than those offenses usually score",
+     "Defense: lets in 109.9 points per 100 possessions = 8th best of 30 (lower is better)",
+     "Opponents faced: defenses averaged 17th, offenses 18th of 30. Scored 8.6 per 100 above what those defenses usually allow; allowed 1.2 per 100 less than those offenses usually score",
      "Home 5-5 (point margin +6.6 per 100 possessions) \u00b7 Road 10-1 (point margin +9.8 per 100 possessions) (this season) \u00b7 1 day rest",
      "Injury list (official report): Out: Cameron Boozer (16 pts, 31 min), Jerami Grant (12 pts, 21 min), Zach Edey (10 pts, 20 min), Scotty Pippen (10 pts, 20 min), Gg Jackson (7 pts, 15 min) \u00b7 Questionable: Isaiah Stewart (10 pts, 18 min) \u00b7 about 47 points a night of rotation scoring is out"
     ]
    },
-   "matchup": "MEM offense 2nd vs PHI defense 28th \u00b7 PHI offense 4th vs MEM defense 7th (last 10 games, of 30)"
+   "matchup": "MEM offense 2nd vs PHI defense 27th \u00b7 PHI offense 4th vs MEM defense 8th (last 10 games, of 30)"
   },
   "401910070": {
    "home": {
@@ -346,12 +245,12 @@
     ],
     "lines": [
      "Last 10 games: 9-1 \u00b7 scored 122.3 points a game, allowed 114.3",
-     "Speed: 101.6 possessions a game (a possession = one trip down the court) = fast (league average 99.7)",
+     "Speed: 101.6 possessions a game (a possession = one trip down the court) = fast (league average 99.6)",
      "Offense: 120.4 points per 100 possessions = 3rd best of 30 (league average 112.9)",
-     "Defense: lets in 112.5 points per 100 possessions = 15th best of 30 (lower is better)",
-     "Opponents faced: defenses averaged 17th, offenses 15th of 30. Scored 7.6 per 100 above what those defenses usually allow; allowed 0.4 per 100 more than those offenses usually score",
+     "Defense: lets in 112.5 points per 100 possessions = 14th best of 30 (lower is better)",
+     "Opponents faced: defenses averaged 17th, offenses 15th of 30. Scored 7.6 per 100 above what those defenses usually allow; allowed 0.3 per 100 more than those offenses usually score",
      "Home 6-3 (point margin +4.4 per 100 possessions) \u00b7 Road 6-4 (point margin -1.9 per 100 possessions) (this season) \u00b7 1 day rest",
-     "Injury list (official report): Questionable: Giannis Antetokounmpo (29 pts, 32 min), Pelle Larsson (11 pts, 28 min)"
+     "Injury list (official report): Questionable: Pelle Larsson (11 pts, 28 min)"
     ]
    },
    "away": {
@@ -395,15 +294,15 @@
     ],
     "lines": [
      "Last 10 games: 8-2 \u00b7 scored 116.1 points a game, allowed 110.8",
-     "Speed: 104.0 possessions a game (a possession = one trip down the court) = very fast (league average 99.7)",
-     "Offense: 111.6 points per 100 possessions = 19th best of 30 (league average 112.9)",
+     "Speed: 104.0 possessions a game (a possession = one trip down the court) = very fast (league average 99.6)",
+     "Offense: 111.6 points per 100 possessions = 20th best of 30 (league average 112.9)",
      "Defense: lets in 106.5 points per 100 possessions = 5th best of 30 (lower is better)",
-     "Opponents faced: defenses averaged 16th, offenses 18th of 30. Scored 0.6 per 100 below what those defenses usually allow; allowed 4.2 per 100 less than those offenses usually score",
+     "Opponents faced: defenses averaged 16th, offenses 18th of 30. Scored 0.6 per 100 below what those defenses usually allow; allowed 4.5 per 100 less than those offenses usually score",
      "Home 5-3 (point margin +1.0 per 100 possessions) \u00b7 Road 8-3 (point margin +6.1 per 100 possessions) (this season) \u00b7 1 day rest",
-     "Injury list (official report): Out: Cj Mccollum (13 pts, 26 min), Jock Landale (8 pts, 18 min) \u00b7 about 21 points a night of rotation scoring is out"
+     "Injury list (official report): Out: Cj Mccollum (13 pts, 26 min), Jock Landale (8 pts, 18 min) \u00b7 Questionable: Nickeil Alexander Walker (21 pts, 32 min) \u00b7 about 21 points a night of rotation scoring is out"
     ]
    },
-   "matchup": "ATL offense 19th vs MIA defense 15th \u00b7 MIA offense 3rd vs ATL defense 5th (last 10 games, of 30)"
+   "matchup": "ATL offense 20th vs MIA defense 14th \u00b7 MIA offense 3rd vs ATL defense 5th (last 10 games, of 30)"
   },
   "401910071": {
    "home": {
@@ -447,10 +346,10 @@
     ],
     "lines": [
      "Last 10 games: 6-4 \u00b7 scored 118.9 points a game, allowed 114.9",
-     "Speed: 102.9 possessions a game (a possession = one trip down the court) = very fast (league average 99.7)",
-     "Offense: 115.6 points per 100 possessions = 7th best of 30 (league average 112.9)",
+     "Speed: 102.9 possessions a game (a possession = one trip down the court) = very fast (league average 99.6)",
+     "Offense: 115.6 points per 100 possessions = 8th best of 30 (league average 112.9)",
      "Defense: lets in 111.7 points per 100 possessions = 12th best of 30 (lower is better)",
-     "Opponents faced: defenses averaged 17th, offenses 15th of 30. Scored 3.4 per 100 above what those defenses usually allow; allowed 0.2 per 100 less than those offenses usually score",
+     "Opponents faced: defenses averaged 17th, offenses 15th of 30. Scored 3.3 per 100 above what those defenses usually allow; allowed 0.2 per 100 less than those offenses usually score",
      "Home 3-6 (point margin -0.8 per 100 possessions) \u00b7 Road 4-6 (point margin -9.7 per 100 possessions) (this season) \u00b7 2 days rest",
      "Injury list (official report): Out: Norman Powell (21 pts, 30 min), Caleb Wilson (19 pts, 31 min) \u00b7 about 40 points a night of rotation scoring is out"
     ]
@@ -496,27 +395,20 @@
     ],
     "lines": [
      "Last 10 games: 6-4 \u00b7 scored 108.0 points a game, allowed 107.4",
-     "Speed: 97.4 possessions a game (a possession = one trip down the court) = slow (league average 99.7)",
+     "Speed: 97.4 possessions a game (a possession = one trip down the court) = slow (league average 99.6)",
      "Offense: 110.9 points per 100 possessions = 22nd best of 30 (league average 112.9)",
-     "Defense: lets in 110.2 points per 100 possessions = 9th best of 30 (lower is better)",
+     "Defense: lets in 110.2 points per 100 possessions = 10th best of 30 (lower is better)",
      "Opponents faced: defenses averaged 14th, offenses 12th of 30. Scored 0.4 per 100 below what those defenses usually allow; allowed 2.7 per 100 less than those offenses usually score",
      "Home 7-5 (point margin +5.6 per 100 possessions) \u00b7 Road 5-3 (point margin +3.0 per 100 possessions) (this season) \u00b7 1 day rest",
-     "Injury list (official report): Out: Andre Drummond (2 pts, 14 min) \u00b7 Questionable: Josh Hart (6 pts, 30 min)"
+     "Injury list (official report): Out: Josh Hart (6 pts, 30 min), Andre Drummond (2 pts, 14 min) \u00b7 about 6 points a night of rotation scoring is out"
     ]
    },
-   "matchup": "NY offense 22nd vs CHI defense 12th \u00b7 CHI offense 7th vs NY defense 9th (last 10 games, of 30)"
+   "matchup": "NY offense 22nd vs CHI defense 12th \u00b7 CHI offense 8th vs NY defense 10th (last 10 games, of 30)"
   },
   "401910072": {
    "home": {
     "team": "HOU",
     "l5": [
-     [
-      "11/18",
-      "IND",
-      0,
-      119,
-      104
-     ],
      [
       "11/20",
       "DEN",
@@ -544,16 +436,23 @@
       1,
       131,
       93
+     ],
+     [
+      "11/30",
+      "LAL",
+      1,
+      110,
+      105
      ]
     ],
     "lines": [
-     "Last 10 games: 8-2 \u00b7 scored 121.3 points a game, allowed 111.1",
-     "Speed: 97.9 possessions a game (a possession = one trip down the court) = slow (league average 99.7)",
-     "Offense: 123.9 points per 100 possessions = 1st best of 30 (league average 112.9)",
-     "Defense: lets in 113.5 points per 100 possessions = 16th best of 30 (lower is better)",
-     "Opponents faced: defenses averaged 20th, offenses 17th of 30. Scored 10.0 per 100 above what those defenses usually allow; allowed 2.0 per 100 more than those offenses usually score",
-     "Home 10-1 (point margin +13.2 per 100 possessions) \u00b7 Road 5-4 (point margin +5.6 per 100 possessions) (this season) \u00b7 2 days rest",
-     "Injury list (ESPN list (no official report yet)): no rotation player listed"
+     "Last 10 games: 8-2 \u00b7 scored 121.3 points a game, allowed 111.6",
+     "Speed: 97.8 possessions a game (a possession = one trip down the court) = slow (league average 99.6)",
+     "Offense: 124.0 points per 100 possessions = 1st best of 30 (league average 112.9)",
+     "Defense: lets in 114.1 points per 100 possessions = 16th best of 30 (lower is better)",
+     "Opponents faced: defenses averaged 18th, offenses 16th of 30. Scored 10.5 per 100 above what those defenses usually allow; allowed 2.6 per 100 more than those offenses usually score",
+     "Home 11-1 (point margin +12.5 per 100 possessions) \u00b7 Road 5-4 (point margin +5.6 per 100 possessions) (this season) \u00b7 played yesterday (back-to-back)",
+     "Injury list (official report): Out: Fred Vanvleet (14 pts, 30 min) \u00b7 about 14 points a night of rotation scoring is out"
     ]
    },
    "away": {
@@ -597,15 +496,15 @@
     ],
     "lines": [
      "Last 10 games: 3-7 \u00b7 scored 107.4 points a game, allowed 108.8",
-     "Speed: 95.0 possessions a game (a possession = one trip down the court) = very slow (league average 99.7)",
-     "Offense: 113.1 points per 100 possessions = 13th best of 30 (league average 112.9)",
+     "Speed: 95.0 possessions a game (a possession = one trip down the court) = very slow (league average 99.6)",
+     "Offense: 113.1 points per 100 possessions = 14th best of 30 (league average 112.9)",
      "Defense: lets in 114.6 points per 100 possessions = 19th best of 30 (lower is better)",
-     "Opponents faced: defenses averaged 15th, offenses 15th of 30. Scored 1.5 per 100 above what those defenses usually allow; allowed 2.3 per 100 more than those offenses usually score",
+     "Opponents faced: defenses averaged 14th, offenses 15th of 30. Scored 1.6 per 100 above what those defenses usually allow; allowed 2.3 per 100 more than those offenses usually score",
      "Home 4-7 (point margin +5.6 per 100 possessions) \u00b7 Road 4-4 (point margin -3.1 per 100 possessions) (this season) \u00b7 1 day rest",
      "Injury list (official report): Out: Rj Barrett (20 pts, 35 min), Kawhi Leonard (20 pts, 26 min) \u00b7 Questionable: Allen Graves (7 pts, 22 min) \u00b7 about 40 points a night of rotation scoring is out"
     ]
    },
-   "matchup": "TOR offense 13th vs HOU defense 16th \u00b7 HOU offense 1st vs TOR defense 19th (last 10 games, of 30)"
+   "matchup": "TOR offense 14th vs HOU defense 16th \u00b7 HOU offense 1st vs TOR defense 19th (last 10 games, of 30)"
   },
   "401910073": {
    "home": {
@@ -649,10 +548,10 @@
     ],
     "lines": [
      "Last 10 games: 6-4 \u00b7 scored 115.4 points a game, allowed 111.0",
-     "Speed: 100.4 possessions a game (a possession = one trip down the court) = average (league average 99.7)",
-     "Offense: 114.9 points per 100 possessions = 8th best of 30 (league average 112.9)",
-     "Defense: lets in 110.5 points per 100 possessions = 10th best of 30 (lower is better)",
-     "Opponents faced: defenses averaged 19th, offenses 19th of 30. Scored 1.1 per 100 above what those defenses usually allow; allowed 0.0 per 100 more than those offenses usually score",
+     "Speed: 100.4 possessions a game (a possession = one trip down the court) = average (league average 99.6)",
+     "Offense: 114.9 points per 100 possessions = 9th best of 30 (league average 112.9)",
+     "Defense: lets in 110.5 points per 100 possessions = 11th best of 30 (lower is better)",
+     "Opponents faced: defenses averaged 19th, offenses 19th of 30. Scored 1.1 per 100 above what those defenses usually allow; allowed 0.1 per 100 more than those offenses usually score",
      "Home 5-5 (point margin -0.5 per 100 possessions) \u00b7 Road 4-5 (point margin -3.0 per 100 possessions) (this season) \u00b7 1 day rest",
      "Injury list (official report): Out: Mark Williams (9 pts, 21 min) \u00b7 about 9 points a night of rotation scoring is out"
     ]
@@ -698,15 +597,15 @@
     ],
     "lines": [
      "Last 10 games: 2-8 \u00b7 scored 106.3 points a game, allowed 115.7",
-     "Speed: 99.2 possessions a game (a possession = one trip down the court) = average (league average 99.7)",
+     "Speed: 99.2 possessions a game (a possession = one trip down the court) = average (league average 99.6)",
      "Offense: 107.2 points per 100 possessions = 28th best of 30 (league average 112.9)",
-     "Defense: lets in 116.7 points per 100 possessions = 24th best of 30 (lower is better)",
-     "Opponents faced: defenses averaged 14th, offenses 15th of 30. Scored 4.4 per 100 below what those defenses usually allow; allowed 4.4 per 100 more than those offenses usually score",
+     "Defense: lets in 116.7 points per 100 possessions = 25th best of 30 (lower is better)",
+     "Opponents faced: defenses averaged 14th, offenses 15th of 30. Scored 4.6 per 100 below what those defenses usually allow; allowed 4.3 per 100 more than those offenses usually score",
      "Home 4-5 (point margin +0.0 per 100 possessions) \u00b7 Road 0-10 (point margin -12.9 per 100 possessions) (this season) \u00b7 1 day rest",
      "Injury list (official report): Out: Jordan Miller (11 pts, 24 min), Bradley Beal (8 pts, 20 min) \u00b7 about 19 points a night of rotation scoring is out"
     ]
    },
-   "matchup": "LAC offense 28th vs PHX defense 10th \u00b7 PHX offense 8th vs LAC defense 24th (last 10 games, of 30)"
+   "matchup": "LAC offense 28th vs PHX defense 11th \u00b7 PHX offense 9th vs LAC defense 25th (last 10 games, of 30)"
   },
   "401910075": {
    "home": {
@@ -750,10 +649,10 @@
     ],
     "lines": [
      "Last 10 games: 4-6 \u00b7 scored 103.3 points a game, allowed 109.8",
-     "Speed: 97.7 possessions a game (a possession = one trip down the court) = slow (league average 99.7)",
+     "Speed: 97.7 possessions a game (a possession = one trip down the court) = slow (league average 99.6)",
      "Offense: 105.7 points per 100 possessions = 29th best of 30 (league average 112.9)",
-     "Defense: lets in 112.3 points per 100 possessions = 14th best of 30 (lower is better)",
-     "Opponents faced: defenses averaged 15th, offenses 14th of 30. Scored 5.9 per 100 below what those defenses usually allow; allowed 0.3 per 100 less than those offenses usually score",
+     "Defense: lets in 112.3 points per 100 possessions = 13th best of 30 (lower is better)",
+     "Opponents faced: defenses averaged 15th, offenses 14th of 30. Scored 5.9 per 100 below what those defenses usually allow; allowed 0.4 per 100 less than those offenses usually score",
      "Home 9-1 (point margin +13.0 per 100 possessions) \u00b7 Road 2-8 (point margin -14.3 per 100 possessions) (this season) \u00b7 1 day rest",
      "Injury list (official report): Out: Stephen Curry (28 pts, 29 min), Jimmy Butler (21 pts, 30 min), Kristaps Porzingis (17 pts, 26 min), Moses Moody (16 pts, 29 min) \u00b7 Questionable: Brandin Podziemski (17 pts, 32 min), Gui Santos (8 pts, 18 min) \u00b7 about 82 points a night of rotation scoring is out"
     ]
@@ -799,15 +698,15 @@
     ],
     "lines": [
      "Last 10 games: 3-7 \u00b7 scored 109.7 points a game, allowed 112.3",
-     "Speed: 98.2 possessions a game (a possession = one trip down the court) = average (league average 99.7)",
+     "Speed: 98.2 possessions a game (a possession = one trip down the court) = average (league average 99.6)",
      "Offense: 111.7 points per 100 possessions = 18th best of 30 (league average 112.9)",
      "Defense: lets in 114.3 points per 100 possessions = 17th best of 30 (lower is better)",
-     "Opponents faced: defenses averaged 15th, offenses 11th of 30. Scored 0.0 per 100 below what those defenses usually allow; allowed 0.4 per 100 more than those offenses usually score",
+     "Opponents faced: defenses averaged 15th, offenses 12th of 30. Scored 0.3 per 100 below what those defenses usually allow; allowed 0.6 per 100 more than those offenses usually score",
      "Home 2-10 (point margin -7.3 per 100 possessions) \u00b7 Road 2-7 (point margin -6.7 per 100 possessions) (this season) \u00b7 1 day rest",
      "Injury list (official report): Out: Lauri Markkanen (20 pts, 28 min), Jaren Jackson (19 pts, 25 min), Svi Mykhailiuk (11 pts, 25 min) \u00b7 about 50 points a night of rotation scoring is out"
     ]
    },
-   "matchup": "UTAH offense 18th vs GS defense 14th \u00b7 GS offense 29th vs UTAH defense 17th (last 10 games, of 30)"
+   "matchup": "UTAH offense 18th vs GS defense 13th \u00b7 GS offense 29th vs UTAH defense 17th (last 10 games, of 30)"
   },
   "401910074": {
    "home": {
@@ -851,10 +750,10 @@
     ],
     "lines": [
      "Last 10 games: 7-3 \u00b7 scored 113.3 points a game, allowed 106.3",
-     "Speed: 101.3 possessions a game (a possession = one trip down the court) = fast (league average 99.7)",
-     "Offense: 111.9 points per 100 possessions = 17th best of 30 (league average 112.9)",
-     "Defense: lets in 105.0 points per 100 possessions = 4th best of 30 (lower is better)",
-     "Opponents faced: defenses averaged 13th, offenses 16th of 30. Scored 1.3 per 100 above what those defenses usually allow; allowed 6.4 per 100 less than those offenses usually score",
+     "Speed: 101.3 possessions a game (a possession = one trip down the court) = fast (league average 99.6)",
+     "Offense: 111.9 points per 100 possessions = 16th best of 30 (league average 112.9)",
+     "Defense: lets in 105.0 points per 100 possessions = 3rd best of 30 (lower is better)",
+     "Opponents faced: defenses averaged 13th, offenses 16th of 30. Scored 1.2 per 100 above what those defenses usually allow; allowed 6.6 per 100 less than those offenses usually score",
      "Home 6-2 (point margin +7.1 per 100 possessions) \u00b7 Road 8-4 (point margin +6.7 per 100 possessions) (this season) \u00b7 1 day rest",
      "Injury list (official report): Out: Damian Lillard (21 pts, 30 min), Shaedon Sharpe (9 pts, 17 min) \u00b7 Questionable: Deni Avdija (24 pts, 31 min), Robert Williams (6 pts, 17 min) \u00b7 about 30 points a night of rotation scoring is out"
     ]
@@ -900,27 +799,20 @@
     ],
     "lines": [
      "Last 10 games: 7-3 \u00b7 scored 113.4 points a game, allowed 104.5",
-     "Speed: 101.7 possessions a game (a possession = one trip down the court) = fast (league average 99.7)",
-     "Offense: 111.5 points per 100 possessions = 20th best of 30 (league average 112.9)",
+     "Speed: 101.7 possessions a game (a possession = one trip down the court) = fast (league average 99.6)",
+     "Offense: 111.5 points per 100 possessions = 21st best of 30 (league average 112.9)",
      "Defense: lets in 102.7 points per 100 possessions = 1st best of 30 (lower is better)",
-     "Opponents faced: defenses averaged 14th, offenses 14th of 30. Scored 0.1 per 100 below what those defenses usually allow; allowed 10.0 per 100 less than those offenses usually score",
+     "Opponents faced: defenses averaged 14th, offenses 14th of 30. Scored 0.1 per 100 below what those defenses usually allow; allowed 9.9 per 100 less than those offenses usually score",
      "Home 9-4 (point margin +10.2 per 100 possessions) \u00b7 Road 6-2 (point margin +9.3 per 100 possessions) (this season) \u00b7 1 day rest",
      "Injury list (official report): Out: Anthony Edwards (24 pts, 33 min), Lamelo Ball (17 pts, 30 min), Donte Divincenzo (10 pts, 25 min), Jaylen Clark (5 pts, 16 min) \u00b7 about 57 points a night of rotation scoring is out"
     ]
    },
-   "matchup": "MIN offense 20th vs POR defense 4th \u00b7 POR offense 17th vs MIN defense 1st (last 10 games, of 30)"
+   "matchup": "MIN offense 21st vs POR defense 3rd \u00b7 POR offense 16th vs MIN defense 1st (last 10 games, of 30)"
   },
   "401910076": {
    "home": {
     "team": "DET",
     "l5": [
-     [
-      "11/20",
-      "TOR",
-      1,
-      102,
-      105
-     ],
      [
       "11/22",
       "ATL",
@@ -948,16 +840,23 @@
       1,
       101,
       108
+     ],
+     [
+      "11/30",
+      "DEN",
+      1,
+      112,
+      99
      ]
     ],
     "lines": [
-     "Last 10 games: 6-4 \u00b7 scored 112.7 points a game, allowed 109.4",
-     "Speed: 98.8 possessions a game (a possession = one trip down the court) = average (league average 99.7)",
-     "Offense: 114.1 points per 100 possessions = 10th best of 30 (league average 112.9)",
-     "Defense: lets in 110.7 points per 100 possessions = 11th best of 30 (lower is better)",
-     "Opponents faced: defenses averaged 18th, offenses 18th of 30. Scored 1.3 per 100 above what those defenses usually allow; allowed 0.3 per 100 less than those offenses usually score",
-     "Home 4-4 (point margin +2.7 per 100 possessions) \u00b7 Road 8-3 (point margin +7.4 per 100 possessions) (this season) \u00b7 2 days rest",
-     "Injury list (ESPN list (no official report yet)): Out: Cade Cunningham (25 pts, 35 min), Jalen Duren (12 pts, 30 min), Paul Reed (12 pts, 25 min), Kevin Huerter (12 pts, 32 min) \u00b7 about 60 points a night of rotation scoring is out"
+     "Last 10 games: 6-4 \u00b7 scored 111.7 points a game, allowed 108.2",
+     "Speed: 98.6 possessions a game (a possession = one trip down the court) = average (league average 99.6)",
+     "Offense: 113.3 points per 100 possessions = 13th best of 30 (league average 112.9)",
+     "Defense: lets in 109.8 points per 100 possessions = 7th best of 30 (lower is better)",
+     "Opponents faced: defenses averaged 17th, offenses 16th of 30. Scored 0.5 per 100 above what those defenses usually allow; allowed 1.9 per 100 less than those offenses usually score",
+     "Home 5-4 (point margin +3.9 per 100 possessions) \u00b7 Road 8-3 (point margin +7.4 per 100 possessions) (this season) \u00b7 1 day rest",
+     "Injury list (ESPN list (no official report yet)): Out: Cade Cunningham (25 pts, 35 min), Jalen Duren (12 pts, 30 min) \u00b7 Questionable: Paul Reed (12 pts, 25 min), Kevin Huerter (12 pts, 32 min) \u00b7 about 37 points a night of rotation scoring is out"
     ]
    },
    "away": {
@@ -1001,15 +900,15 @@
     ],
     "lines": [
      "Last 10 games: 8-2 \u00b7 scored 119.3 points a game, allowed 108.4",
-     "Speed: 98.6 possessions a game (a possession = one trip down the court) = average (league average 99.7)",
+     "Speed: 98.6 possessions a game (a possession = one trip down the court) = average (league average 99.6)",
      "Offense: 120.9 points per 100 possessions = 2nd best of 30 (league average 112.9)",
-     "Defense: lets in 109.9 points per 100 possessions = 7th best of 30 (lower is better)",
-     "Opponents faced: defenses averaged 17th, offenses 18th of 30. Scored 8.7 per 100 above what those defenses usually allow; allowed 1.1 per 100 less than those offenses usually score",
+     "Defense: lets in 109.9 points per 100 possessions = 8th best of 30 (lower is better)",
+     "Opponents faced: defenses averaged 17th, offenses 18th of 30. Scored 8.6 per 100 above what those defenses usually allow; allowed 1.2 per 100 less than those offenses usually score",
      "Home 5-5 (point margin +6.6 per 100 possessions) \u00b7 Road 10-1 (point margin +9.8 per 100 possessions) (this season) \u00b7 2 days rest",
      "Injury list (ESPN list (no official report yet)): Out: Cameron Boozer (16 pts, 31 min), Jerami Grant (12 pts, 21 min), Zach Edey (10 pts, 20 min), Scotty Pippen (10 pts, 20 min), Gg Jackson (7 pts, 15 min) \u00b7 Questionable: Isaiah Stewart (10 pts, 18 min) \u00b7 about 47 points a night of rotation scoring is out"
     ]
    },
-   "matchup": "MEM offense 2nd vs DET defense 11th \u00b7 DET offense 10th vs MEM defense 7th (last 10 games, of 30)"
+   "matchup": "MEM offense 2nd vs DET defense 7th \u00b7 DET offense 13th vs MEM defense 8th (last 10 games, of 30)"
   },
   "401910077": {
    "home": {
@@ -1053,10 +952,10 @@
     ],
     "lines": [
      "Last 10 games: 7-3 \u00b7 scored 116.9 points a game, allowed 117.7",
-     "Speed: 98.6 possessions a game (a possession = one trip down the court) = average (league average 99.7)",
+     "Speed: 98.6 possessions a game (a possession = one trip down the court) = average (league average 99.6)",
      "Offense: 118.6 points per 100 possessions = 4th best of 30 (league average 112.9)",
-     "Defense: lets in 119.4 points per 100 possessions = 28th best of 30 (lower is better)",
-     "Opponents faced: defenses averaged 16th, offenses 16th of 30. Scored 6.2 per 100 above what those defenses usually allow; allowed 7.3 per 100 more than those offenses usually score",
+     "Defense: lets in 119.4 points per 100 possessions = 27th best of 30 (lower is better)",
+     "Opponents faced: defenses averaged 16th, offenses 15th of 30. Scored 6.2 per 100 above what those defenses usually allow; allowed 7.1 per 100 more than those offenses usually score",
      "Home 8-3 (point margin +1.7 per 100 possessions) \u00b7 Road 8-2 (point margin +0.7 per 100 possessions) (this season) \u00b7 3 days rest",
      "Injury list (ESPN list (no official report yet)): Out: Jaylen Brown (22 pts, 31 min), Dean Wade (5 pts, 26 min) \u00b7 Questionable: Dominick Barlow (6 pts, 12 min) \u00b7 about 28 points a night of rotation scoring is out"
     ]
@@ -1064,13 +963,6 @@
    "away": {
     "team": "DEN",
     "l5": [
-     [
-      "11/20",
-      "HOU",
-      1,
-      133,
-      124
-     ],
      [
       "11/22",
       "CHI",
@@ -1098,31 +990,31 @@
       0,
       105,
       118
+     ],
+     [
+      "11/30",
+      "DET",
+      0,
+      99,
+      112
      ]
     ],
     "lines": [
-     "Last 10 games: 6-4 \u00b7 scored 115.9 points a game, allowed 116.8",
-     "Speed: 100.9 possessions a game (a possession = one trip down the court) = average (league average 99.7)",
-     "Offense: 114.8 points per 100 possessions = 9th best of 30 (league average 112.9)",
-     "Defense: lets in 115.7 points per 100 possessions = 21st best of 30 (lower is better)",
-     "Opponents faced: defenses averaged 15th, offenses 13th of 30. Scored 2.9 per 100 above what those defenses usually allow; allowed 2.1 per 100 more than those offenses usually score",
-     "Home 4-4 (point margin -2.6 per 100 possessions) \u00b7 Road 7-3 (point margin +2.9 per 100 possessions) (this season) \u00b7 2 days rest",
-     "Injury list (ESPN list (no official report yet)): Out: Jamal Murray (27 pts, 37 min), Christian Braun (14 pts, 33 min), Aaron Gordon (10 pts, 29 min), Demar Derozan (9 pts, 20 min), Spencer Jones (2 pts, 17 min) \u00b7 about 64 points a night of rotation scoring is out"
+     "Last 10 games: 6-4 \u00b7 scored 115.8 points a game, allowed 117.0",
+     "Speed: 101.6 possessions a game (a possession = one trip down the court) = fast (league average 99.6)",
+     "Offense: 113.9 points per 100 possessions = 11th best of 30 (league average 112.9)",
+     "Defense: lets in 115.1 points per 100 possessions = 22nd best of 30 (lower is better)",
+     "Opponents faced: defenses averaged 14th, offenses 14th of 30. Scored 2.4 per 100 above what those defenses usually allow; allowed 2.3 per 100 more than those offenses usually score",
+     "Home 4-4 (point margin -2.6 per 100 possessions) \u00b7 Road 7-4 (point margin +1.5 per 100 possessions) (this season) \u00b7 1 day rest",
+     "Injury list (ESPN list (no official report yet)): Questionable: Jamal Murray (27 pts, 37 min), Christian Braun (14 pts, 33 min), Aaron Gordon (10 pts, 29 min), Demar Derozan (9 pts, 20 min), Spencer Jones (2 pts, 17 min)"
     ]
    },
-   "matchup": "DEN offense 9th vs PHI defense 28th \u00b7 PHI offense 4th vs DEN defense 21st (last 10 games, of 30)"
+   "matchup": "DEN offense 11th vs PHI defense 27th \u00b7 PHI offense 4th vs DEN defense 22nd (last 10 games, of 30)"
   },
   "401910078": {
    "home": {
     "team": "BOS",
     "l5": [
-     [
-      "11/21",
-      "SAC",
-      0,
-      96,
-      97
-     ],
      [
       "11/22",
       "GS",
@@ -1150,28 +1042,28 @@
       0,
       105,
       126
+     ],
+     [
+      "11/30",
+      "DAL",
+      0,
+      125,
+      101
      ]
     ],
     "lines": [
-     "Last 10 games: 4-6 \u00b7 scored 106.3 points a game, allowed 102.2",
-     "Speed: 97.6 possessions a game (a possession = one trip down the court) = slow (league average 99.7)",
-     "Offense: 109.0 points per 100 possessions = 25th best of 30 (league average 112.9)",
-     "Defense: lets in 104.8 points per 100 possessions = 2nd best of 30 (lower is better)",
-     "Opponents faced: defenses averaged 15th, offenses 16th of 30. Scored 3.0 per 100 below what those defenses usually allow; allowed 6.9 per 100 less than those offenses usually score",
-     "Home 6-2 (point margin +10.8 per 100 possessions) \u00b7 Road 6-6 (point margin +5.3 per 100 possessions) (this season) \u00b7 2 days rest",
-     "Injury list (ESPN list (no official report yet)): Out: Paul George (18 pts, 29 min) \u00b7 about 18 points a night of rotation scoring is out"
+     "Last 10 games: 4-6 \u00b7 scored 106.5 points a game, allowed 102.2",
+     "Speed: 97.9 possessions a game (a possession = one trip down the court) = slow (league average 99.6)",
+     "Offense: 108.8 points per 100 possessions = 26th best of 30 (league average 112.9)",
+     "Defense: lets in 104.4 points per 100 possessions = 2nd best of 30 (lower is better)",
+     "Opponents faced: defenses averaged 15th, offenses 17th of 30. Scored 3.3 per 100 below what those defenses usually allow; allowed 6.9 per 100 less than those offenses usually score",
+     "Home 6-2 (point margin +10.8 per 100 possessions) \u00b7 Road 7-6 (point margin +6.7 per 100 possessions) (this season) \u00b7 1 day rest",
+     "Injury list (ESPN list (no official report yet)): Questionable: Paul George (18 pts, 29 min)"
     ]
    },
    "away": {
     "team": "CHA",
     "l5": [
-     [
-      "11/17",
-      "LAL",
-      0,
-      114,
-      118
-     ],
      [
       "11/20",
       "ATL",
@@ -1199,31 +1091,31 @@
       1,
       116,
       118
+     ],
+     [
+      "11/30",
+      "WSH",
+      1,
+      115,
+      103
      ]
     ],
     "lines": [
-     "Last 10 games: 1-9 \u00b7 scored 105.2 points a game, allowed 113.0",
-     "Speed: 97.1 possessions a game (a possession = one trip down the court) = slow (league average 99.7)",
-     "Offense: 108.4 points per 100 possessions = 26th best of 30 (league average 112.9)",
-     "Defense: lets in 116.4 points per 100 possessions = 22nd best of 30 (lower is better)",
-     "Opponents faced: defenses averaged 18th, offenses 14th of 30. Scored 4.6 per 100 below what those defenses usually allow; allowed 3.9 per 100 more than those offenses usually score",
-     "Home 3-7 (point margin -11.4 per 100 possessions) \u00b7 Road 1-7 (point margin -7.4 per 100 possessions) (this season) \u00b7 3 days rest",
+     "Last 10 games: 2-8 \u00b7 scored 106.3 points a game, allowed 111.9",
+     "Speed: 96.3 possessions a game (a possession = one trip down the court) = very slow (league average 99.6)",
+     "Offense: 110.3 points per 100 possessions = 23rd best of 30 (league average 112.9)",
+     "Defense: lets in 116.1 points per 100 possessions = 24th best of 30 (lower is better)",
+     "Opponents faced: defenses averaged 18th, offenses 15th of 30. Scored 2.4 per 100 below what those defenses usually allow; allowed 3.7 per 100 more than those offenses usually score",
+     "Home 4-7 (point margin -9.3 per 100 possessions) \u00b7 Road 1-7 (point margin -7.4 per 100 possessions) (this season) \u00b7 1 day rest",
      "Injury list (ESPN list (no official report yet)): Out: Kon Knueppel (13 pts, 28 min), Dennis Schroder (10 pts, 30 min) \u00b7 about 23 points a night of rotation scoring is out"
     ]
    },
-   "matchup": "CHA offense 26th vs BOS defense 2nd \u00b7 BOS offense 25th vs CHA defense 22nd (last 10 games, of 30)"
+   "matchup": "CHA offense 23rd vs BOS defense 2nd \u00b7 BOS offense 26th vs CHA defense 24th (last 10 games, of 30)"
   },
   "401910079": {
    "home": {
     "team": "DAL",
     "l5": [
-     [
-      "11/18",
-      "GS",
-      1,
-      116,
-      94
-     ],
      [
       "11/21",
       "LAC",
@@ -1251,16 +1143,23 @@
       0,
       113,
       109
+     ],
+     [
+      "11/30",
+      "BOS",
+      1,
+      101,
+      125
      ]
     ],
     "lines": [
-     "Last 10 games: 7-3 \u00b7 scored 113.5 points a game, allowed 112.4",
-     "Speed: 100.6 possessions a game (a possession = one trip down the court) = average (league average 99.7)",
-     "Offense: 112.8 points per 100 possessions = 15th best of 30 (league average 112.9)",
-     "Defense: lets in 111.7 points per 100 possessions = 13th best of 30 (lower is better)",
-     "Opponents faced: defenses averaged 17th, offenses 17th of 30. Scored 0.4 per 100 above what those defenses usually allow; allowed 0.4 per 100 more than those offenses usually score",
-     "Home 7-2 (point margin +9.1 per 100 possessions) \u00b7 Road 5-5 (point margin -5.9 per 100 possessions) (this season) \u00b7 4 days rest",
-     "Injury list (ESPN list (no official report yet)): Out: Caleb Martin (8 pts, 24 min), Dereck Lively (4 pts, 17 min) \u00b7 about 12 points a night of rotation scoring is out"
+     "Last 10 games: 6-4 \u00b7 scored 110.6 points a game, allowed 115.6",
+     "Speed: 100.6 possessions a game (a possession = one trip down the court) = average (league average 99.6)",
+     "Offense: 109.9 points per 100 possessions = 24th best of 30 (league average 112.9)",
+     "Defense: lets in 114.9 points per 100 possessions = 20th best of 30 (lower is better)",
+     "Opponents faced: defenses averaged 14th, offenses 16th of 30. Scored 1.2 per 100 below what those defenses usually allow; allowed 3.2 per 100 more than those offenses usually score",
+     "Home 7-3 (point margin +5.8 per 100 possessions) \u00b7 Road 5-5 (point margin -5.9 per 100 possessions) (this season) \u00b7 1 day rest",
+     "Injury list (ESPN list (no official report yet)): Out: Dereck Lively (4 pts, 17 min) \u00b7 Questionable: Caleb Martin (8 pts, 24 min) \u00b7 about 4 points a night of rotation scoring is out"
     ]
    },
    "away": {
@@ -1304,27 +1203,20 @@
     ],
     "lines": [
      "Last 10 games: 7-3 \u00b7 scored 108.7 points a game, allowed 105.6",
-     "Speed: 95.9 possessions a game (a possession = one trip down the court) = very slow (league average 99.7)",
+     "Speed: 95.9 possessions a game (a possession = one trip down the court) = very slow (league average 99.6)",
      "Offense: 113.4 points per 100 possessions = 12th best of 30 (league average 112.9)",
-     "Defense: lets in 110.1 points per 100 possessions = 8th best of 30 (lower is better)",
-     "Opponents faced: defenses averaged 18th, offenses 20th of 30. Scored 0.3 per 100 above what those defenses usually allow; allowed 0.2 per 100 more than those offenses usually score",
+     "Defense: lets in 110.1 points per 100 possessions = 9th best of 30 (lower is better)",
+     "Opponents faced: defenses averaged 18th, offenses 20th of 30. Scored 0.3 per 100 above what those defenses usually allow; allowed 0.0 per 100 more than those offenses usually score",
      "Home 1-6 (point margin -9.3 per 100 possessions) \u00b7 Road 8-4 (point margin +1.0 per 100 possessions) (this season) \u00b7 2 days rest",
      "Injury list (ESPN list (no official report yet)): Out: Paolo Banchero (25 pts, 38 min) \u00b7 about 25 points a night of rotation scoring is out"
     ]
    },
-   "matchup": "ORL offense 12th vs DAL defense 13th \u00b7 DAL offense 15th vs ORL defense 8th (last 10 games, of 30)"
+   "matchup": "ORL offense 12th vs DAL defense 20th \u00b7 DAL offense 24th vs ORL defense 9th (last 10 games, of 30)"
   },
   "401910080": {
    "home": {
     "team": "MIL",
     "l5": [
-     [
-      "11/21",
-      "PHI",
-      0,
-      129,
-      132
-     ],
      [
       "11/23",
       "TOR",
@@ -1352,16 +1244,23 @@
       1,
       119,
       111
+     ],
+     [
+      "11/30",
+      "SA",
+      1,
+      132,
+      125
      ]
     ],
     "lines": [
-     "Last 10 games: 2-8 \u00b7 scored 112.0 points a game, allowed 117.5",
-     "Speed: 101.8 possessions a game (a possession = one trip down the court) = fast (league average 99.7)",
-     "Offense: 110.0 points per 100 possessions = 23rd best of 30 (league average 112.9)",
-     "Defense: lets in 115.4 points per 100 possessions = 20th best of 30 (lower is better)",
-     "Opponents faced: defenses averaged 13th, offenses 13th of 30. Scored 1.0 per 100 below what those defenses usually allow; allowed 2.6 per 100 more than those offenses usually score",
-     "Home 2-9 (point margin -10.4 per 100 possessions) \u00b7 Road 1-9 (point margin -10.1 per 100 possessions) (this season) \u00b7 3 days rest",
-     "Injury list (ESPN list (no official report yet)): Out: Jaime Jaquez (14 pts, 28 min), Kasparas Jakucionis (9 pts, 15 min), Myles Turner (8 pts, 25 min) \u00b7 about 22 points a night of rotation scoring is out"
+     "Last 10 games: 3-7 \u00b7 scored 114.0 points a game, allowed 117.7",
+     "Speed: 101.9 possessions a game (a possession = one trip down the court) = fast (league average 99.6)",
+     "Offense: 111.8 points per 100 possessions = 17th best of 30 (league average 112.9)",
+     "Defense: lets in 115.5 points per 100 possessions = 23rd best of 30 (lower is better)",
+     "Opponents faced: defenses averaged 12th, offenses 12th of 30. Scored 1.2 per 100 above what those defenses usually allow; allowed 2.6 per 100 more than those offenses usually score",
+     "Home 3-9 (point margin -9.0 per 100 possessions) \u00b7 Road 1-9 (point margin -10.1 per 100 possessions) (this season) \u00b7 1 day rest",
+     "Injury list (ESPN list (no official report yet)): Out: Kasparas Jakucionis (9 pts, 15 min), Myles Turner (8 pts, 25 min) \u00b7 Questionable: Jaime Jaquez (14 pts, 28 min) \u00b7 about 8 points a night of rotation scoring is out"
     ]
    },
    "away": {
@@ -1405,27 +1304,20 @@
     ],
     "lines": [
      "Last 10 games: 6-4 \u00b7 scored 108.0 points a game, allowed 107.4",
-     "Speed: 97.4 possessions a game (a possession = one trip down the court) = slow (league average 99.7)",
+     "Speed: 97.4 possessions a game (a possession = one trip down the court) = slow (league average 99.6)",
      "Offense: 110.9 points per 100 possessions = 22nd best of 30 (league average 112.9)",
-     "Defense: lets in 110.2 points per 100 possessions = 9th best of 30 (lower is better)",
+     "Defense: lets in 110.2 points per 100 possessions = 10th best of 30 (lower is better)",
      "Opponents faced: defenses averaged 14th, offenses 12th of 30. Scored 0.4 per 100 below what those defenses usually allow; allowed 2.7 per 100 less than those offenses usually score",
      "Home 7-5 (point margin +5.6 per 100 possessions) \u00b7 Road 5-3 (point margin +3.0 per 100 possessions) (this season) \u00b7 2 days rest",
-     "Injury list (ESPN list (no official report yet)): Out: Andre Drummond (2 pts, 14 min) \u00b7 Questionable: Josh Hart (6 pts, 30 min)"
+     "Injury list (ESPN list (no official report yet)): Out: Josh Hart (6 pts, 30 min), Andre Drummond (2 pts, 14 min) \u00b7 about 6 points a night of rotation scoring is out"
     ]
    },
-   "matchup": "NY offense 22nd vs MIL defense 20th \u00b7 MIL offense 23rd vs NY defense 9th (last 10 games, of 30)"
+   "matchup": "NY offense 22nd vs MIL defense 23rd \u00b7 MIL offense 17th vs NY defense 10th (last 10 games, of 30)"
   },
   "401910081": {
    "home": {
     "team": "NO",
     "l5": [
-     [
-      "11/20",
-      "OKC",
-      0,
-      120,
-      126
-     ],
      [
       "11/21",
       "SA",
@@ -1453,28 +1345,28 @@
       0,
       109,
       112
+     ],
+     [
+      "11/30",
+      "SAC",
+      0,
+      113,
+      105
      ]
     ],
     "lines": [
-     "Last 10 games: 2-8 \u00b7 scored 109.8 points a game, allowed 119.8",
-     "Speed: 102.3 possessions a game (a possession = one trip down the court) = fast (league average 99.7)",
-     "Offense: 107.4 points per 100 possessions = 27th best of 30 (league average 112.9)",
-     "Defense: lets in 117.2 points per 100 possessions = 25th best of 30 (lower is better)",
-     "Opponents faced: defenses averaged 14th, offenses 13th of 30. Scored 4.0 per 100 below what those defenses usually allow; allowed 4.1 per 100 more than those offenses usually score",
-     "Home 4-8 (point margin -4.0 per 100 possessions) \u00b7 Road 2-7 (point margin -11.2 per 100 possessions) (this season) \u00b7 2 days rest",
-     "Injury list (ESPN list (no official report yet)): Out: Trey Murphy (18 pts, 33 min), Dejounte Murray (12 pts, 30 min), Herbert Jones (7 pts, 28 min), Yves Missi (7 pts, 25 min) \u00b7 about 43 points a night of rotation scoring is out"
+     "Last 10 games: 3-7 \u00b7 scored 110.0 points a game, allowed 115.8",
+     "Speed: 102.0 possessions a game (a possession = one trip down the court) = fast (league average 99.6)",
+     "Offense: 107.8 points per 100 possessions = 27th best of 30 (league average 112.9)",
+     "Defense: lets in 113.5 points per 100 possessions = 15th best of 30 (lower is better)",
+     "Opponents faced: defenses averaged 14th, offenses 14th of 30. Scored 3.6 per 100 below what those defenses usually allow; allowed 0.9 per 100 more than those offenses usually score",
+     "Home 4-8 (point margin -4.0 per 100 possessions) \u00b7 Road 3-7 (point margin -9.3 per 100 possessions) (this season) \u00b7 1 day rest",
+     "Injury list (ESPN list (no official report yet)): Out: Dejounte Murray (12 pts, 30 min) \u00b7 Questionable: Trey Murphy (18 pts, 33 min), Herbert Jones (7 pts, 28 min), Yves Missi (7 pts, 25 min) \u00b7 about 12 points a night of rotation scoring is out"
     ]
    },
    "away": {
     "team": "LAL",
     "l5": [
-     [
-      "11/18",
-      "UTAH",
-      1,
-      97,
-      109
-     ],
      [
       "11/20",
       "SAC",
@@ -1502,31 +1394,31 @@
       0,
       103,
       95
+     ],
+     [
+      "11/30",
+      "HOU",
+      0,
+      105,
+      110
      ]
     ],
     "lines": [
-     "Last 10 games: 8-2 \u00b7 scored 112.8 points a game, allowed 108.0",
-     "Speed: 99.8 possessions a game (a possession = one trip down the court) = average (league average 99.7)",
-     "Offense: 113.0 points per 100 possessions = 14th best of 30 (league average 112.9)",
-     "Defense: lets in 108.2 points per 100 possessions = 6th best of 30 (lower is better)",
-     "Opponents faced: defenses averaged 15th, offenses 19th of 30. Scored 0.8 per 100 above what those defenses usually allow; allowed 2.0 per 100 less than those offenses usually score",
-     "Home 8-2 (point margin +6.4 per 100 possessions) \u00b7 Road 8-2 (point margin +6.0 per 100 possessions) (this season) \u00b7 2 days rest",
+     "Last 10 games: 7-3 \u00b7 scored 111.2 points a game, allowed 107.4",
+     "Speed: 99.4 possessions a game (a possession = one trip down the court) = average (league average 99.6)",
+     "Offense: 111.9 points per 100 possessions = 15th best of 30 (league average 112.9)",
+     "Defense: lets in 108.1 points per 100 possessions = 6th best of 30 (lower is better)",
+     "Opponents faced: defenses averaged 16th, offenses 18th of 30. Scored 0.7 per 100 below what those defenses usually allow; allowed 3.1 per 100 less than those offenses usually score",
+     "Home 8-2 (point margin +6.4 per 100 possessions) \u00b7 Road 8-3 (point margin +5.0 per 100 possessions) (this season) \u00b7 1 day rest",
      "Injury list (none yet): no rotation player listed"
     ]
    },
-   "matchup": "LAL offense 14th vs NO defense 25th \u00b7 NO offense 27th vs LAL defense 6th (last 10 games, of 30)"
+   "matchup": "LAL offense 15th vs NO defense 15th \u00b7 NO offense 27th vs LAL defense 6th (last 10 games, of 30)"
   },
   "401910082": {
    "home": {
     "team": "OKC",
     "l5": [
-     [
-      "11/20",
-      "NO",
-      1,
-      126,
-      120
-     ],
      [
       "11/22",
       "MIA",
@@ -1554,28 +1446,28 @@
       0,
       111,
       119
+     ],
+     [
+      "11/30",
+      "BKN",
+      0,
+      109,
+      101
      ]
     ],
     "lines": [
-     "Last 10 games: 2-8 \u00b7 scored 113.6 points a game, allowed 117.4",
-     "Speed: 100.9 possessions a game (a possession = one trip down the court) = average (league average 99.7)",
-     "Offense: 112.6 points per 100 possessions = 16th best of 30 (league average 112.9)",
-     "Defense: lets in 116.4 points per 100 possessions = 23rd best of 30 (lower is better)",
-     "Opponents faced: defenses averaged 16th, offenses 18th of 30. Scored 0.5 per 100 above what those defenses usually allow; allowed 5.5 per 100 more than those offenses usually score",
-     "Home 6-2 (point margin +8.7 per 100 possessions) \u00b7 Road 4-8 (point margin -2.4 per 100 possessions) (this season) \u00b7 3 days rest",
+     "Last 10 games: 3-7 \u00b7 scored 114.2 points a game, allowed 115.2",
+     "Speed: 100.2 possessions a game (a possession = one trip down the court) = average (league average 99.6)",
+     "Offense: 114.0 points per 100 possessions = 10th best of 30 (league average 112.9)",
+     "Defense: lets in 115.0 points per 100 possessions = 21st best of 30 (lower is better)",
+     "Opponents faced: defenses averaged 19th, offenses 19th of 30. Scored 0.8 per 100 above what those defenses usually allow; allowed 4.5 per 100 more than those offenses usually score",
+     "Home 6-2 (point margin +8.7 per 100 possessions) \u00b7 Road 5-8 (point margin -1.6 per 100 possessions) (this season) \u00b7 1 day rest",
      "Injury list (ESPN list (no official report yet)): Out: Jalen Williams (14 pts, 25 min), Aday Mara (12 pts, 25 min), Chet Holmgren (11 pts, 30 min), Cason Wallace (10 pts, 24 min), Jaylin Williams (5 pts, 20 min) \u00b7 about 52 points a night of rotation scoring is out"
     ]
    },
    "away": {
     "team": "BKN",
     "l5": [
-     [
-      "11/20",
-      "ORL",
-      1,
-      111,
-      113
-     ],
      [
       "11/23",
       "MIN",
@@ -1603,19 +1495,26 @@
       0,
       118,
       116
+     ],
+     [
+      "11/30",
+      "OKC",
+      1,
+      101,
+      109
      ]
     ],
     "lines": [
-     "Last 10 games: 3-7 \u00b7 scored 112.7 points a game, allowed 123.4",
-     "Speed: 98.9 possessions a game (a possession = one trip down the court) = average (league average 99.7)",
-     "Offense: 113.9 points per 100 possessions = 11th best of 30 (league average 112.9)",
-     "Defense: lets in 124.7 points per 100 possessions = 30th best of 30 (lower is better)",
-     "Opponents faced: defenses averaged 16th, offenses 17th of 30. Scored 1.5 per 100 above what those defenses usually allow; allowed 13.6 per 100 more than those offenses usually score",
-     "Home 1-6 (point margin -11.8 per 100 possessions) \u00b7 Road 4-8 (point margin -6.3 per 100 possessions) (this season) \u00b7 3 days rest",
+     "Last 10 games: 3-7 \u00b7 scored 113.5 points a game, allowed 121.3",
+     "Speed: 98.1 possessions a game (a possession = one trip down the court) = average (league average 99.6)",
+     "Offense: 115.7 points per 100 possessions = 6th best of 30 (league average 112.9)",
+     "Defense: lets in 123.7 points per 100 possessions = 30th best of 30 (lower is better)",
+     "Opponents faced: defenses averaged 16th, offenses 17th of 30. Scored 3.4 per 100 above what those defenses usually allow; allowed 12.2 per 100 more than those offenses usually score",
+     "Home 1-7 (point margin -11.4 per 100 possessions) \u00b7 Road 4-8 (point margin -6.3 per 100 possessions) (this season) \u00b7 1 day rest",
      "Injury list (ESPN list (no official report yet)): Out: Nolan Traore (14 pts, 24 min), Moritz Wagner (8 pts, 16 min) \u00b7 about 23 points a night of rotation scoring is out"
     ]
    },
-   "matchup": "BKN offense 11th vs OKC defense 23rd \u00b7 OKC offense 16th vs BKN defense 30th (last 10 games, of 30)"
+   "matchup": "BKN offense 6th vs OKC defense 21st \u00b7 OKC offense 10th vs BKN defense 30th (last 10 games, of 30)"
   },
   "401910085": {
    "home": {
@@ -1659,12 +1558,12 @@
     ],
     "lines": [
      "Last 10 games: 8-2 \u00b7 scored 116.1 points a game, allowed 110.8",
-     "Speed: 104.0 possessions a game (a possession = one trip down the court) = very fast (league average 99.7)",
-     "Offense: 111.6 points per 100 possessions = 19th best of 30 (league average 112.9)",
+     "Speed: 104.0 possessions a game (a possession = one trip down the court) = very fast (league average 99.6)",
+     "Offense: 111.6 points per 100 possessions = 20th best of 30 (league average 112.9)",
      "Defense: lets in 106.5 points per 100 possessions = 5th best of 30 (lower is better)",
-     "Opponents faced: defenses averaged 16th, offenses 18th of 30. Scored 0.6 per 100 below what those defenses usually allow; allowed 4.2 per 100 less than those offenses usually score",
+     "Opponents faced: defenses averaged 16th, offenses 18th of 30. Scored 0.6 per 100 below what those defenses usually allow; allowed 4.5 per 100 less than those offenses usually score",
      "Home 5-3 (point margin +1.0 per 100 possessions) \u00b7 Road 8-3 (point margin +6.1 per 100 possessions) (this season) \u00b7 2 days rest",
-     "Injury list (ESPN list (no official report yet)): Out: Cj Mccollum (13 pts, 26 min), Jock Landale (8 pts, 18 min) \u00b7 about 21 points a night of rotation scoring is out"
+     "Injury list (ESPN list (no official report yet)): Out: Cj Mccollum (13 pts, 26 min), Jock Landale (8 pts, 18 min) \u00b7 Questionable: Nickeil Alexander Walker (21 pts, 32 min) \u00b7 about 21 points a night of rotation scoring is out"
     ]
    },
    "away": {
@@ -1708,27 +1607,20 @@
     ],
     "lines": [
      "Last 10 games: 3-7 \u00b7 scored 111.4 points a game, allowed 116.0",
-     "Speed: 101.4 possessions a game (a possession = one trip down the court) = fast (league average 99.7)",
-     "Offense: 109.9 points per 100 possessions = 24th best of 30 (league average 112.9)",
+     "Speed: 101.4 possessions a game (a possession = one trip down the court) = fast (league average 99.6)",
+     "Offense: 109.9 points per 100 possessions = 25th best of 30 (league average 112.9)",
      "Defense: lets in 114.4 points per 100 possessions = 18th best of 30 (lower is better)",
-     "Opponents faced: defenses averaged 15th, offenses 13th of 30. Scored 1.8 per 100 below what those defenses usually allow; allowed 1.4 per 100 more than those offenses usually score",
+     "Opponents faced: defenses averaged 15th, offenses 13th of 30. Scored 2.0 per 100 below what those defenses usually allow; allowed 1.5 per 100 more than those offenses usually score",
      "Home 3-7 (point margin -6.4 per 100 possessions) \u00b7 Road 3-7 (point margin -2.0 per 100 possessions) (this season) \u00b7 3 days rest",
      "Injury list (ESPN list (no official report yet)): Out: Tyrese Haliburton (16 pts, 31 min), Ben Sheppard (7 pts, 19 min), Johnny Furphy (5 pts, 21 min) \u00b7 Questionable: T J Mcconnell (7 pts, 14 min) \u00b7 about 28 points a night of rotation scoring is out"
     ]
    },
-   "matchup": "IND offense 24th vs ATL defense 5th \u00b7 ATL offense 19th vs IND defense 18th (last 10 games, of 30)"
+   "matchup": "IND offense 25th vs ATL defense 5th \u00b7 ATL offense 20th vs IND defense 18th (last 10 games, of 30)"
   },
   "401910088": {
    "home": {
     "team": "SA",
     "l5": [
-     [
-      "11/21",
-      "NO",
-      1,
-      114,
-      91
-     ],
      [
       "11/23",
       "SAC",
@@ -1756,16 +1648,23 @@
       1,
       126,
       105
+     ],
+     [
+      "11/30",
+      "MIL",
+      0,
+      125,
+      132
      ]
     ],
     "lines": [
-     "Last 10 games: 8-2 \u00b7 scored 114.7 points a game, allowed 103.8",
-     "Speed: 98.9 possessions a game (a possession = one trip down the court) = average (league average 99.7)",
-     "Offense: 116.0 points per 100 possessions = 6th best of 30 (league average 112.9)",
-     "Defense: lets in 104.9 points per 100 possessions = 3rd best of 30 (lower is better)",
-     "Opponents faced: defenses averaged 16th, offenses 18th of 30. Scored 3.7 per 100 above what those defenses usually allow; allowed 5.9 per 100 less than those offenses usually score",
-     "Home 9-3 (point margin +10.6 per 100 possessions) \u00b7 Road 8-1 (point margin +12.2 per 100 possessions) (this season) \u00b7 2 days rest",
-     "Injury list (ESPN list (no official report yet)): Out: Victor Wembanyama (33 pts, 31 min), Dylan Harper (18 pts, 30 min) \u00b7 about 51 points a night of rotation scoring is out"
+     "Last 10 games: 7-3 \u00b7 scored 114.8 points a game, allowed 105.1",
+     "Speed: 99.3 possessions a game (a possession = one trip down the court) = average (league average 99.6)",
+     "Offense: 115.6 points per 100 possessions = 7th best of 30 (league average 112.9)",
+     "Defense: lets in 105.8 points per 100 possessions = 4th best of 30 (lower is better)",
+     "Opponents faced: defenses averaged 16th, offenses 19th of 30. Scored 3.3 per 100 above what those defenses usually allow; allowed 4.8 per 100 less than those offenses usually score",
+     "Home 9-3 (point margin +10.6 per 100 possessions) \u00b7 Road 8-2 (point margin +10.2 per 100 possessions) (this season) \u00b7 1 day rest",
+     "Injury list (ESPN list (no official report yet)): Questionable: Victor Wembanyama (33 pts, 31 min), Dylan Harper (18 pts, 30 min)"
     ]
    },
    "away": {
@@ -1809,15 +1708,15 @@
     ],
     "lines": [
      "Last 10 games: 3-7 \u00b7 scored 107.4 points a game, allowed 108.8",
-     "Speed: 95.0 possessions a game (a possession = one trip down the court) = very slow (league average 99.7)",
-     "Offense: 113.1 points per 100 possessions = 13th best of 30 (league average 112.9)",
+     "Speed: 95.0 possessions a game (a possession = one trip down the court) = very slow (league average 99.6)",
+     "Offense: 113.1 points per 100 possessions = 14th best of 30 (league average 112.9)",
      "Defense: lets in 114.6 points per 100 possessions = 19th best of 30 (lower is better)",
-     "Opponents faced: defenses averaged 15th, offenses 15th of 30. Scored 1.5 per 100 above what those defenses usually allow; allowed 2.3 per 100 more than those offenses usually score",
+     "Opponents faced: defenses averaged 14th, offenses 15th of 30. Scored 1.6 per 100 above what those defenses usually allow; allowed 2.3 per 100 more than those offenses usually score",
      "Home 4-7 (point margin +5.6 per 100 possessions) \u00b7 Road 4-4 (point margin -3.1 per 100 possessions) (this season) \u00b7 2 days rest",
      "Injury list (ESPN list (no official report yet)): Out: Rj Barrett (20 pts, 35 min), Kawhi Leonard (20 pts, 26 min) \u00b7 Questionable: Allen Graves (7 pts, 22 min) \u00b7 about 40 points a night of rotation scoring is out"
     ]
    },
-   "matchup": "TOR offense 13th vs SA defense 3rd \u00b7 SA offense 6th vs TOR defense 19th (last 10 games, of 30)"
+   "matchup": "TOR offense 14th vs SA defense 4th \u00b7 SA offense 7th vs TOR defense 19th (last 10 games, of 30)"
   },
   "401910083": {
    "home": {
@@ -1861,10 +1760,10 @@
     ],
     "lines": [
      "Last 10 games: 6-4 \u00b7 scored 115.4 points a game, allowed 111.0",
-     "Speed: 100.4 possessions a game (a possession = one trip down the court) = average (league average 99.7)",
-     "Offense: 114.9 points per 100 possessions = 8th best of 30 (league average 112.9)",
-     "Defense: lets in 110.5 points per 100 possessions = 10th best of 30 (lower is better)",
-     "Opponents faced: defenses averaged 19th, offenses 19th of 30. Scored 1.1 per 100 above what those defenses usually allow; allowed 0.0 per 100 more than those offenses usually score",
+     "Speed: 100.4 possessions a game (a possession = one trip down the court) = average (league average 99.6)",
+     "Offense: 114.9 points per 100 possessions = 9th best of 30 (league average 112.9)",
+     "Defense: lets in 110.5 points per 100 possessions = 11th best of 30 (lower is better)",
+     "Opponents faced: defenses averaged 19th, offenses 19th of 30. Scored 1.1 per 100 above what those defenses usually allow; allowed 0.1 per 100 more than those offenses usually score",
      "Home 5-5 (point margin -0.5 per 100 possessions) \u00b7 Road 4-5 (point margin -3.0 per 100 possessions) (this season) \u00b7 2 days rest",
      "Injury list (ESPN list (no official report yet)): Out: Mark Williams (9 pts, 21 min) \u00b7 about 9 points a night of rotation scoring is out"
     ]
@@ -1872,13 +1771,6 @@
    "away": {
     "team": "SAC",
     "l5": [
-     [
-      "11/20",
-      "LAL",
-      0,
-      104,
-      106
-     ],
      [
       "11/21",
       "BOS",
@@ -1906,19 +1798,26 @@
       1,
       98,
       116
+     ],
+     [
+      "11/30",
+      "NO",
+      1,
+      105,
+      113
      ]
     ],
     "lines": [
-     "Last 10 games: 1-9 \u00b7 scored 104.1 points a game, allowed 116.4",
-     "Speed: 99.3 possessions a game (a possession = one trip down the court) = average (league average 99.7)",
+     "Last 10 games: 1-9 \u00b7 scored 103.8 points a game, allowed 116.3",
+     "Speed: 99.1 possessions a game (a possession = one trip down the court) = average (league average 99.6)",
      "Offense: 104.8 points per 100 possessions = 30th best of 30 (league average 112.9)",
-     "Defense: lets in 117.2 points per 100 possessions = 26th best of 30 (lower is better)",
-     "Opponents faced: defenses averaged 10th, offenses 12th of 30. Scored 4.6 per 100 below what those defenses usually allow; allowed 3.9 per 100 more than those offenses usually score",
-     "Home 1-11 (point margin -12.4 per 100 possessions) \u00b7 Road 1-6 (point margin -14.1 per 100 possessions) (this season) \u00b7 2 days rest",
+     "Defense: lets in 117.4 points per 100 possessions = 26th best of 30 (lower is better)",
+     "Opponents faced: defenses averaged 11th, offenses 13th of 30. Scored 4.9 per 100 below what those defenses usually allow; allowed 4.5 per 100 more than those offenses usually score",
+     "Home 1-12 (point margin -12.1 per 100 possessions) \u00b7 Road 1-6 (point margin -14.1 per 100 possessions) (this season) \u00b7 1 day rest",
      "Injury list (ESPN list (no official report yet)): Out: Zach Lavine (18 pts, 32 min), Maxime Raynaud (17 pts, 33 min) \u00b7 about 36 points a night of rotation scoring is out"
     ]
    },
-   "matchup": "SAC offense 30th vs PHX defense 10th \u00b7 PHX offense 8th vs SAC defense 26th (last 10 games, of 30)"
+   "matchup": "SAC offense 30th vs PHX defense 11th \u00b7 PHX offense 9th vs SAC defense 26th (last 10 games, of 30)"
   },
   "401910084": {
    "home": {
@@ -1962,12 +1861,12 @@
     ],
     "lines": [
      "Last 10 games: 2-8 \u00b7 scored 106.3 points a game, allowed 115.7",
-     "Speed: 99.2 possessions a game (a possession = one trip down the court) = average (league average 99.7)",
+     "Speed: 99.2 possessions a game (a possession = one trip down the court) = average (league average 99.6)",
      "Offense: 107.2 points per 100 possessions = 28th best of 30 (league average 112.9)",
-     "Defense: lets in 116.7 points per 100 possessions = 24th best of 30 (lower is better)",
-     "Opponents faced: defenses averaged 14th, offenses 15th of 30. Scored 4.4 per 100 below what those defenses usually allow; allowed 4.4 per 100 more than those offenses usually score",
+     "Defense: lets in 116.7 points per 100 possessions = 25th best of 30 (lower is better)",
+     "Opponents faced: defenses averaged 14th, offenses 15th of 30. Scored 4.6 per 100 below what those defenses usually allow; allowed 4.3 per 100 more than those offenses usually score",
      "Home 4-5 (point margin +0.0 per 100 possessions) \u00b7 Road 0-10 (point margin -12.9 per 100 possessions) (this season) \u00b7 2 days rest",
-     "Injury list (ESPN list (no official report yet)): Out: Jordan Miller (11 pts, 24 min), Bradley Beal (8 pts, 20 min) \u00b7 Questionable: Yanic Konan Niederhauser (5 pts, 14 min) \u00b7 about 19 points a night of rotation scoring is out"
+     "Injury list (ESPN list (no official report yet)): Out: Jordan Miller (11 pts, 24 min), Bradley Beal (8 pts, 20 min), Yanic Konan Niederhauser (5 pts, 14 min) \u00b7 about 19 points a night of rotation scoring is out"
     ]
    },
    "away": {
@@ -2011,15 +1910,318 @@
     ],
     "lines": [
      "Last 10 games: 7-3 \u00b7 scored 113.4 points a game, allowed 104.5",
-     "Speed: 101.7 possessions a game (a possession = one trip down the court) = fast (league average 99.7)",
-     "Offense: 111.5 points per 100 possessions = 20th best of 30 (league average 112.9)",
+     "Speed: 101.7 possessions a game (a possession = one trip down the court) = fast (league average 99.6)",
+     "Offense: 111.5 points per 100 possessions = 21st best of 30 (league average 112.9)",
      "Defense: lets in 102.7 points per 100 possessions = 1st best of 30 (lower is better)",
-     "Opponents faced: defenses averaged 14th, offenses 14th of 30. Scored 0.1 per 100 below what those defenses usually allow; allowed 10.0 per 100 less than those offenses usually score",
+     "Opponents faced: defenses averaged 14th, offenses 14th of 30. Scored 0.1 per 100 below what those defenses usually allow; allowed 9.9 per 100 less than those offenses usually score",
      "Home 9-4 (point margin +10.2 per 100 possessions) \u00b7 Road 6-2 (point margin +9.3 per 100 possessions) (this season) \u00b7 2 days rest",
      "Injury list (ESPN list (no official report yet)): Out: Anthony Edwards (24 pts, 33 min), Lamelo Ball (17 pts, 30 min), Donte Divincenzo (10 pts, 25 min), Jaylen Clark (5 pts, 16 min) \u00b7 about 57 points a night of rotation scoring is out"
     ]
    },
-   "matchup": "MIN offense 20th vs LAC defense 24th \u00b7 LAC offense 28th vs MIN defense 1st (last 10 games, of 30)"
+   "matchup": "MIN offense 21st vs LAC defense 25th \u00b7 LAC offense 28th vs MIN defense 1st (last 10 games, of 30)"
+  },
+  "401910086": {
+   "home": {
+    "team": "MIA",
+    "l5": [
+     [
+      "11/18",
+      "MIL",
+      1,
+      137,
+      130
+     ],
+     [
+      "11/22",
+      "OKC",
+      1,
+      123,
+      113
+     ],
+     [
+      "11/25",
+      "PHI",
+      0,
+      104,
+      111
+     ],
+     [
+      "11/27",
+      "NY",
+      0,
+      108,
+      105
+     ],
+     [
+      "11/29",
+      "CLE",
+      0,
+      124,
+      119
+     ]
+    ],
+    "lines": [
+     "Last 10 games: 9-1 \u00b7 scored 122.3 points a game, allowed 114.3",
+     "Speed: 101.6 possessions a game (a possession = one trip down the court) = fast (league average 99.6)",
+     "Offense: 120.4 points per 100 possessions = 3rd best of 30 (league average 112.9)",
+     "Defense: lets in 112.5 points per 100 possessions = 14th best of 30 (lower is better)",
+     "Opponents faced: defenses averaged 17th, offenses 15th of 30. Scored 7.6 per 100 above what those defenses usually allow; allowed 0.3 per 100 more than those offenses usually score",
+     "Home 6-3 (point margin +4.4 per 100 possessions) \u00b7 Road 6-4 (point margin -1.9 per 100 possessions) (this season) \u00b7 3 days rest",
+     "Injury list (ESPN list (no official report yet)): Questionable: Giannis Antetokounmpo (29 pts, 32 min), Pelle Larsson (11 pts, 28 min)"
+    ]
+   },
+   "away": {
+    "team": "WSH",
+    "l5": [
+     [
+      "11/20",
+      "CHI",
+      0,
+      98,
+      94
+     ],
+     [
+      "11/22",
+      "ORL",
+      1,
+      116,
+      96
+     ],
+     [
+      "11/24",
+      "BOS",
+      1,
+      116,
+      131
+     ],
+     [
+      "11/28",
+      "ORL",
+      1,
+      91,
+      116
+     ],
+     [
+      "11/30",
+      "CHA",
+      0,
+      103,
+      115
+     ]
+    ],
+    "lines": [
+     "Last 10 games: 3-7 \u00b7 scored 110.7 points a game, allowed 119.2",
+     "Speed: 99.2 possessions a game (a possession = one trip down the court) = average (league average 99.6)",
+     "Offense: 111.6 points per 100 possessions = 19th best of 30 (league average 112.9)",
+     "Defense: lets in 120.2 points per 100 possessions = 29th best of 30 (lower is better)",
+     "Opponents faced: defenses averaged 13th, offenses 16th of 30. Scored 0.4 per 100 above what those defenses usually allow; allowed 8.0 per 100 more than those offenses usually score",
+     "Home 3-7 (point margin -6.4 per 100 possessions) \u00b7 Road 4-7 (point margin -7.2 per 100 possessions) (this season) \u00b7 2 days rest",
+     "Injury list (ESPN list (no official report yet)): Out: Tristan Vukcevic (14 pts, 17 min), Jamir Watkins (11 pts, 25 min), Justin Champagnie (10 pts, 22 min) \u00b7 about 35 points a night of rotation scoring is out"
+    ]
+   },
+   "matchup": "WSH offense 19th vs MIA defense 14th \u00b7 MIA offense 3rd vs WSH defense 29th (last 10 games, of 30)"
+  },
+  "401910087": {
+   "home": {
+    "team": "CHI",
+    "l5": [
+     [
+      "11/20",
+      "WSH",
+      1,
+      94,
+      98
+     ],
+     [
+      "11/22",
+      "DEN",
+      1,
+      145,
+      151
+     ],
+     [
+      "11/23",
+      "CLE",
+      1,
+      122,
+      108
+     ],
+     [
+      "11/25",
+      "CHA",
+      0,
+      107,
+      105
+     ],
+     [
+      "11/28",
+      "IND",
+      1,
+      108,
+      107
+     ]
+    ],
+    "lines": [
+     "Last 10 games: 6-4 \u00b7 scored 118.9 points a game, allowed 114.9",
+     "Speed: 102.9 possessions a game (a possession = one trip down the court) = very fast (league average 99.6)",
+     "Offense: 115.6 points per 100 possessions = 8th best of 30 (league average 112.9)",
+     "Defense: lets in 111.7 points per 100 possessions = 12th best of 30 (lower is better)",
+     "Opponents faced: defenses averaged 17th, offenses 15th of 30. Scored 3.3 per 100 above what those defenses usually allow; allowed 0.2 per 100 less than those offenses usually score",
+     "Home 3-6 (point margin -0.8 per 100 possessions) \u00b7 Road 4-6 (point margin -9.7 per 100 possessions) (this season) \u00b7 4 days rest",
+     "Injury list (ESPN list (no official report yet)): Out: Norman Powell (21 pts, 30 min), Caleb Wilson (19 pts, 31 min) \u00b7 about 40 points a night of rotation scoring is out"
+    ]
+   },
+   "away": {
+    "team": "CLE",
+    "l5": [
+     [
+      "11/18",
+      "MEM",
+      1,
+      121,
+      124
+     ],
+     [
+      "11/20",
+      "IND",
+      1,
+      128,
+      119
+     ],
+     [
+      "11/23",
+      "CHI",
+      0,
+      108,
+      122
+     ],
+     [
+      "11/25",
+      "NY",
+      0,
+      102,
+      121
+     ],
+     [
+      "11/29",
+      "MIA",
+      1,
+      119,
+      124
+     ]
+    ],
+    "lines": [
+     "Last 10 games: 4-6 \u00b7 scored 117.9 points a game, allowed 120.6",
+     "Speed: 100.5 possessions a game (a possession = one trip down the court) = average (league average 99.6)",
+     "Offense: 117.3 points per 100 possessions = 5th best of 30 (league average 112.9)",
+     "Defense: lets in 120.0 points per 100 possessions = 28th best of 30 (lower is better)",
+     "Opponents faced: defenses averaged 16th, offenses 16th of 30. Scored 4.9 per 100 above what those defenses usually allow; allowed 8.1 per 100 more than those offenses usually score",
+     "Home 7-4 (point margin +4.0 per 100 possessions) \u00b7 Road 2-7 (point margin -4.7 per 100 possessions) (this season) \u00b7 3 days rest",
+     "Injury list (ESPN list (no official report yet)): Out: Evan Mobley (16 pts, 32 min), Norchad Omier (3 pts, 12 min) \u00b7 about 16 points a night of rotation scoring is out"
+    ]
+   },
+   "matchup": "CLE offense 5th vs CHI defense 12th \u00b7 CHI offense 8th vs CLE defense 28th (last 10 games, of 30)"
+  },
+  "401910089": {
+   "home": {
+    "team": "POR",
+    "l5": [
+     [
+      "11/21",
+      "NY",
+      0,
+      96,
+      97
+     ],
+     [
+      "11/23",
+      "PHI",
+      0,
+      128,
+      111
+     ],
+     [
+      "11/25",
+      "SA",
+      1,
+      116,
+      111
+     ],
+     [
+      "11/27",
+      "GS",
+      1,
+      116,
+      94
+     ],
+     [
+      "11/29",
+      "NO",
+      1,
+      112,
+      109
+     ]
+    ],
+    "lines": [
+     "Last 10 games: 7-3 \u00b7 scored 113.3 points a game, allowed 106.3",
+     "Speed: 101.3 possessions a game (a possession = one trip down the court) = fast (league average 99.6)",
+     "Offense: 111.9 points per 100 possessions = 16th best of 30 (league average 112.9)",
+     "Defense: lets in 105.0 points per 100 possessions = 3rd best of 30 (lower is better)",
+     "Opponents faced: defenses averaged 13th, offenses 16th of 30. Scored 1.2 per 100 above what those defenses usually allow; allowed 6.6 per 100 less than those offenses usually score",
+     "Home 6-2 (point margin +7.1 per 100 possessions) \u00b7 Road 8-4 (point margin +6.7 per 100 possessions) (this season) \u00b7 3 days rest",
+     "Injury list (ESPN list (no official report yet)): Out: Damian Lillard (21 pts, 30 min), Shaedon Sharpe (9 pts, 17 min) \u00b7 Questionable: Deni Avdija (24 pts, 31 min), Robert Williams (6 pts, 17 min) \u00b7 about 30 points a night of rotation scoring is out"
+    ]
+   },
+   "away": {
+    "team": "UTAH",
+    "l5": [
+     [
+      "11/20",
+      "PHX",
+      1,
+      101,
+      111
+     ],
+     [
+      "11/22",
+      "DAL",
+      1,
+      114,
+      116
+     ],
+     [
+      "11/23",
+      "LAL",
+      0,
+      94,
+      109
+     ],
+     [
+      "11/27",
+      "DEN",
+      1,
+      107,
+      120
+     ],
+     [
+      "11/29",
+      "PHX",
+      1,
+      112,
+      105
+     ]
+    ],
+    "lines": [
+     "Last 10 games: 3-7 \u00b7 scored 109.7 points a game, allowed 112.3",
+     "Speed: 98.2 possessions a game (a possession = one trip down the court) = average (league average 99.6)",
+     "Offense: 111.7 points per 100 possessions = 18th best of 30 (league average 112.9)",
+     "Defense: lets in 114.3 points per 100 possessions = 17th best of 30 (lower is better)",
+     "Opponents faced: defenses averaged 15th, offenses 12th of 30. Scored 0.3 per 100 below what those defenses usually allow; allowed 0.6 per 100 more than those offenses usually score",
+     "Home 2-10 (point margin -7.3 per 100 possessions) \u00b7 Road 2-7 (point margin -6.7 per 100 possessions) (this season) \u00b7 3 days rest",
+     "Injury list (ESPN list (no official report yet)): Out: Lauri Markkanen (20 pts, 28 min), Jaren Jackson (19 pts, 25 min), Svi Mykhailiuk (11 pts, 25 min) \u00b7 about 50 points a night of rotation scoring is out"
+    ]
+   },
+   "matchup": "UTAH offense 18th vs POR defense 3rd \u00b7 POR offense 16th vs UTAH defense 17th (last 10 games, of 30)"
   }
  }
 }

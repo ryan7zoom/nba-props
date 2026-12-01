@@ -1,5 +1,5 @@
 {
-  "run": "02/12/2026 00:17 GMT+8",
+  "run": "02/12/2026 03:27 GMT+8",
   "ok": true,
   "errors": [],
   "warnings": [
@@ -33,17 +33,13 @@
   "events_upcoming": 20,
   "games_with_lines": 8,
   "players_with_lines": 102,
-  "book_players_unmatched": 3,
-  "unmatched_examples": [
-    "ja morant",
-    "nicolas claxton",
-    "tyrese haliburton"
-  ],
-  "requests_this_run": 33,
-  "games_reused_from_cache": 0,
-  "requests_left_today": 673,
+  "book_players_unmatched": 0,
+  "unmatched_examples": [],
+  "requests_this_run": 25,
+  "games_reused_from_cache": 8,
+  "requests_left_today": 602,
   "daily_limit": 1000,
-  "history_rows_added": 1178,
+  "history_rows_added": 0,
   "markets_priced": {
     "pts": 102,
     "pra": 83,
