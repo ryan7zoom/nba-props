@@ -1,125 +1,13 @@
 {
- "generated_utc": "2026-11-30T20:20Z",
- "generated": "01/12/2026 04:20 GMT+8",
+ "generated_utc": "2026-12-01T01:37Z",
+ "generated": "01/12/2026 09:37 GMT+8",
  "top_n": 5,
- "locked_by_manual_run": false,
- "days": [
-  {
-   "game_date": "2026-11-30",
-   "value": [
-    {
-     "game_date": "2026-11-30",
-     "player": "Jaime Jaquez Jr.",
-     "team": "MIL",
-     "opp": "SA",
-     "market": "ast",
-     "line": 2.5,
-     "book": "fanduel",
-     "price": -118,
-     "our_p": 0.5592,
-     "market_p": 0.504,
-     "blend_p": 0.5592,
-     "edge": 0.0331,
-     "tipoff_utc": "2026-12-01T01:00Z",
-     "frozen": "1",
-     "logged_utc": "2026-11-30T14:06Z",
-     "all_lines": [
-      [
-       2.5,
-       -114,
-       -118
-      ]
-     ],
-     "mean": 3.82,
-     "p_play": 1.0,
-     "side": "o",
-     "list": "value",
-     "level": null,
-     "source": "",
-     "calibration": "market blend only",
-     "p_appear": 0.89,
-     "locked": true,
-     "market_label": "assists"
-    },
-    {
-     "game_date": "2026-11-30",
-     "player": "Jayson Tatum",
-     "team": "BOS",
-     "opp": "DAL",
-     "market": "pts",
-     "line": 27.5,
-     "book": "draftkings",
-     "price": -114,
-     "our_p": 0.5549,
-     "market_p": 0.5087,
-     "blend_p": 0.5549,
-     "edge": 0.0417,
-     "tipoff_utc": "2026-12-01T01:00Z",
-     "frozen": "1",
-     "logged_utc": "2026-11-30T14:06Z",
-     "all_lines": [
-      [
-       27.5,
-       -114,
-       -106
-      ]
-     ],
-     "mean": 23.98,
-     "p_play": 1.0,
-     "side": "u",
-     "list": "value",
-     "level": null,
-     "source": "",
-     "calibration": "market blend only",
-     "p_appear": 0.89,
-     "locked": true,
-     "market_label": "points"
-    },
-    {
-     "game_date": "2026-11-30",
-     "team": "SA",
-     "opp": "MIL",
-     "player": "De'Aaron Fox",
-     "athlete_id": "4066259",
-     "market": "pts",
-     "line": 12.5,
-     "side": "o",
-     "book": "fanduel",
-     "price": -108,
-     "our_p": 0.5517,
-     "raw_p": 0.7254,
-     "market_p": 0.4858,
-     "dec": 1.926,
-     "edge": 0.0625,
-     "mean": 17.75,
-     "p_play": 1.0,
-     "p_appear": 0.89,
-     "tipoff_utc": "2026-12-01T01:00Z",
-     "event_id": "401910066",
-     "blend_p": 0.5517,
-     "all_lines": [
-      [
-       12.5,
-       -122,
-       -108
-      ]
-     ],
-     "list": "value",
-     "frozen": "0",
-     "locked": false,
-     "logged_utc": "2026-11-30T20:20Z",
-     "calibration": "market blend only",
-     "level": null,
-     "market_label": "points"
-    }
-   ],
-   "safe": []
-  }
- ],
+ "locked_by_manual_run": true,
+ "days": [],
  "calibration": {
   "mode": "market blend only",
   "rows": 6885,
-  "fitted_at": "01/12/2026 04:19 GMT+8"
+  "fitted_at": "01/12/2026 09:37 GMT+8"
  },
  "rules": {
   "min_edge": 0.03,
