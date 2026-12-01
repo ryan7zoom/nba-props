@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-01T09:54Z",
- "generated": "01/12/2026 17:54 GMT+8",
+ "generated_utc": "2026-12-01T11:55Z",
+ "generated": "01/12/2026 19:55 GMT+8",
  "top_n": 5,
  "locked_by_manual_run": false,
  "days": [
@@ -13,36 +13,36 @@
      "opp": "TOR",
      "player": "Reed Sheppard",
      "athlete_id": "4711272",
-     "market": "pa",
-     "line": 15.5,
+     "market": "pra",
+     "line": 18.5,
      "side": "u",
      "book": "fanduel",
-     "price": -108,
-     "our_p": 0.5893,
-     "raw_p": 0.8062,
-     "market_p": 0.507,
-     "dec": 1.926,
-     "edge": 0.1349,
-     "mean": 10.32,
+     "price": -112,
+     "our_p": 0.6003,
+     "raw_p": 0.8474,
+     "market_p": 0.5066,
+     "dec": 1.893,
+     "edge": 0.1363,
+     "mean": 11.63,
      "p_play": 1.0,
      "p_appear": 0.818,
      "tipoff_utc": "2026-12-02T01:30Z",
      "event_id": "401910072",
-     "blend_p": 0.5893,
+     "blend_p": 0.6003,
      "all_lines": [
       [
-       15.5,
-       -108,
-       -102
+       18.5,
+       -112,
+       -106
       ]
      ],
      "list": "value",
      "frozen": "0",
      "locked": false,
-     "logged_utc": "2026-12-01T09:54Z",
+     "logged_utc": "2026-12-01T11:55Z",
      "calibration": "market blend only",
      "level": null,
-     "market_label": "P+A"
+     "market_label": "PRA"
     },
     {
      "game_date": "2026-12-01",
@@ -50,36 +50,36 @@
      "opp": "TOR",
      "player": "Tari Eason",
      "athlete_id": "4433192",
-     "market": "pr",
-     "line": 17.5,
+     "market": "pts",
+     "line": 11.5,
      "side": "u",
      "book": "draftkings",
-     "price": -106,
-     "our_p": 0.5638,
-     "raw_p": 0.7652,
-     "market_p": 0.4873,
-     "dec": 1.943,
-     "edge": 0.0956,
-     "mean": 12.9,
+     "price": -121,
+     "our_p": 0.5885,
+     "raw_p": 0.7747,
+     "market_p": 0.5178,
+     "dec": 1.826,
+     "edge": 0.0748,
+     "mean": 7.94,
      "p_play": 1.0,
      "p_appear": 0.891,
      "tipoff_utc": "2026-12-02T01:30Z",
      "event_id": "401910072",
-     "blend_p": 0.5638,
+     "blend_p": 0.5885,
      "all_lines": [
       [
-       17.5,
-       -106,
-       -118
+       11.5,
+       -121,
+       -104
       ]
      ],
      "list": "value",
      "frozen": "0",
      "locked": false,
-     "logged_utc": "2026-12-01T09:54Z",
+     "logged_utc": "2026-12-01T11:55Z",
      "calibration": "market blend only",
      "level": null,
-     "market_label": "P+R"
+     "market_label": "points"
     },
     {
      "game_date": "2026-12-01",
@@ -91,69 +91,32 @@
      "line": 27.5,
      "side": "u",
      "book": "draftkings",
-     "price": -106,
-     "our_p": 0.5548,
+     "price": -112,
+     "our_p": 0.5596,
      "raw_p": 0.6994,
-     "market_p": 0.5,
-     "dec": 1.943,
-     "edge": 0.0783,
+     "market_p": 0.5066,
+     "dec": 1.893,
+     "edge": 0.0593,
      "mean": 23.45,
      "p_play": 1.0,
      "p_appear": 0.891,
      "tipoff_utc": "2026-12-02T00:00Z",
      "event_id": "401910068",
-     "blend_p": 0.5548,
+     "blend_p": 0.5596,
      "all_lines": [
       [
        27.5,
-       -106,
+       -112,
        -106
       ]
      ],
      "list": "value",
      "frozen": "0",
      "locked": false,
-     "logged_utc": "2026-12-01T09:54Z",
+     "logged_utc": "2026-12-01T11:55Z",
      "calibration": "market blend only",
      "level": null,
      "market_label": "PRA"
-    },
-    {
-     "game_date": "2026-12-01",
-     "team": "UTAH",
-     "opp": "GS",
-     "player": "Keyonte George",
-     "athlete_id": "4433627",
-     "market": "ast",
-     "line": 5.5,
-     "side": "o",
-     "book": "fanduel",
-     "price": -118,
-     "our_p": 0.5735,
-     "raw_p": 0.6675,
-     "market_p": 0.5378,
-     "dec": 1.847,
-     "edge": 0.0595,
-     "mean": 6.98,
-     "p_play": 1.0,
-     "p_appear": 0.891,
-     "tipoff_utc": "2026-12-02T03:00Z",
-     "event_id": "401910075",
-     "blend_p": 0.5735,
-     "all_lines": [
-      [
-       5.5,
-       115,
-       -118
-      ]
-     ],
-     "list": "value",
-     "frozen": "0",
-     "locked": false,
-     "logged_utc": "2026-12-01T09:54Z",
-     "calibration": "market blend only",
-     "level": null,
-     "market_label": "assists"
     },
     {
      "game_date": "2026-12-01",
@@ -187,10 +150,47 @@
      "list": "value",
      "frozen": "0",
      "locked": false,
-     "logged_utc": "2026-12-01T09:54Z",
+     "logged_utc": "2026-12-01T11:55Z",
      "calibration": "market blend only",
      "level": null,
      "market_label": "PRA"
+    },
+    {
+     "game_date": "2026-12-01",
+     "team": "MIN",
+     "opp": "POR",
+     "player": "Bones Hyland",
+     "athlete_id": "4592492",
+     "market": "pr",
+     "line": 16.5,
+     "side": "u",
+     "book": "draftkings",
+     "price": -113,
+     "our_p": 0.5562,
+     "raw_p": 0.6841,
+     "market_p": 0.5076,
+     "dec": 1.885,
+     "edge": 0.0483,
+     "mean": 13.64,
+     "p_play": 1.0,
+     "p_appear": 0.818,
+     "tipoff_utc": "2026-12-02T04:00Z",
+     "event_id": "401910074",
+     "blend_p": 0.5562,
+     "all_lines": [
+      [
+       16.5,
+       -113,
+       -106
+      ]
+     ],
+     "list": "value",
+     "frozen": "0",
+     "locked": false,
+     "logged_utc": "2026-12-01T11:55Z",
+     "calibration": "market blend only",
+     "level": null,
+     "market_label": "P+R"
     }
    ],
    "safe": []
@@ -199,7 +199,7 @@
  "calibration": {
   "mode": "market blend only",
   "rows": 7291,
-  "fitted_at": "01/12/2026 17:54 GMT+8"
+  "fitted_at": "01/12/2026 19:54 GMT+8"
  },
  "rules": {
   "min_edge": 0.03,

@@ -1,5 +1,5 @@
 {
-  "run": "01/12/2026 17:54 GMT+8",
+  "run": "01/12/2026 19:54 GMT+8",
   "games_with_lines": 8,
   "warnings": [
     "IND at CLE: no team total lines (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys []); using game total and spread",
@@ -33,7 +33,7 @@
           null,
           "Over",
           237.5,
-          -110
+          -112
         ],
         [
           "draftkings",
@@ -41,7 +41,7 @@
           null,
           "Under",
           237.5,
-          -110
+          -108
         ],
         [
           "draftkings",
@@ -49,7 +49,7 @@
           null,
           "Over",
           107.5,
-          -512
+          -540
         ],
         [
           "draftkings",
@@ -57,7 +57,7 @@
           null,
           "Under",
           107.5,
-          363
+          378
         ],
         [
           "draftkings",
@@ -65,7 +65,7 @@
           null,
           "Over",
           108.5,
-          -435
+          -451
         ],
         [
           "draftkings",
@@ -73,7 +73,7 @@
           null,
           "Under",
           108.5,
-          317
+          327
         ],
         [
           "draftkings",
@@ -81,7 +81,7 @@
           null,
           "Over",
           109.5,
-          -366
+          -382
         ],
         [
           "draftkings",
@@ -89,7 +89,7 @@
           null,
           "Under",
           109.5,
-          274
+          284
         ],
         [
           "draftkings",
@@ -97,7 +97,7 @@
           null,
           "Over",
           110.5,
-          -310
+          -322
         ],
         [
           "draftkings",
@@ -105,7 +105,7 @@
           null,
           "Under",
           110.5,
-          237
+          245
         ],
         [
           "draftkings",
@@ -113,7 +113,7 @@
           null,
           "Over",
           111.5,
-          -404
+          -425
         ],
         [
           "draftkings",
@@ -121,7 +121,7 @@
           null,
           "Under",
           111.5,
-          298
+          311
         ],
         [
           "draftkings",
@@ -129,7 +129,7 @@
           null,
           "Over",
           111.5,
-          -264
+          -273
         ],
         [
           "draftkings",
@@ -137,7 +137,7 @@
           null,
           "Under",
           111.5,
-          205
+          211
         ]
       ]
     },
