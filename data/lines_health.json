@@ -1,5 +1,5 @@
 {
-  "run": "02/12/2026 18:56 GMT+8",
+  "run": "03/12/2026 00:46 GMT+8",
   "ok": true,
   "errors": [],
   "warnings": [
@@ -8,31 +8,34 @@
     "CLE at CHI: nothing for the full market list, retrying points + PRA only",
     "CLE at CHI: no player lines posted yet (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])",
     "UTAH at POR: nothing for the full market list, retrying points + PRA only",
-    "UTAH at POR: no player lines posted yet (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])"
+    "UTAH at POR: no player lines posted yet (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])",
+    "PHI at ATL: nothing for the full market list, retrying points + PRA only",
+    "PHI at ATL: no player lines posted yet (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])",
+    "SA at DAL: nothing for the full market list, retrying points + PRA only",
+    "SA at DAL: no player lines posted yet (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])"
   ],
-  "warning_count": 6,
+  "warning_count": 10,
   "events_listed": 76,
-  "events_upcoming": 14,
+  "events_upcoming": 16,
   "games_with_lines": 11,
-  "players_with_lines": 127,
-  "book_players_unmatched": 3,
+  "players_with_lines": 131,
+  "book_players_unmatched": 2,
   "unmatched_examples": [
     "cam johnson",
-    "josh hart",
     "maxime raynaud"
   ],
-  "requests_this_run": 14,
-  "games_reused_from_cache": 4,
-  "requests_left_today": 868,
+  "requests_this_run": 22,
+  "games_reused_from_cache": 0,
+  "requests_left_today": 819,
   "daily_limit": 1000,
-  "history_rows_added": 931,
+  "history_rows_added": 1613,
   "markets_priced": {
-    "pts": 127,
-    "pra": 107,
-    "reb": 126,
-    "ast": 102,
-    "pr": 126,
-    "pa": 107,
-    "ar": 107
+    "pts": 131,
+    "pra": 114,
+    "reb": 127,
+    "ast": 105,
+    "pr": 130,
+    "pa": 112,
+    "ar": 110
   }
 }
