@@ -1,32 +1,32 @@
 {
-  "fitted_at": "02/12/2026 09:57 GMT+8",
-  "rows": 7291,
+  "fitted_at": "02/12/2026 12:36 GMT+8",
+  "rows": 7732,
   "skipped_integer_lines": 0,
-  "skipped_no_result": 1312,
+  "skipped_no_result": 1005,
   "holdout": {
-    "split_date": "2026-11-19",
-    "train_rows": 3327,
-    "test_rows": 3964,
+    "split_date": "2026-11-20",
+    "train_rows": 3408,
+    "test_rows": 4324,
     "scores": {
       "raw model": {
-        "logloss": 0.69346,
-        "brier": 0.25006,
-        "rows": 3964
+        "logloss": 0.69225,
+        "brier": 0.24947,
+        "rows": 4324
       },
       "market blend only": {
-        "logloss": 0.68771,
-        "brier": 0.24731,
-        "rows": 3964
+        "logloss": 0.68732,
+        "brier": 0.24712,
+        "rows": 4324
       },
       "recalibrated": {
-        "logloss": 0.68982,
-        "brier": 0.24835,
-        "rows": 3964
+        "logloss": 0.68934,
+        "brier": 0.24811,
+        "rows": 4324
       },
       "recalibrated + market blend": {
-        "logloss": 0.68804,
-        "brier": 0.24747,
-        "rows": 3964
+        "logloss": 0.6879,
+        "brier": 0.2474,
+        "rows": 4324
       }
     },
     "chosen": "market blend only",
@@ -34,22 +34,34 @@
   },
   "calibration": {
     "mode": "market blend only",
-    "rows": 7291,
+    "rows": 7732,
     "global": {
       "knots": [],
-      "w": 0.275
+      "w": 0.3
     },
     "by_market": {
       "pts": {
         "knots": [],
-        "w": 0.275,
-        "rows": 2788,
+        "w": 0.3,
+        "rows": 2862,
+        "reliability": []
+      },
+      "reb": {
+        "knots": [],
+        "w": 0.3,
+        "rows": 564,
+        "reliability": []
+      },
+      "pr": {
+        "knots": [],
+        "w": 0.3,
+        "rows": 566,
         "reliability": []
       },
       "pra": {
         "knots": [],
-        "w": 0.275,
-        "rows": 2252,
+        "w": 0.3,
+        "rows": 2315,
         "reliability": []
       }
     }

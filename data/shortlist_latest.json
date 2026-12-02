@@ -1,185 +1,47 @@
 {
- "generated_utc": "2026-12-02T01:57Z",
- "generated": "02/12/2026 09:57 GMT+8",
+ "generated_utc": "2026-12-02T04:36Z",
+ "generated": "02/12/2026 12:36 GMT+8",
  "top_n": 5,
- "locked_by_manual_run": true,
+ "locked_by_manual_run": false,
  "days": [
   {
-   "game_date": "2026-12-01",
+   "game_date": "2026-12-02",
    "value": [
     {
-     "game_date": "2026-12-01",
-     "player": "Brandon Ingram",
-     "team": "LAC",
-     "opp": "PHX",
-     "market": "pra",
-     "line": 27.5,
-     "book": "draftkings",
-     "price": -110,
-     "our_p": 0.5507,
-     "market_p": 0.4979,
-     "blend_p": 0.5507,
-     "edge": 0.0513,
-     "tipoff_utc": "2026-12-02T02:00Z",
-     "frozen": "1",
-     "logged_utc": "2026-12-01T19:27Z",
-     "all_lines": [
-      [
-       27.5,
-       -110,
-       -112
-      ]
-     ],
-     "mean": 23.75,
-     "p_play": 1.0,
-     "side": "u",
-     "list": "value",
-     "level": null,
-     "source": "",
-     "calibration": "market blend only",
-     "p_appear": 0.891,
-     "locked": true,
-     "market_label": "PRA"
-    },
-    {
-     "game_date": "2026-12-01",
-     "player": "Isaac Okoro",
-     "team": "CHI",
-     "opp": "NY",
-     "market": "pts",
-     "line": 9.5,
-     "book": "draftkings",
-     "price": -119,
-     "our_p": 0.5654,
-     "market_p": 0.5257,
-     "blend_p": 0.5654,
-     "edge": 0.0405,
-     "tipoff_utc": "2026-12-02T01:00Z",
-     "frozen": "1",
-     "logged_utc": "2026-12-01T19:27Z",
-     "all_lines": [
-      [
-       9.5,
-       -119,
-       104
-      ]
-     ],
-     "mean": 7.98,
-     "p_play": 1.0,
-     "side": "u",
-     "list": "value",
-     "level": null,
-     "source": "",
-     "calibration": "market blend only",
-     "p_appear": 0.891,
-     "locked": true,
-     "market_label": "points"
-    },
-    {
-     "game_date": "2026-12-01",
-     "player": "Ivica Zubac",
-     "team": "IND",
-     "opp": "CLE",
-     "market": "pra",
-     "line": 27.5,
+     "game_date": "2026-12-02",
+     "team": "OKC",
+     "opp": "BKN",
+     "player": "Aday Mara",
+     "athlete_id": "5174983",
+     "market": "pr",
+     "line": 14.5,
+     "side": "o",
      "book": "fanduel",
      "price": -118,
-     "our_p": 0.5592,
+     "our_p": 0.5576,
+     "raw_p": 0.678,
      "market_p": 0.5061,
-     "blend_p": 0.5592,
-     "edge": 0.0332,
-     "tipoff_utc": "2026-12-02T00:00Z",
-     "frozen": "1",
-     "logged_utc": "2026-12-01T19:27Z",
-     "all_lines": [
-      [
-       26.5,
-       -105,
-       -126
-      ],
-      [
-       27.5,
-       -118,
-       -112
-      ]
-     ],
-     "mean": 23.45,
+     "dec": 1.847,
+     "edge": 0.0302,
+     "mean": 18.66,
      "p_play": 1.0,
-     "side": "u",
-     "list": "value",
-     "level": null,
-     "source": "",
-     "calibration": "market blend only",
-     "p_appear": 0.891,
-     "locked": true,
-     "market_label": "PRA"
-    },
-    {
-     "game_date": "2026-12-01",
-     "player": "Reed Sheppard",
-     "team": "HOU",
-     "opp": "TOR",
-     "market": "pra",
-     "line": 17.5,
-     "book": "draftkings",
-     "price": -110,
-     "our_p": 0.5695,
-     "market_p": 0.4979,
-     "blend_p": 0.5695,
-     "edge": 0.0871,
-     "tipoff_utc": "2026-12-02T01:30Z",
-     "frozen": "1",
-     "logged_utc": "2026-12-01T19:27Z",
+     "p_appear": 0.893,
+     "tipoff_utc": "2026-12-03T01:00Z",
+     "event_id": "401910082",
+     "blend_p": 0.5576,
      "all_lines": [
       [
-       17.5,
-       -110,
-       -112
-      ]
-     ],
-     "mean": 13.04,
-     "p_play": 1.0,
-     "side": "u",
-     "list": "value",
-     "level": null,
-     "source": "",
-     "calibration": "market blend only",
-     "p_appear": 0.818,
-     "locked": true,
-     "market_label": "PRA"
-    },
-    {
-     "game_date": "2026-12-01",
-     "player": "Tari Eason",
-     "team": "HOU",
-     "opp": "TOR",
-     "market": "pr",
-     "line": 16.5,
-     "book": "draftkings",
-     "price": -112,
-     "our_p": 0.5562,
-     "market_p": 0.5021,
-     "blend_p": 0.5562,
-     "edge": 0.0527,
-     "tipoff_utc": "2026-12-02T01:30Z",
-     "frozen": "1",
-     "logged_utc": "2026-12-01T19:27Z",
-     "all_lines": [
-      [
-       16.5,
+       14.5,
        -112,
-       -110
+       -118
       ]
      ],
-     "mean": 13.49,
-     "p_play": 1.0,
-     "side": "u",
      "list": "value",
-     "level": null,
-     "source": "",
+     "frozen": "0",
+     "locked": false,
+     "logged_utc": "2026-12-02T04:36Z",
      "calibration": "market blend only",
-     "p_appear": 0.891,
-     "locked": true,
+     "level": null,
      "market_label": "P+R"
     }
    ],
@@ -188,8 +50,8 @@
  ],
  "calibration": {
   "mode": "market blend only",
-  "rows": 7291,
-  "fitted_at": "02/12/2026 09:57 GMT+8"
+  "rows": 7732,
+  "fitted_at": "02/12/2026 12:36 GMT+8"
  },
  "rules": {
   "min_edge": 0.03,
