@@ -94,8 +94,7 @@ game_date,player,team,opp,market,line,book,price,our_p,market_p,blend_p,edge,tip
 2026-12-01,Ivica Zubac,IND,CLE,pra,27.5,fanduel,-118,0.5592,0.5061,0.5592,0.0332,2026-12-02T00:00Z,1,2026-12-01T19:27Z,"[[26.5, -105, -126], [27.5, -118, -112]]",23.45,1.0,u,value,,,market blend only,0.891
 2026-12-01,Reed Sheppard,HOU,TOR,pra,17.5,draftkings,-110,0.5695,0.4979,0.5695,0.0871,2026-12-02T01:30Z,1,2026-12-01T19:27Z,"[[17.5, -110, -112]]",13.04,1.0,u,value,,,market blend only,0.818
 2026-12-01,Tari Eason,HOU,TOR,pr,16.5,draftkings,-112,0.5562,0.5021,0.5562,0.0527,2026-12-02T01:30Z,1,2026-12-01T19:27Z,"[[16.5, -112, -110]]",13.49,1.0,u,value,,,market blend only,0.891
-2026-12-02,Dylan Harper,SA,TOR,pa,22.5,fanduel,-114,0.5518,0.5031,0.5518,0.0358,2026-12-03T01:00Z,0,2026-12-02T16:46Z,"[[22.5, -114, -111]]",19.39,1.0,u,value,,,market blend only,0.893
-2026-12-02,Jayson Tatum,BOS,CHA,pts,25.5,fanduel,-114,0.5511,0.511,0.5511,0.0345,2026-12-03T00:30Z,0,2026-12-02T16:46Z,"[[25.5, -114, -104]]",22.64,1.0,u,value,,,market blend only,0.893
-2026-12-02,Kingston Flemings,ATL,IND,pa,14.5,fanduel,-114,0.5517,0.5087,0.5517,0.0357,2026-12-03T01:00Z,0,2026-12-02T16:46Z,"[[14.5, -114, -106]]",12.49,1.0,u,value,,,market blend only,0.893
-2026-12-02,Tyrese Maxey,PHI,DEN,pts,27.5,draftkings,-121,0.5738,0.5155,0.5738,0.0481,2026-12-03T00:00Z,0,2026-12-02T16:46Z,"[[27.5, -121, -106]]",22.85,1.0,u,value,,,market blend only,0.893
-2026-12-02,VJ Edgecombe,PHI,DEN,pra,28.5,draftkings,-111,0.5648,0.5055,0.5648,0.0735,2026-12-03T00:00Z,0,2026-12-02T16:46Z,"[[28.5, -111, -106]]",24.29,1.0,u,value,,,market blend only,0.893
+2026-12-02,Dylan Harper,SA,TOR,pa,22.5,fanduel,-110,0.5511,0.5,0.5511,0.0521,2026-12-03T01:00Z,0,2026-12-02T18:16Z,"[[22.5, -110, -110]]",19.29,1.0,u,value,,,market blend only,0.893
+2026-12-02,Kel'el Ware,MIL,NY,pr,23.5,draftkings,-115,0.5528,0.5097,0.5528,0.0334,2026-12-03T01:00Z,0,2026-12-02T18:16Z,"[[23.5, -115, -106]]",20.6,1.0,u,value,,,market blend only,0.893
+2026-12-02,Kingston Flemings,ATL,IND,pts,9.5,fanduel,-108,0.5564,0.5011,0.5564,0.0715,2026-12-03T01:00Z,0,2026-12-02T18:16Z,"[[9.5, -108, -107]]",7.55,1.0,u,value,,,market blend only,0.893
+2026-12-02,Kris Murray,MEM,DET,pts,7.5,draftkings,-122,0.574,0.5236,0.574,0.0445,2026-12-03T00:00Z,0,2026-12-02T18:16Z,"[[7.5, -122, 100]]",5.84,1.0,u,value,,,market blend only,0.893

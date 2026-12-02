@@ -1,5 +1,5 @@
 {
-  "run": "03/12/2026 00:46 GMT+8",
+  "run": "03/12/2026 02:15 GMT+8",
   "ok": true,
   "errors": [],
   "warnings": [
@@ -18,24 +18,25 @@
   "events_listed": 76,
   "events_upcoming": 16,
   "games_with_lines": 11,
-  "players_with_lines": 131,
-  "book_players_unmatched": 2,
+  "players_with_lines": 132,
+  "book_players_unmatched": 3,
   "unmatched_examples": [
     "cam johnson",
+    "immanuel quickley",
     "maxime raynaud"
   ],
   "requests_this_run": 22,
   "games_reused_from_cache": 0,
-  "requests_left_today": 819,
+  "requests_left_today": 763,
   "daily_limit": 1000,
-  "history_rows_added": 1613,
+  "history_rows_added": 1547,
   "markets_priced": {
-    "pts": 131,
-    "pra": 114,
-    "reb": 127,
-    "ast": 105,
-    "pr": 130,
-    "pa": 112,
-    "ar": 110
+    "pts": 132,
+    "pra": 113,
+    "reb": 128,
+    "ast": 103,
+    "pr": 131,
+    "pa": 110,
+    "ar": 108
   }
 }
