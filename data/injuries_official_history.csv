@@ -6996,3 +6996,27 @@ report_et,report_utc,game_date_et,game_time_et,matchup,team,player_raw,player_no
 2026-12-02T13:45-05:00,2026-12-02T18:45+00:00,2026-12-02,20:00,NY@MIL,NY,"Drummond,Andre",andre drummond,Out,Injury/Illness-Concussion,2026-12-02_01_45PM,2
 2026-12-02T13:45-05:00,2026-12-02T18:45+00:00,2026-12-02,20:00,NY@MIL,NY,"Hart,Josh",josh hart,Questionable,Injury/Illness-LeftCalfTightness,2026-12-02_01_45PM,2
 2026-12-02T14:00-05:00,2026-12-02T19:00+00:00,2026-12-02,20:00,LAL@NO,LAL,"Thybulle,Matisse",matisse thybulle,Available,Injury/Illness-LeftFingerSplint,2026-12-02_02_00PM,2
+2026-12-02T14:15-05:00,2026-12-02T19:15+00:00,2026-12-02,20:00,NY@MIL,MIL,"Jakucionis,Kasparas",kasparas jakucionis,Out,Coach'sDecision,2026-12-02_02_15PM,2
+2026-12-02T15:15-05:00,2026-12-02T20:15+00:00,2026-12-02,21:00,SAC@PHX,PHX,"Green,Jalen",jalen green,Questionable,Injury/Illness-Illness,2026-12-02_03_15PM,2
+2026-12-02T15:15-05:00,2026-12-02T20:15+00:00,2026-12-02,21:00,SAC@PHX,PHX,"Williams,Mark",mark williams,Out,Injury/Illness-LeftShoulderSurgery,2026-12-02_03_15PM,2
+2026-12-02T15:15-05:00,2026-12-02T20:15+00:00,2026-12-03,20:00,CLE@CHI,CHI,"Awaka,Tobe",tobe awaka,Out,GLeague-Two-Way,2026-12-02_03_15PM,2
+2026-12-02T15:15-05:00,2026-12-02T20:15+00:00,2026-12-03,20:00,CLE@CHI,CHI,"Miller,Leonard",leonard miller,Probable,Injury/Illness-RightHamstring Tightness/Soreness,2026-12-02_03_15PM,2
+2026-12-02T15:15-05:00,2026-12-02T20:15+00:00,2026-12-03,20:00,CLE@CHI,CHI,"Powell,Norman",norman powell,Out,Injury/Illness-RightHamstringStrain,2026-12-02_03_15PM,2
+2026-12-02T15:15-05:00,2026-12-02T20:15+00:00,2026-12-03,20:00,CLE@CHI,CHI,"Sellers,Jaylin",jaylin sellers,Out,GLeague-Two-Way,2026-12-02_03_15PM,2
+2026-12-02T15:15-05:00,2026-12-02T20:15+00:00,2026-12-03,20:00,CLE@CHI,CHI,"Wilson,Caleb",caleb wilson,Out,Injury/Illness-RightMetacarpal Fracture,2026-12-02_03_15PM,2
+2026-12-02T15:45-05:00,2026-12-02T20:45+00:00,2026-12-03,19:30,WSH@MIA,WSH,"Beekman,Reece",reece beekman,Out,GLeague-Two-Way,2026-12-02_03_45PM,2
+2026-12-02T15:45-05:00,2026-12-02T20:45+00:00,2026-12-03,19:30,WSH@MIA,WSH,"Champagnie,Justin",justin champagnie,Out,Injury/Illness-RightFootSurgery,2026-12-02_03_45PM,2
+2026-12-02T15:45-05:00,2026-12-02T20:45+00:00,2026-12-03,19:30,WSH@MIA,WSH,"Okpara,Felix",felix okpara,Out,GLeague-Two-Way,2026-12-02_03_45PM,2
+2026-12-02T15:45-05:00,2026-12-02T20:45+00:00,2026-12-03,19:30,WSH@MIA,WSH,"Vukcevic,Tristan",tristan vukcevic,Out,Injury/Illness-LeftHipImpingement,2026-12-02_03_45PM,2
+2026-12-02T15:45-05:00,2026-12-02T20:45+00:00,2026-12-03,19:30,WSH@MIA,WSH,"Watkins,Jamir",jamir watkins,Out,Injury/Illness-LeftACLRepair/ Surgery,2026-12-02_03_45PM,2
+2026-12-02T16:00-05:00,2026-12-02T21:00+00:00,2026-12-02,22:30,MIN@LAC,MIN,"Ball,LaMelo",lamelo ball,Out,Injury/Illness-LeftAnkleSprain,2026-12-02_04_00PM,2
+2026-12-02T16:00-05:00,2026-12-02T21:00+00:00,2026-12-02,22:30,MIN@LAC,MIN,"Clark,Jaylen",jaylen clark,Out,Injury/Illness-RightHamstringStrain,2026-12-02_04_00PM,2
+2026-12-02T16:00-05:00,2026-12-02T21:00+00:00,2026-12-02,22:30,MIN@LAC,MIN,"DiVincenzo,Donte",donte divincenzo,Out,Injury/Illness-RightAchillesTendon,2026-12-02_04_00PM,2
+2026-12-02T16:00-05:00,2026-12-02T21:00+00:00,2026-12-02,22:30,MIN@LAC,MIN,"Edwards,Anthony",anthony edwards,Out,Repair/Surgery Injury/Illness-RightKnee,2026-12-02_04_00PM,2
+2026-12-02T16:00-05:00,2026-12-02T21:00+00:00,2026-12-02,22:30,MIN@LAC,MIN,"Gobert,Rudy",rudy gobert,Questionable,Arthroscopy Injury/Illness-RightFoot Inflammation/Soreness,2026-12-02_04_00PM,2
+2026-12-02T16:15-05:00,2026-12-02T21:15+00:00,2026-12-02,22:30,MIN@LAC,MIN,"Gobert,Rudy",rudy gobert,Questionable,Arthroscopy Injury/Illness-RightFoot,2026-12-02_04_15PM,2
+2026-12-02T16:15-05:00,2026-12-02T21:15+00:00,2026-12-02,22:30,MIN@LAC,LAC,"Beal,Bradley",bradley beal,Out,Inflammation/Soreness Injury/Illness-RightKneeInjury,2026-12-02_04_15PM,2
+2026-12-02T16:15-05:00,2026-12-02T21:15+00:00,2026-12-02,22:30,MIN@LAC,LAC,"Hachimura,Rui",rui hachimura,Questionable,Management Injury/Illness-RightHamstring,2026-12-02_04_15PM,2
+2026-12-02T16:15-05:00,2026-12-02T21:15+00:00,2026-12-02,22:30,MIN@LAC,LAC,"Ingram,Brandon",brandon ingram,Out,Tightness/Soreness Injury/Illness-RightHeelInjury,2026-12-02_04_15PM,2
+2026-12-02T16:15-05:00,2026-12-02T21:15+00:00,2026-12-02,22:30,MIN@LAC,LAC,"Miller,Jordan",jordan miller,Out,Management Injury/Illness-LeftRotatorCuff,2026-12-02_04_15PM,2
+2026-12-02T16:15-05:00,2026-12-02T21:15+00:00,2026-12-02,22:30,MIN@LAC,LAC,"Niederhauser,YanicKonan",yanickonan niederhauser,Out,Surgery Injury/Illness-RightToeInjury Management,2026-12-02_04_15PM,2

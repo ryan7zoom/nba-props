@@ -95,6 +95,7 @@ game_date,player,team,opp,market,line,book,price,our_p,market_p,blend_p,edge,tip
 2026-12-01,Reed Sheppard,HOU,TOR,pra,17.5,draftkings,-110,0.5695,0.4979,0.5695,0.0871,2026-12-02T01:30Z,1,2026-12-01T19:27Z,"[[17.5, -110, -112]]",13.04,1.0,u,value,,,market blend only,0.818
 2026-12-01,Tari Eason,HOU,TOR,pr,16.5,draftkings,-112,0.5562,0.5021,0.5562,0.0527,2026-12-02T01:30Z,1,2026-12-01T19:27Z,"[[16.5, -112, -110]]",13.49,1.0,u,value,,,market blend only,0.891
 2026-12-02,Dylan Harper,SA,TOR,pa,22.5,fanduel,-110,0.5503,0.5,0.5503,0.0505,2026-12-03T01:00Z,1,2026-12-02T19:09Z,"[[22.5, -110, -110]]",19.35,1.0,u,value,,,market blend only,0.893
+2026-12-02,Jamal Shead,TOR,SA,ast,9.5,draftkings,-129,0.6225,0.5273,0.6225,0.1051,2026-12-03T01:00Z,0,2026-12-02T21:44Z,"[[9.5, -129, -102]]",5.99,1.0,u,value,,,market blend only,0.893
 2026-12-02,Kel'el Ware,MIL,NY,pr,23.5,draftkings,-115,0.5534,0.5097,0.5534,0.0346,2026-12-03T01:00Z,1,2026-12-02T19:09Z,"[[23.5, -115, -106]]",20.55,1.0,u,value,,,market blend only,0.893
 2026-12-02,Kingston Flemings,ATL,IND,pts,9.5,fanduel,-108,0.5559,0.5011,0.5559,0.0706,2026-12-03T01:00Z,1,2026-12-02T19:09Z,"[[9.5, -108, -107]]",7.56,1.0,u,value,,,market blend only,0.893
 2026-12-02,Kris Murray,MEM,DET,pts,7.5,draftkings,-122,0.574,0.5236,0.574,0.0445,2026-12-03T00:00Z,1,2026-12-02T19:09Z,"[[7.5, -122, 100]]",5.84,1.0,u,value,,,market blend only,0.893
