@@ -1,35 +1,41 @@
 {
   "mode": "market blend only",
-  "fitted_at": "02/12/2026 12:36 GMT+8",
-  "rows": 7732,
+  "fitted_at": "02/12/2026 18:57 GMT+8",
+  "rows": 7884,
   "game_days": 31,
   "global": {
     "knots": [],
-    "w": 0.3
+    "w": 0.275
   },
   "by_market": {
     "pts": {
       "knots": [],
-      "w": 0.3,
-      "rows": 2862,
+      "w": 0.275,
+      "rows": 2888,
       "reliability": []
     },
     "reb": {
       "knots": [],
-      "w": 0.3,
-      "rows": 564,
+      "w": 0.275,
+      "rows": 589,
       "reliability": []
     },
     "pr": {
       "knots": [],
-      "w": 0.3,
-      "rows": 566,
+      "w": 0.275,
+      "rows": 591,
+      "reliability": []
+    },
+    "pa": {
+      "knots": [],
+      "w": 0.275,
+      "rows": 500,
       "reliability": []
     },
     "pra": {
       "knots": [],
-      "w": 0.3,
-      "rows": 2315,
+      "w": 0.275,
+      "rows": 2334,
       "reliability": []
     }
   },

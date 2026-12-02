@@ -1,32 +1,32 @@
 {
-  "fitted_at": "02/12/2026 12:36 GMT+8",
-  "rows": 7732,
+  "fitted_at": "02/12/2026 18:57 GMT+8",
+  "rows": 7884,
   "skipped_integer_lines": 0,
-  "skipped_no_result": 1005,
+  "skipped_no_result": 1261,
   "holdout": {
     "split_date": "2026-11-20",
     "train_rows": 3408,
-    "test_rows": 4324,
+    "test_rows": 4476,
     "scores": {
       "raw model": {
-        "logloss": 0.69225,
-        "brier": 0.24947,
-        "rows": 4324
+        "logloss": 0.69358,
+        "brier": 0.25012,
+        "rows": 4476
       },
       "market blend only": {
-        "logloss": 0.68732,
-        "brier": 0.24712,
-        "rows": 4324
+        "logloss": 0.68815,
+        "brier": 0.24753,
+        "rows": 4476
       },
       "recalibrated": {
-        "logloss": 0.68934,
-        "brier": 0.24811,
-        "rows": 4324
+        "logloss": 0.69006,
+        "brier": 0.24847,
+        "rows": 4476
       },
       "recalibrated + market blend": {
-        "logloss": 0.6879,
-        "brier": 0.2474,
-        "rows": 4324
+        "logloss": 0.68843,
+        "brier": 0.24766,
+        "rows": 4476
       }
     },
     "chosen": "market blend only",
@@ -34,34 +34,40 @@
   },
   "calibration": {
     "mode": "market blend only",
-    "rows": 7732,
+    "rows": 7884,
     "global": {
       "knots": [],
-      "w": 0.3
+      "w": 0.275
     },
     "by_market": {
       "pts": {
         "knots": [],
-        "w": 0.3,
-        "rows": 2862,
+        "w": 0.275,
+        "rows": 2888,
         "reliability": []
       },
       "reb": {
         "knots": [],
-        "w": 0.3,
-        "rows": 564,
+        "w": 0.275,
+        "rows": 589,
         "reliability": []
       },
       "pr": {
         "knots": [],
-        "w": 0.3,
-        "rows": 566,
+        "w": 0.275,
+        "rows": 591,
+        "reliability": []
+      },
+      "pa": {
+        "knots": [],
+        "w": 0.275,
+        "rows": 500,
         "reliability": []
       },
       "pra": {
         "knots": [],
-        "w": 0.3,
-        "rows": 2315,
+        "w": 0.275,
+        "rows": 2334,
         "reliability": []
       }
     }
