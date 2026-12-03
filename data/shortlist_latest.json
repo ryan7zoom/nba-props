@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-03T15:06Z",
- "generated": "03/12/2026 23:06 GMT+8",
+ "generated_utc": "2026-12-03T17:39Z",
+ "generated": "04/12/2026 01:39 GMT+8",
  "top_n": 5,
- "locked_by_manual_run": false,
+ "locked_by_manual_run": true,
  "days": [
   {
    "game_date": "2026-12-03",
@@ -37,9 +37,9 @@
       ]
      ],
      "list": "value",
-     "frozen": "0",
-     "locked": false,
-     "logged_utc": "2026-12-03T15:06Z",
+     "frozen": "1",
+     "locked": true,
+     "logged_utc": "2026-12-03T17:39Z",
      "calibration": "market blend only",
      "level": null,
      "market_label": "rebounds"
@@ -74,9 +74,9 @@
       ]
      ],
      "list": "value",
-     "frozen": "0",
-     "locked": false,
-     "logged_utc": "2026-12-03T15:06Z",
+     "frozen": "1",
+     "locked": true,
+     "logged_utc": "2026-12-03T17:39Z",
      "calibration": "market blend only",
      "level": null,
      "market_label": "A+R"
@@ -111,9 +111,9 @@
       ]
      ],
      "list": "value",
-     "frozen": "0",
-     "locked": false,
-     "logged_utc": "2026-12-03T15:06Z",
+     "frozen": "1",
+     "locked": true,
+     "logged_utc": "2026-12-03T17:39Z",
      "calibration": "market blend only",
      "level": null,
      "market_label": "A+R"
@@ -148,9 +148,9 @@
       ]
      ],
      "list": "value",
-     "frozen": "0",
-     "locked": false,
-     "logged_utc": "2026-12-03T15:06Z",
+     "frozen": "1",
+     "locked": true,
+     "logged_utc": "2026-12-03T17:39Z",
      "calibration": "market blend only",
      "level": null,
      "market_label": "A+R"
@@ -261,7 +261,7 @@
      "list": "value",
      "frozen": "0",
      "locked": false,
-     "logged_utc": "2026-12-03T15:06Z",
+     "logged_utc": "2026-12-03T17:39Z",
      "calibration": "market blend only",
      "level": null,
      "market_label": "PRA"
@@ -298,7 +298,7 @@
      "list": "value",
      "frozen": "0",
      "locked": false,
-     "logged_utc": "2026-12-03T15:06Z",
+     "logged_utc": "2026-12-03T17:39Z",
      "calibration": "market blend only",
      "level": null,
      "market_label": "P+R"
@@ -310,7 +310,7 @@
  "calibration": {
   "mode": "market blend only",
   "rows": 8725,
-  "fitted_at": "03/12/2026 23:06 GMT+8"
+  "fitted_at": "04/12/2026 01:39 GMT+8"
  },
  "rules": {
   "min_edge": 0.03,
