@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-02T21:44Z",
- "generated": "03/12/2026 05:44 GMT+8",
+ "generated_utc": "2026-12-03T00:42Z",
+ "generated": "03/12/2026 08:42 GMT+8",
  "top_n": 5,
- "locked_by_manual_run": false,
+ "locked_by_manual_run": true,
  "days": [
   {
    "game_date": "2026-12-02",
@@ -154,17 +154,17 @@
      "side": "u",
      "book": "draftkings",
      "price": -129,
-     "our_p": 0.6225,
-     "raw_p": 0.8735,
+     "our_p": 0.6202,
+     "raw_p": 0.8649,
      "market_p": 0.5273,
      "dec": 1.775,
-     "edge": 0.1051,
-     "mean": 5.99,
+     "edge": 0.1009,
+     "mean": 6.18,
      "p_play": 1.0,
      "p_appear": 0.893,
      "tipoff_utc": "2026-12-03T01:00Z",
      "event_id": "401910088",
-     "blend_p": 0.6225,
+     "blend_p": 0.6202,
      "all_lines": [
       [
        9.5,
@@ -173,9 +173,9 @@
       ]
      ],
      "list": "value",
-     "frozen": "0",
-     "locked": false,
-     "logged_utc": "2026-12-02T21:44Z",
+     "frozen": "1",
+     "locked": true,
+     "logged_utc": "2026-12-03T00:42Z",
      "calibration": "market blend only",
      "level": null,
      "market_label": "assists"
@@ -187,7 +187,7 @@
  "calibration": {
   "mode": "market blend only",
   "rows": 7884,
-  "fitted_at": "03/12/2026 05:44 GMT+8"
+  "fitted_at": "03/12/2026 08:42 GMT+8"
  },
  "rules": {
   "min_edge": 0.03,
