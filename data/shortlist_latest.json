@@ -1,163 +1,9 @@
 {
- "generated_utc": "2026-12-03T17:39Z",
- "generated": "04/12/2026 01:39 GMT+8",
+ "generated_utc": "2026-12-03T20:59Z",
+ "generated": "04/12/2026 04:59 GMT+8",
  "top_n": 5,
- "locked_by_manual_run": true,
+ "locked_by_manual_run": false,
  "days": [
-  {
-   "game_date": "2026-12-03",
-   "value": [
-    {
-     "game_date": "2026-12-03",
-     "team": "UTAH",
-     "opp": "POR",
-     "player": "Josh Okogie",
-     "athlete_id": "4065663",
-     "market": "reb",
-     "line": 3.5,
-     "side": "u",
-     "book": "fanduel",
-     "price": -114,
-     "our_p": 0.5657,
-     "raw_p": 0.7298,
-     "market_p": 0.511,
-     "dec": 1.877,
-     "edge": 0.0619,
-     "mean": 2.53,
-     "p_play": 1.0,
-     "p_appear": 0.818,
-     "tipoff_utc": "2026-12-04T03:00Z",
-     "event_id": "401910089",
-     "blend_p": 0.5657,
-     "all_lines": [
-      [
-       3.5,
-       -114,
-       -104
-      ]
-     ],
-     "list": "value",
-     "frozen": "1",
-     "locked": true,
-     "logged_utc": "2026-12-03T17:39Z",
-     "calibration": "market blend only",
-     "level": null,
-     "market_label": "rebounds"
-    },
-    {
-     "game_date": "2026-12-03",
-     "team": "WSH",
-     "opp": "MIA",
-     "player": "Anthony Davis",
-     "athlete_id": "6583",
-     "market": "ar",
-     "line": 11.5,
-     "side": "o",
-     "book": "fanduel",
-     "price": -114,
-     "our_p": 0.5565,
-     "raw_p": 0.6929,
-     "market_p": 0.511,
-     "dec": 1.877,
-     "edge": 0.0446,
-     "mean": 13.82,
-     "p_play": 1.0,
-     "p_appear": 0.895,
-     "tipoff_utc": "2026-12-04T00:30Z",
-     "event_id": "401910086",
-     "blend_p": 0.5565,
-     "all_lines": [
-      [
-       11.5,
-       -104,
-       -114
-      ]
-     ],
-     "list": "value",
-     "frozen": "1",
-     "locked": true,
-     "logged_utc": "2026-12-03T17:39Z",
-     "calibration": "market blend only",
-     "level": null,
-     "market_label": "A+R"
-    },
-    {
-     "game_date": "2026-12-03",
-     "team": "CLE",
-     "opp": "CHI",
-     "player": "Tyrese Proctor",
-     "athlete_id": "5023693",
-     "market": "ar",
-     "line": 6.5,
-     "side": "u",
-     "book": "draftkings",
-     "price": -115,
-     "our_p": 0.5537,
-     "raw_p": 0.7119,
-     "market_p": 0.501,
-     "dec": 1.87,
-     "edge": 0.0353,
-     "mean": 5.08,
-     "p_play": 1.0,
-     "p_appear": 0.895,
-     "tipoff_utc": "2026-12-04T01:00Z",
-     "event_id": "401910087",
-     "blend_p": 0.5537,
-     "all_lines": [
-      [
-       6.5,
-       -115,
-       -114
-      ]
-     ],
-     "list": "value",
-     "frozen": "1",
-     "locked": true,
-     "logged_utc": "2026-12-03T17:39Z",
-     "calibration": "market blend only",
-     "level": null,
-     "market_label": "A+R"
-    },
-    {
-     "game_date": "2026-12-03",
-     "team": "UTAH",
-     "opp": "POR",
-     "player": "Keyonte George",
-     "athlete_id": "4433627",
-     "market": "ar",
-     "line": 8.5,
-     "side": "o",
-     "book": "draftkings",
-     "price": -126,
-     "our_p": 0.577,
-     "raw_p": 0.697,
-     "market_p": 0.537,
-     "dec": 1.794,
-     "edge": 0.0349,
-     "mean": 10.53,
-     "p_play": 1.0,
-     "p_appear": 0.895,
-     "tipoff_utc": "2026-12-04T03:00Z",
-     "event_id": "401910089",
-     "blend_p": 0.577,
-     "all_lines": [
-      [
-       8.5,
-       108,
-       -126
-      ]
-     ],
-     "list": "value",
-     "frozen": "1",
-     "locked": true,
-     "logged_utc": "2026-12-03T17:39Z",
-     "calibration": "market blend only",
-     "level": null,
-     "market_label": "A+R"
-    }
-   ],
-   "safe": []
-  },
   {
    "game_date": "2026-12-04",
    "value": [
@@ -233,27 +79,70 @@
      "game_date": "2026-12-04",
      "team": "ATL",
      "opp": "PHI",
-     "player": "Jalen Johnson",
-     "athlete_id": "4701230",
-     "market": "pra",
-     "line": 41.5,
+     "player": "Nickeil Alexander-Walker",
+     "athlete_id": "4278039",
+     "market": "pts",
+     "line": 21.5,
      "side": "u",
      "book": "fanduel",
-     "price": -114,
-     "our_p": 0.561,
-     "raw_p": 0.7441,
-     "market_p": 0.5,
-     "dec": 1.877,
-     "edge": 0.0532,
-     "mean": 35.41,
+     "price": -120,
+     "our_p": 0.5731,
+     "raw_p": 0.7622,
+     "market_p": 0.5101,
+     "dec": 1.833,
+     "edge": 0.0508,
+     "mean": 16.79,
      "p_play": 1.0,
      "p_appear": 0.895,
      "tipoff_utc": "2026-12-05T00:00Z",
      "event_id": "401909450",
-     "blend_p": 0.561,
+     "blend_p": 0.5731,
      "all_lines": [
       [
-       41.5,
+       21.5,
+       -120,
+       -110
+      ]
+     ],
+     "list": "value",
+     "frozen": "0",
+     "locked": false,
+     "logged_utc": "2026-12-03T20:59Z",
+     "calibration": "market blend only",
+     "level": null,
+     "market_label": "points"
+    }
+   ],
+   "safe": []
+  },
+  {
+   "game_date": "2026-12-05",
+   "value": [
+    {
+     "game_date": "2026-12-05",
+     "team": "BOS",
+     "opp": "DET",
+     "player": "Jayson Tatum",
+     "athlete_id": "4065648",
+     "market": "pra",
+     "line": 40.5,
+     "side": "u",
+     "book": "fanduel",
+     "price": -114,
+     "our_p": 0.5534,
+     "raw_p": 0.7135,
+     "market_p": 0.5,
+     "dec": 1.877,
+     "edge": 0.0388,
+     "mean": 35.25,
+     "p_play": 1.0,
+     "p_appear": 0.895,
+     "tipoff_utc": "2026-12-06T00:30Z",
+     "event_id": "401909452",
+     "blend_p": 0.5534,
+     "all_lines": [
+      [
+       40.5,
        -114,
        -114
       ]
@@ -261,47 +150,10 @@
      "list": "value",
      "frozen": "0",
      "locked": false,
-     "logged_utc": "2026-12-03T17:39Z",
+     "logged_utc": "2026-12-03T20:59Z",
      "calibration": "market blend only",
      "level": null,
      "market_label": "PRA"
-    },
-    {
-     "game_date": "2026-12-04",
-     "team": "ATL",
-     "opp": "PHI",
-     "player": "Nickeil Alexander-Walker",
-     "athlete_id": "4278039",
-     "market": "pr",
-     "line": 25.5,
-     "side": "u",
-     "book": "fanduel",
-     "price": -122,
-     "our_p": 0.5683,
-     "raw_p": 0.7306,
-     "market_p": 0.5142,
-     "dec": 1.82,
-     "edge": 0.0341,
-     "mean": 21.03,
-     "p_play": 1.0,
-     "p_appear": 0.895,
-     "tipoff_utc": "2026-12-05T00:00Z",
-     "event_id": "401909450",
-     "blend_p": 0.5683,
-     "all_lines": [
-      [
-       25.5,
-       -122,
-       -108
-      ]
-     ],
-     "list": "value",
-     "frozen": "0",
-     "locked": false,
-     "logged_utc": "2026-12-03T17:39Z",
-     "calibration": "market blend only",
-     "level": null,
-     "market_label": "P+R"
     }
    ],
    "safe": []
@@ -310,7 +162,7 @@
  "calibration": {
   "mode": "market blend only",
   "rows": 8725,
-  "fitted_at": "04/12/2026 01:39 GMT+8"
+  "fitted_at": "04/12/2026 04:58 GMT+8"
  },
  "rules": {
   "min_edge": 0.03,
