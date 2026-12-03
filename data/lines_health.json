@@ -1,31 +1,29 @@
 {
-  "run": "03/12/2026 17:08 GMT+8",
+  "run": "03/12/2026 23:06 GMT+8",
   "ok": true,
   "errors": [],
   "warnings": [],
   "warning_count": 0,
   "events_listed": 68,
-  "events_upcoming": 5,
-  "games_with_lines": 5,
-  "players_with_lines": 64,
-  "book_players_unmatched": 3,
+  "events_upcoming": 6,
+  "games_with_lines": 6,
+  "players_with_lines": 74,
+  "book_players_unmatched": 1,
   "unmatched_examples": [
-    "alexandre sarr",
-    "jaylen brown",
-    "nicolas claxton"
+    "cade cunningham"
   ],
-  "requests_this_run": 5,
-  "games_reused_from_cache": 1,
-  "requests_left_today": 934,
+  "requests_this_run": 2,
+  "games_reused_from_cache": 5,
+  "requests_left_today": 922,
   "daily_limit": 1000,
-  "history_rows_added": 586,
+  "history_rows_added": 62,
   "markets_priced": {
-    "pts": 63,
-    "pra": 53,
-    "reb": 62,
-    "ast": 50,
-    "pr": 63,
-    "pa": 51,
-    "ar": 51
+    "pts": 73,
+    "pra": 61,
+    "reb": 72,
+    "ast": 58,
+    "pr": 73,
+    "pa": 59,
+    "ar": 59
   }
 }
