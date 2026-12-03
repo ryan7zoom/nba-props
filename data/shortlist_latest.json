@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-03T20:59Z",
- "generated": "04/12/2026 04:59 GMT+8",
+ "generated_utc": "2026-12-03T22:09Z",
+ "generated": "04/12/2026 06:09 GMT+8",
  "top_n": 5,
  "locked_by_manual_run": false,
  "days": [
@@ -85,29 +85,66 @@
      "line": 21.5,
      "side": "u",
      "book": "fanduel",
-     "price": -120,
-     "our_p": 0.5731,
-     "raw_p": 0.7622,
-     "market_p": 0.5101,
-     "dec": 1.833,
-     "edge": 0.0508,
-     "mean": 16.79,
+     "price": -118,
+     "our_p": 0.5689,
+     "raw_p": 0.7574,
+     "market_p": 0.5061,
+     "dec": 1.847,
+     "edge": 0.051,
+     "mean": 16.85,
      "p_play": 1.0,
      "p_appear": 0.895,
      "tipoff_utc": "2026-12-05T00:00Z",
      "event_id": "401909450",
-     "blend_p": 0.5731,
+     "blend_p": 0.5689,
      "all_lines": [
       [
        21.5,
-       -120,
-       -110
+       -118,
+       -112
       ]
      ],
      "list": "value",
      "frozen": "0",
      "locked": false,
-     "logged_utc": "2026-12-03T20:59Z",
+     "logged_utc": "2026-12-03T22:09Z",
+     "calibration": "market blend only",
+     "level": null,
+     "market_label": "points"
+    },
+    {
+     "game_date": "2026-12-04",
+     "team": "PHI",
+     "opp": "ATL",
+     "player": "Kentavious Caldwell-Pope",
+     "athlete_id": "2581018",
+     "market": "pts",
+     "line": 4.5,
+     "side": "o",
+     "book": "fanduel",
+     "price": -120,
+     "our_p": 0.5638,
+     "raw_p": 0.725,
+     "market_p": 0.5101,
+     "dec": 1.833,
+     "edge": 0.0337,
+     "mean": 7.71,
+     "p_play": 1.0,
+     "p_appear": 0.895,
+     "tipoff_utc": "2026-12-05T00:00Z",
+     "event_id": "401909450",
+     "blend_p": 0.5638,
+     "all_lines": [
+      [
+       4.5,
+       -110,
+       -120
+      ]
+     ],
+     "list": "value",
+     "frozen": "0",
+     "locked": false,
+     "logged_utc": "2026-12-03T22:09Z",
      "calibration": "market blend only",
      "level": null,
      "market_label": "points"
@@ -129,17 +166,17 @@
      "side": "u",
      "book": "fanduel",
      "price": -114,
-     "our_p": 0.5534,
-     "raw_p": 0.7135,
+     "our_p": 0.5533,
+     "raw_p": 0.7131,
      "market_p": 0.5,
      "dec": 1.877,
-     "edge": 0.0388,
-     "mean": 35.25,
+     "edge": 0.0386,
+     "mean": 35.29,
      "p_play": 1.0,
      "p_appear": 0.895,
      "tipoff_utc": "2026-12-06T00:30Z",
      "event_id": "401909452",
-     "blend_p": 0.5534,
+     "blend_p": 0.5533,
      "all_lines": [
       [
        40.5,
@@ -150,7 +187,7 @@
      "list": "value",
      "frozen": "0",
      "locked": false,
-     "logged_utc": "2026-12-03T20:59Z",
+     "logged_utc": "2026-12-03T22:09Z",
      "calibration": "market blend only",
      "level": null,
      "market_label": "PRA"
@@ -162,7 +199,7 @@
  "calibration": {
   "mode": "market blend only",
   "rows": 8725,
-  "fitted_at": "04/12/2026 04:58 GMT+8"
+  "fitted_at": "04/12/2026 06:09 GMT+8"
  },
  "rules": {
   "min_edge": 0.03,

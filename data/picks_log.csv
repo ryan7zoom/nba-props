@@ -104,6 +104,7 @@ game_date,player,team,opp,market,line,book,price,our_p,market_p,blend_p,edge,tip
 2026-12-03,Keyonte George,UTAH,POR,ar,8.5,draftkings,-126,0.577,0.537,0.577,0.0349,2026-12-04T03:00Z,1,2026-12-03T17:39Z,"[[8.5, 108, -126]]",10.53,1.0,o,value,,,market blend only,0.895
 2026-12-03,Tyrese Proctor,CLE,CHI,ar,6.5,draftkings,-115,0.5537,0.501,0.5537,0.0353,2026-12-04T01:00Z,1,2026-12-03T17:39Z,"[[6.5, -115, -114]]",5.08,1.0,u,value,,,market blend only,0.895
 2026-12-04,Cooper Flagg,DAL,SA,pra,39.5,fanduel,-122,0.5715,0.5142,0.5715,0.0399,2026-12-05T02:30Z,1,2026-12-03T03:16Z,"[[39.5, -122, -108]]",33.99,1.0,u,value,,,market blend only,0.893
+2026-12-04,Kentavious Caldwell-Pope,PHI,ATL,pts,4.5,fanduel,-120,0.5638,0.5101,0.5638,0.0337,2026-12-05T00:00Z,0,2026-12-03T22:09Z,"[[4.5, -110, -120]]",7.71,1.0,o,value,,,market blend only,0.895
 2026-12-04,Kyrie Irving,DAL,SA,pra,32.5,fanduel,-122,0.5727,0.5142,0.5727,0.0421,2026-12-05T02:30Z,1,2026-12-03T03:16Z,"[[32.5, -122, -108]]",27.34,1.0,u,value,,,market blend only,0.893
-2026-12-04,Nickeil Alexander-Walker,ATL,PHI,pts,21.5,fanduel,-120,0.5731,0.5101,0.5731,0.0508,2026-12-05T00:00Z,0,2026-12-03T20:59Z,"[[21.5, -120, -110]]",16.79,1.0,u,value,,,market blend only,0.895
-2026-12-05,Jayson Tatum,BOS,DET,pra,40.5,fanduel,-114,0.5534,0.5,0.5534,0.0388,2026-12-06T00:30Z,0,2026-12-03T20:59Z,"[[40.5, -114, -114]]",35.25,1.0,u,value,,,market blend only,0.895
+2026-12-04,Nickeil Alexander-Walker,ATL,PHI,pts,21.5,fanduel,-118,0.5689,0.5061,0.5689,0.051,2026-12-05T00:00Z,0,2026-12-03T22:09Z,"[[21.5, -118, -112]]",16.85,1.0,u,value,,,market blend only,0.895
+2026-12-05,Jayson Tatum,BOS,DET,pra,40.5,fanduel,-114,0.5533,0.5,0.5533,0.0386,2026-12-06T00:30Z,0,2026-12-03T22:09Z,"[[40.5, -114, -114]]",35.29,1.0,u,value,,,market blend only,0.895

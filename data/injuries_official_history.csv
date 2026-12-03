@@ -7065,3 +7065,15 @@ report_et,report_utc,game_date_et,game_time_et,matchup,team,player_raw,player_no
 2026-12-02T21:15-05:00,2026-12-03T02:15+00:00,2026-12-02,22:30,MIN@LAC,MIN,"Gobert,Rudy",rudy gobert,Out,Arthroscopy Injury/Illness-RightFoot,2026-12-02_09_15PM,2
 2026-12-02T21:15-05:00,2026-12-03T02:15+00:00,2026-12-02,22:30,MIN@LAC,LAC,"Hachimura,Rui",rui hachimura,Out,Management Injury/Illness-RightHamstring,2026-12-02_09_15PM,2
 2026-12-03T13:00-05:00,2026-12-03T18:00+00:00,2026-12-03,20:00,CLE@CHI,CHI,"Miller,Leonard",leonard miller,Available,-,2026-12-03_01_00PM,2
+2026-12-03T16:00-05:00,2026-12-03T21:00+00:00,2026-12-03,22:00,UTAH@POR,POR,"WilliamsIII,Robert",robert williams,Out,Injury/Illness-GastrointestinalIllness,2026-12-03_04_00PM,2
+2026-12-03T16:00-05:00,2026-12-03T21:00+00:00,2026-12-03,22:00,UTAH@POR,POR,"Youngblood,Chris",chris youngblood,Available,Injury/Illness-RightHeelContusion/ BoneBruise,2026-12-03_04_00PM,2
+2026-12-03T17:00-05:00,2026-12-03T22:00+00:00,2026-12-03,22:00,UTAH@POR,POR,"Youngblood,Chris",chris youngblood,Available,Injury/Illness-RightHeelContusion/,2026-12-03_05_00PM,2
+2026-12-03T17:00-05:00,2026-12-03T22:00+00:00,2026-12-04,19:00,PHI@ATL,PHI,"Brown,Jaylen",jaylen brown,Out,BoneBruise Injury/Illness-LeftHamstringInjury,2026-12-03_05_00PM,2
+2026-12-03T17:00-05:00,2026-12-03T22:00+00:00,2026-12-04,19:00,PHI@ATL,PHI,"Hukporti,Ariel",ariel hukporti,Out,Management Injury/Illness-RightAchillesTendon,2026-12-03_05_00PM,2
+2026-12-03T17:00-05:00,2026-12-03T22:00+00:00,2026-12-04,19:00,PHI@ATL,PHI,"Wade,Dean",dean wade,Out,Rupture/Tear Injury/Illness-LeftHamstringInjury Management,2026-12-03_05_00PM,2
+2026-12-03T17:00-05:00,2026-12-03T22:00+00:00,2026-12-04,19:00,PHI@ATL,ATL,"Castro,Rafael",rafael castro,Questionable,GLeague-Two-Way,2026-12-03_05_00PM,2
+2026-12-03T17:00-05:00,2026-12-03T22:00+00:00,2026-12-04,19:00,PHI@ATL,ATL,"Gueye,Mouhamed",mouhamed gueye,Out,Injury/Illness-LeftFootFracture,2026-12-03_05_00PM,2
+2026-12-03T17:00-05:00,2026-12-03T22:00+00:00,2026-12-04,19:00,PHI@ATL,ATL,"McCollum,CJ",cj mccollum,Out,Injury/Illness-LeftCalfStrain,2026-12-03_05_00PM,2
+2026-12-03T17:00-05:00,2026-12-03T22:00+00:00,2026-12-04,19:00,PHI@ATL,ATL,"Newell,Asa",asa newell,Out,Injury/Illness-LeftGreatToeSurgery,2026-12-03_05_00PM,2
+2026-12-03T17:00-05:00,2026-12-03T22:00+00:00,2026-12-04,19:00,PHI@ATL,ATL,"Veesaar,Henri",henri veesaar,Out,Injury/Illness-RightACLRepair/ Surgery,2026-12-03_05_00PM,2
+2026-12-03T17:00-05:00,2026-12-03T22:00+00:00,2026-12-04,19:00,PHI@ATL,ATL,"Wilson,Jalen",jalen wilson,Questionable,GLeague-Two-Way,2026-12-03_05_00PM,2
