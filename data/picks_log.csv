@@ -99,3 +99,5 @@ game_date,player,team,opp,market,line,book,price,our_p,market_p,blend_p,edge,tip
 2026-12-02,Kel'el Ware,MIL,NY,pr,23.5,draftkings,-115,0.5534,0.5097,0.5534,0.0346,2026-12-03T01:00Z,1,2026-12-02T19:09Z,"[[23.5, -115, -106]]",20.55,1.0,u,value,,,market blend only,0.893
 2026-12-02,Kingston Flemings,ATL,IND,pts,9.5,fanduel,-108,0.5559,0.5011,0.5559,0.0706,2026-12-03T01:00Z,1,2026-12-02T19:09Z,"[[9.5, -108, -107]]",7.56,1.0,u,value,,,market blend only,0.893
 2026-12-02,Kris Murray,MEM,DET,pts,7.5,draftkings,-122,0.574,0.5236,0.574,0.0445,2026-12-03T00:00Z,1,2026-12-02T19:09Z,"[[7.5, -122, 100]]",5.84,1.0,u,value,,,market blend only,0.893
+2026-12-04,Cooper Flagg,DAL,SA,pra,39.5,fanduel,-122,0.5715,0.5142,0.5715,0.0399,2026-12-05T02:30Z,1,2026-12-03T03:16Z,"[[39.5, -122, -108]]",33.99,1.0,u,value,,,market blend only,0.893
+2026-12-04,Kyrie Irving,DAL,SA,pra,32.5,fanduel,-122,0.5727,0.5142,0.5727,0.0421,2026-12-05T02:30Z,1,2026-12-03T03:16Z,"[[32.5, -122, -108]]",27.34,1.0,u,value,,,market blend only,0.893
