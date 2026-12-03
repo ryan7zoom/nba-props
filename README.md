@@ -8,7 +8,7 @@ This document explains everything the project contains and how it works. It uses
 
 ## The Big Idea
 
-Imagine a friend who watches every NBA game and writes everything down in a giant notebook. Before tonight's games, you ask him: "How many points will this player score?"
+A friend who watches every NBA game and writes everything down in a giant notebook. Before tonight's games, you ask him: "How many points will this player score?"
 
 A careless friend would just say "about 25." A careful friend would think about much more:
 
