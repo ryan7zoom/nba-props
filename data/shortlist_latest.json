@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-04T01:14Z",
- "generated": "04/12/2026 09:14 GMT+8",
+ "generated_utc": "2026-12-04T02:35Z",
+ "generated": "04/12/2026 10:35 GMT+8",
  "top_n": 5,
- "locked_by_manual_run": false,
+ "locked_by_manual_run": true,
  "days": [
   {
    "game_date": "2026-12-04",
@@ -105,9 +105,9 @@
       ]
      ],
      "list": "value",
-     "frozen": "0",
-     "locked": false,
-     "logged_utc": "2026-12-04T01:14Z",
+     "frozen": "1",
+     "locked": true,
+     "logged_utc": "2026-12-04T02:35Z",
      "calibration": "market blend only",
      "level": null,
      "market_label": "A+R"
@@ -142,26 +142,21 @@
       ]
      ],
      "list": "value",
-     "frozen": "0",
-     "locked": false,
-     "logged_utc": "2026-12-04T01:14Z",
+     "frozen": "1",
+     "locked": true,
+     "logged_utc": "2026-12-04T02:35Z",
      "calibration": "market blend only",
      "level": null,
      "market_label": "rebounds"
     }
    ],
    "safe": []
-  },
-  {
-   "game_date": "2026-12-05",
-   "value": [],
-   "safe": []
   }
  ],
  "calibration": {
   "mode": "market blend only",
   "rows": 8725,
-  "fitted_at": "04/12/2026 09:14 GMT+8"
+  "fitted_at": "04/12/2026 10:35 GMT+8"
  },
  "rules": {
   "min_edge": 0.03,
