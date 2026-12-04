@@ -1,25 +1,29 @@
 {
-  "run": "04/12/2026 18:38 GMT+8",
+  "run": "04/12/2026 19:33 GMT+8",
   "ok": true,
   "errors": [],
   "warnings": [
     "PHX at HOU: nothing for the full market list, retrying points + PRA only",
     "PHX at HOU: no player lines posted yet (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])",
     "MIL at UTAH: nothing for the full market list, retrying points + PRA only",
-    "MIL at UTAH: no player lines posted yet (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])"
+    "MIL at UTAH: no player lines posted yet (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])",
+    "WSH at NY: nothing for the full market list, retrying points + PRA only",
+    "WSH at NY: no player lines posted yet (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])",
+    "ORL at CLE: nothing for the full market list, retrying points + PRA only",
+    "ORL at CLE: no player lines posted yet (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])"
   ],
-  "warning_count": 4,
+  "warning_count": 8,
   "events_listed": 81,
-  "events_upcoming": 6,
+  "events_upcoming": 8,
   "games_with_lines": 4,
   "players_with_lines": 52,
   "book_players_unmatched": 1,
   "unmatched_examples": [
     "cade cunningham"
   ],
-  "requests_this_run": 9,
+  "requests_this_run": 13,
   "games_reused_from_cache": 0,
-  "requests_left_today": 962,
+  "requests_left_today": 939,
   "daily_limit": 1000,
   "history_rows_added": 470,
   "markets_priced": {
