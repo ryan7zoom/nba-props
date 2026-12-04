@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-03T22:09Z",
- "generated": "04/12/2026 06:09 GMT+8",
+ "generated_utc": "2026-12-04T01:14Z",
+ "generated": "04/12/2026 09:14 GMT+8",
  "top_n": 5,
  "locked_by_manual_run": false,
  "days": [
@@ -79,127 +79,89 @@
      "game_date": "2026-12-04",
      "team": "ATL",
      "opp": "PHI",
-     "player": "Nickeil Alexander-Walker",
-     "athlete_id": "4278039",
-     "market": "pts",
-     "line": 21.5,
+     "player": "Dyson Daniels",
+     "athlete_id": "4869342",
+     "market": "ar",
+     "line": 15.5,
      "side": "u",
      "book": "fanduel",
-     "price": -118,
-     "our_p": 0.5689,
-     "raw_p": 0.7574,
-     "market_p": 0.5061,
-     "dec": 1.847,
-     "edge": 0.051,
-     "mean": 16.85,
+     "price": -106,
+     "our_p": 0.5558,
+     "raw_p": 0.7198,
+     "market_p": 0.5012,
+     "dec": 1.943,
+     "edge": 0.0802,
+     "mean": 13.23,
      "p_play": 1.0,
      "p_appear": 0.895,
      "tipoff_utc": "2026-12-05T00:00Z",
      "event_id": "401909450",
-     "blend_p": 0.5689,
+     "blend_p": 0.5558,
      "all_lines": [
       [
-       21.5,
-       -118,
-       -112
+       15.5,
+       -106,
+       -105
       ]
      ],
      "list": "value",
      "frozen": "0",
      "locked": false,
-     "logged_utc": "2026-12-03T22:09Z",
+     "logged_utc": "2026-12-04T01:14Z",
      "calibration": "market blend only",
      "level": null,
-     "market_label": "points"
+     "market_label": "A+R"
     },
     {
      "game_date": "2026-12-04",
      "team": "PHI",
      "opp": "ATL",
-     "player": "Kentavious Caldwell-Pope",
-     "athlete_id": "2581018",
-     "market": "pts",
-     "line": 4.5,
-     "side": "o",
-     "book": "fanduel",
-     "price": -120,
-     "our_p": 0.5638,
-     "raw_p": 0.725,
-     "market_p": 0.5101,
-     "dec": 1.833,
-     "edge": 0.0337,
-     "mean": 7.71,
+     "player": "Dominick Barlow",
+     "athlete_id": "4870562",
+     "market": "reb",
+     "line": 6.5,
+     "side": "u",
+     "book": "draftkings",
+     "price": -133,
+     "our_p": 0.5959,
+     "raw_p": 0.7272,
+     "market_p": 0.5522,
+     "dec": 1.752,
+     "edge": 0.044,
+     "mean": 5.04,
      "p_play": 1.0,
-     "p_appear": 0.895,
+     "p_appear": 0.818,
      "tipoff_utc": "2026-12-05T00:00Z",
      "event_id": "401909450",
-     "blend_p": 0.5638,
+     "blend_p": 0.5959,
      "all_lines": [
       [
-       4.5,
-       -110,
-       -120
+       6.5,
+       -133,
+       116
       ]
      ],
      "list": "value",
      "frozen": "0",
      "locked": false,
-     "logged_utc": "2026-12-03T22:09Z",
+     "logged_utc": "2026-12-04T01:14Z",
      "calibration": "market blend only",
      "level": null,
-     "market_label": "points"
+     "market_label": "rebounds"
     }
    ],
    "safe": []
   },
   {
    "game_date": "2026-12-05",
-   "value": [
-    {
-     "game_date": "2026-12-05",
-     "team": "BOS",
-     "opp": "DET",
-     "player": "Jayson Tatum",
-     "athlete_id": "4065648",
-     "market": "pra",
-     "line": 40.5,
-     "side": "u",
-     "book": "fanduel",
-     "price": -114,
-     "our_p": 0.5533,
-     "raw_p": 0.7131,
-     "market_p": 0.5,
-     "dec": 1.877,
-     "edge": 0.0386,
-     "mean": 35.29,
-     "p_play": 1.0,
-     "p_appear": 0.895,
-     "tipoff_utc": "2026-12-06T00:30Z",
-     "event_id": "401909452",
-     "blend_p": 0.5533,
-     "all_lines": [
-      [
-       40.5,
-       -114,
-       -114
-      ]
-     ],
-     "list": "value",
-     "frozen": "0",
-     "locked": false,
-     "logged_utc": "2026-12-03T22:09Z",
-     "calibration": "market blend only",
-     "level": null,
-     "market_label": "PRA"
-    }
-   ],
+   "value": [],
    "safe": []
   }
  ],
  "calibration": {
   "mode": "market blend only",
   "rows": 8725,
-  "fitted_at": "04/12/2026 06:09 GMT+8"
+  "fitted_at": "04/12/2026 09:14 GMT+8"
  },
  "rules": {
   "min_edge": 0.03,

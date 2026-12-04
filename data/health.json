@@ -1,5 +1,5 @@
 {
-  "run_utc": "2026-12-03T22:08:38+00:00",
+  "run_utc": "2026-12-04T01:14:02+00:00",
   "mode": "daily",
   "ok": true,
   "errors": [],
@@ -7,7 +7,7 @@
   "warnings": [],
   "warning_count": 0,
   "this_run": {
-    "injury_rows": 103,
+    "injury_rows": 100,
     "schedule_rows": 7,
     "new_games": 0,
     "new_rows": 0
