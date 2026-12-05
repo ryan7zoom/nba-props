@@ -1,18 +1,18 @@
 {
- "graded_utc": "2026-12-05T04:25Z",
- "bets": 104,
- "wins": 57,
- "losses": 47,
+ "graded_utc": "2026-12-05T08:02Z",
+ "bets": 106,
+ "wins": 58,
+ "losses": 48,
  "pushes": 0,
- "win_rate": 0.548,
+ "win_rate": 0.547,
  "win_rate_95ci": [
   0.452,
-  0.64
+  0.639
  ],
- "avg_decimal_price": 1.847,
- "break_even": 0.541,
- "units_won": 1.52,
- "return_per_bet": 0.015,
+ "avg_decimal_price": 1.846,
+ "break_even": 0.542,
+ "units_won": 1.34,
+ "return_per_bet": 0.013,
  "by_day": {
   "2026-11-04": {
    "w": 4,
@@ -131,15 +131,15 @@
    "l": 1
   },
   "2026-12-04": {
-   "w": 2,
-   "l": 0
+   "w": 3,
+   "l": 1
   }
  },
  "by_list": {
   "value": {
-   "w": 57,
-   "l": 47,
-   "units": 1.52
+   "w": 58,
+   "l": 48,
+   "units": 1.34
   }
  },
  "by_side": {
@@ -149,13 +149,13 @@
    "units": 1.34
   },
   "u": {
-   "w": 51,
-   "l": 43,
-   "units": 0.18
+   "w": 52,
+   "l": 44,
+   "units": 0.0
   }
  },
  "every_main_line_under_baseline": {
-  "bets": 9077,
+  "bets": 9167,
   "win_rate": 0.517
  },
  "bets_needed_note": "A 95% interval is about +/-6 points at 60 bets and +/-3 points at 250. Judge on 250+ bets, not 60.",

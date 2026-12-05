@@ -1,49 +1,12 @@
 {
- "generated_utc": "2026-12-05T04:25Z",
- "generated": "05/12/2026 12:25 GMT+8",
+ "generated_utc": "2026-12-05T08:02Z",
+ "generated": "05/12/2026 16:02 GMT+8",
  "top_n": 5,
  "locked_by_manual_run": false,
  "days": [
   {
    "game_date": "2026-12-05",
    "value": [
-    {
-     "game_date": "2026-12-05",
-     "team": "DET",
-     "opp": "BOS",
-     "player": "Daniss Jenkins",
-     "athlete_id": "5107199",
-     "market": "pra",
-     "line": 24.5,
-     "side": "u",
-     "book": "draftkings",
-     "price": -114,
-     "our_p": 0.562,
-     "raw_p": 0.6902,
-     "market_p": 0.5134,
-     "dec": 1.877,
-     "edge": 0.055,
-     "mean": 21.3,
-     "p_play": 1.0,
-     "p_appear": 0.895,
-     "tipoff_utc": "2026-12-06T00:30Z",
-     "event_id": "401909452",
-     "blend_p": 0.562,
-     "all_lines": [
-      [
-       24.5,
-       -114,
-       -102
-      ]
-     ],
-     "list": "value",
-     "frozen": "0",
-     "locked": false,
-     "logged_utc": "2026-12-05T04:25Z",
-     "calibration": "market blend only",
-     "level": null,
-     "market_label": "PRA"
-    },
     {
      "game_date": "2026-12-05",
      "team": "BOS",
@@ -54,37 +17,74 @@
      "line": 41.5,
      "side": "u",
      "book": "draftkings",
-     "price": -122,
-     "our_p": 0.5787,
-     "raw_p": 0.7487,
-     "market_p": 0.5142,
-     "dec": 1.82,
-     "edge": 0.053,
-     "mean": 35.19,
+     "price": -112,
+     "our_p": 0.5583,
+     "raw_p": 0.7485,
+     "market_p": 0.4949,
+     "dec": 1.893,
+     "edge": 0.0568,
+     "mean": 35.15,
      "p_play": 1.0,
-     "p_appear": 0.895,
+     "p_appear": 0.896,
      "tipoff_utc": "2026-12-06T00:30Z",
      "event_id": "401909452",
-     "blend_p": 0.5787,
+     "blend_p": 0.5583,
      "all_lines": [
       [
        40.5,
-       -108,
-       -122
+       -106,
+       -125
       ],
       [
        41.5,
-       -122,
-       -108
+       -112,
+       -117
       ]
      ],
      "list": "value",
      "frozen": "0",
      "locked": false,
-     "logged_utc": "2026-12-05T04:25Z",
+     "logged_utc": "2026-12-05T08:02Z",
      "calibration": "market blend only",
      "level": null,
      "market_label": "PRA"
+    },
+    {
+     "game_date": "2026-12-05",
+     "team": "DET",
+     "opp": "BOS",
+     "player": "Ausar Thompson",
+     "athlete_id": "4684742",
+     "market": "ast",
+     "line": 5.5,
+     "side": "u",
+     "book": "fanduel",
+     "price": -120,
+     "our_p": 0.5657,
+     "raw_p": 0.6646,
+     "market_p": 0.5327,
+     "dec": 1.833,
+     "edge": 0.0371,
+     "mean": 4.67,
+     "p_play": 1.0,
+     "p_appear": 0.896,
+     "tipoff_utc": "2026-12-06T00:30Z",
+     "event_id": "401909452",
+     "blend_p": 0.5657,
+     "all_lines": [
+      [
+       5.5,
+       -120,
+       109
+      ]
+     ],
+     "list": "value",
+     "frozen": "0",
+     "locked": false,
+     "logged_utc": "2026-12-05T08:02Z",
+     "calibration": "market blend only",
+     "level": null,
+     "market_label": "assists"
     }
    ],
    "safe": []
@@ -92,8 +92,8 @@
  ],
  "calibration": {
   "mode": "market blend only",
-  "rows": 9077,
-  "fitted_at": "05/12/2026 12:25 GMT+8"
+  "rows": 9167,
+  "fitted_at": "05/12/2026 16:02 GMT+8"
  },
  "rules": {
   "min_edge": 0.03,
