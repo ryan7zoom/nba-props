@@ -107,5 +107,5 @@ game_date,player,team,opp,market,line,book,price,our_p,market_p,blend_p,edge,tip
 2026-12-04,Dominick Barlow,PHI,ATL,reb,6.5,draftkings,-133,0.5959,0.5522,0.5959,0.044,2026-12-05T00:00Z,1,2026-12-04T02:35Z,"[[6.5, -133, 116]]",5.04,1.0,u,value,,,market blend only,0.818
 2026-12-04,Dyson Daniels,ATL,PHI,ar,15.5,fanduel,-106,0.5558,0.5012,0.5558,0.0802,2026-12-05T00:00Z,1,2026-12-04T02:35Z,"[[15.5, -106, -105]]",13.23,1.0,u,value,,,market blend only,0.895
 2026-12-04,Kyrie Irving,DAL,SA,pra,32.5,fanduel,-122,0.5727,0.5142,0.5727,0.0421,2026-12-05T02:30Z,1,2026-12-03T03:16Z,"[[32.5, -122, -108]]",27.34,1.0,u,value,,,market blend only,0.893
-2026-12-05,Ausar Thompson,DET,BOS,ast,5.5,fanduel,-120,0.5657,0.5327,0.5657,0.0371,2026-12-06T00:30Z,0,2026-12-05T16:27Z,"[[5.5, -120, 109]]",4.67,1.0,u,value,,,market blend only,0.896
-2026-12-05,Jayson Tatum,BOS,DET,pra,41.5,draftkings,-112,0.5583,0.4949,0.5583,0.0568,2026-12-06T00:30Z,0,2026-12-05T16:27Z,"[[40.5, -106, -125], [41.5, -112, -117]]",35.15,1.0,u,value,,,market blend only,0.896
+2026-12-05,Ausar Thompson,DET,BOS,ast,5.5,fanduel,-120,0.5657,0.5327,0.5657,0.0371,2026-12-06T00:30Z,0,2026-12-05T20:33Z,"[[5.5, -120, 109]]",4.67,1.0,u,value,,,market blend only,0.896
+2026-12-05,Jayson Tatum,BOS,DET,pra,41.5,draftkings,-112,0.5583,0.4949,0.5583,0.0568,2026-12-06T00:30Z,0,2026-12-05T20:33Z,"[[40.5, -106, -125], [41.5, -112, -117]]",35.15,1.0,u,value,,,market blend only,0.896
