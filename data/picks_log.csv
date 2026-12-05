@@ -107,5 +107,5 @@ game_date,player,team,opp,market,line,book,price,our_p,market_p,blend_p,edge,tip
 2026-12-04,Dominick Barlow,PHI,ATL,reb,6.5,draftkings,-133,0.5959,0.5522,0.5959,0.044,2026-12-05T00:00Z,1,2026-12-04T02:35Z,"[[6.5, -133, 116]]",5.04,1.0,u,value,,,market blend only,0.818
 2026-12-04,Dyson Daniels,ATL,PHI,ar,15.5,fanduel,-106,0.5558,0.5012,0.5558,0.0802,2026-12-05T00:00Z,1,2026-12-04T02:35Z,"[[15.5, -106, -105]]",13.23,1.0,u,value,,,market blend only,0.895
 2026-12-04,Kyrie Irving,DAL,SA,pra,32.5,fanduel,-122,0.5727,0.5142,0.5727,0.0421,2026-12-05T02:30Z,1,2026-12-03T03:16Z,"[[32.5, -122, -108]]",27.34,1.0,u,value,,,market blend only,0.893
-2026-12-05,Daniss Jenkins,DET,BOS,pra,24.5,draftkings,-114,0.562,0.5134,0.562,0.055,2026-12-06T00:30Z,0,2026-12-05T02:53Z,"[[24.5, -114, -102]]",21.3,1.0,u,value,,,market blend only,0.895
-2026-12-05,Isaiah Joe,DET,BOS,pra,22.5,draftkings,-115,0.5655,0.512,0.5655,0.0573,2026-12-06T00:30Z,0,2026-12-05T02:53Z,"[[22.5, -115, -104]]",18.8,1.0,u,value,,,market blend only,0.895
+2026-12-05,Daniss Jenkins,DET,BOS,pra,24.5,draftkings,-114,0.562,0.5134,0.562,0.055,2026-12-06T00:30Z,0,2026-12-05T04:25Z,"[[24.5, -114, -102]]",21.3,1.0,u,value,,,market blend only,0.895
+2026-12-05,Jayson Tatum,BOS,DET,pra,41.5,draftkings,-122,0.5787,0.5142,0.5787,0.053,2026-12-06T00:30Z,0,2026-12-05T04:25Z,"[[40.5, -108, -122], [41.5, -122, -108]]",35.19,1.0,u,value,,,market blend only,0.895

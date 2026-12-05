@@ -1,49 +1,12 @@
 {
- "generated_utc": "2026-12-05T02:53Z",
- "generated": "05/12/2026 10:53 GMT+8",
+ "generated_utc": "2026-12-05T04:25Z",
+ "generated": "05/12/2026 12:25 GMT+8",
  "top_n": 5,
  "locked_by_manual_run": false,
  "days": [
   {
    "game_date": "2026-12-05",
    "value": [
-    {
-     "game_date": "2026-12-05",
-     "team": "DET",
-     "opp": "BOS",
-     "player": "Isaiah Joe",
-     "athlete_id": "4395702",
-     "market": "pra",
-     "line": 22.5,
-     "side": "u",
-     "book": "draftkings",
-     "price": -115,
-     "our_p": 0.5655,
-     "raw_p": 0.7066,
-     "market_p": 0.512,
-     "dec": 1.87,
-     "edge": 0.0573,
-     "mean": 18.8,
-     "p_play": 1.0,
-     "p_appear": 0.895,
-     "tipoff_utc": "2026-12-06T00:30Z",
-     "event_id": "401909452",
-     "blend_p": 0.5655,
-     "all_lines": [
-      [
-       22.5,
-       -115,
-       -104
-      ]
-     ],
-     "list": "value",
-     "frozen": "0",
-     "locked": false,
-     "logged_utc": "2026-12-05T02:53Z",
-     "calibration": "market blend only",
-     "level": null,
-     "market_label": "PRA"
-    },
     {
      "game_date": "2026-12-05",
      "team": "DET",
@@ -76,7 +39,49 @@
      "list": "value",
      "frozen": "0",
      "locked": false,
-     "logged_utc": "2026-12-05T02:53Z",
+     "logged_utc": "2026-12-05T04:25Z",
+     "calibration": "market blend only",
+     "level": null,
+     "market_label": "PRA"
+    },
+    {
+     "game_date": "2026-12-05",
+     "team": "BOS",
+     "opp": "DET",
+     "player": "Jayson Tatum",
+     "athlete_id": "4065648",
+     "market": "pra",
+     "line": 41.5,
+     "side": "u",
+     "book": "draftkings",
+     "price": -122,
+     "our_p": 0.5787,
+     "raw_p": 0.7487,
+     "market_p": 0.5142,
+     "dec": 1.82,
+     "edge": 0.053,
+     "mean": 35.19,
+     "p_play": 1.0,
+     "p_appear": 0.895,
+     "tipoff_utc": "2026-12-06T00:30Z",
+     "event_id": "401909452",
+     "blend_p": 0.5787,
+     "all_lines": [
+      [
+       40.5,
+       -108,
+       -122
+      ],
+      [
+       41.5,
+       -122,
+       -108
+      ]
+     ],
+     "list": "value",
+     "frozen": "0",
+     "locked": false,
+     "logged_utc": "2026-12-05T04:25Z",
      "calibration": "market blend only",
      "level": null,
      "market_label": "PRA"
@@ -88,7 +93,7 @@
  "calibration": {
   "mode": "market blend only",
   "rows": 9077,
-  "fitted_at": "05/12/2026 10:53 GMT+8"
+  "fitted_at": "05/12/2026 12:25 GMT+8"
  },
  "rules": {
   "min_edge": 0.03,
