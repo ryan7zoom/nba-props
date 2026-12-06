@@ -1,12 +1,10 @@
 {
-  "run": "06/12/2026 04:32 GMT+8",
+  "run": "06/12/2026 09:26 GMT+8",
   "ok": true,
   "errors": [],
   "warnings": [
     "MIL at UTAH: nothing for the full market list, retrying points + PRA only",
     "MIL at UTAH: no player lines posted yet (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])",
-    "LAC at MIN: nothing for the full market list, retrying points + PRA only",
-    "LAC at MIN: no player lines posted yet (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])",
     "MIA at IND: nothing for the full market list, retrying points + PRA only",
     "MIA at IND: no player lines posted yet (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])",
     "CHA at TOR: nothing for the full market list, retrying points + PRA only",
@@ -16,25 +14,25 @@
     "BKN at CHI: nothing for the full market list, retrying points + PRA only",
     "BKN at CHI: no player lines posted yet (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])"
   ],
-  "warning_count": 12,
+  "warning_count": 10,
   "events_listed": 86,
-  "events_upcoming": 13,
+  "events_upcoming": 12,
   "games_with_lines": 7,
-  "players_with_lines": 73,
+  "players_with_lines": 74,
   "book_players_unmatched": 0,
   "unmatched_examples": [],
-  "requests_this_run": 14,
+  "requests_this_run": 12,
   "games_reused_from_cache": 6,
-  "requests_left_today": 805,
+  "requests_left_today": 989,
   "daily_limit": 1000,
-  "history_rows_added": 56,
+  "history_rows_added": 168,
   "markets_priced": {
-    "pts": 73,
-    "pra": 62,
+    "pts": 74,
+    "pra": 61,
     "reb": 72,
     "ast": 60,
     "pr": 72,
-    "pa": 61,
-    "ar": 61
+    "pa": 60,
+    "ar": 60
   }
 }
