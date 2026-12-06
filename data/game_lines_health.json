@@ -1,5 +1,5 @@
 {
-  "run": "06/12/2026 11:58 GMT+8",
+  "run": "06/12/2026 15:49 GMT+8",
   "games_with_lines": 7,
   "warnings": [
     "PHX at HOU: no team total lines (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys []); using game total and spread",
@@ -25,7 +25,7 @@
           null,
           "Over",
           100.5,
-          -235
+          -234
         ],
         [
           "draftkings",
@@ -33,7 +33,7 @@
           null,
           "Under",
           100.5,
-          185
+          183
         ],
         [
           "draftkings",
@@ -57,7 +57,7 @@
           null,
           "Over",
           102.5,
-          -172
+          -173
         ],
         [
           "draftkings",
@@ -73,7 +73,7 @@
           null,
           "Over",
           103.5,
-          -148
+          -149
         ],
         [
           "draftkings",
@@ -81,7 +81,7 @@
           null,
           "Under",
           103.5,
-          119
+          120
         ],
         [
           "draftkings",
@@ -89,7 +89,7 @@
           null,
           "Over",
           104.5,
-          -127
+          -129
         ],
         [
           "draftkings",
@@ -97,7 +97,7 @@
           null,
           "Under",
           104.5,
-          102
+          104
         ],
         [
           "draftkings",
@@ -105,7 +105,7 @@
           null,
           "Over",
           106.5,
-          -522
+          -518
         ],
         [
           "draftkings",
@@ -113,7 +113,7 @@
           null,
           "Under",
           106.5,
-          368
+          366
         ],
         [
           "draftkings",
@@ -121,7 +121,7 @@
           null,
           "Over",
           106.5,
-          105
+          103
         ],
         [
           "draftkings",
@@ -129,7 +129,7 @@
           null,
           "Under",
           106.5,
-          -130
+          -128
         ]
       ]
     },
@@ -142,7 +142,7 @@
           null,
           "Over",
           105.5,
-          -332
+          -351
         ],
         [
           "draftkings",
@@ -150,7 +150,7 @@
           null,
           "Under",
           105.5,
-          252
+          264
         ],
         [
           "draftkings",
@@ -158,7 +158,7 @@
           null,
           "Over",
           106.5,
-          -285
+          -300
         ],
         [
           "draftkings",
@@ -166,7 +166,7 @@
           null,
           "Under",
           106.5,
-          220
+          230
         ],
         [
           "draftkings",
@@ -174,7 +174,7 @@
           null,
           "Over",
           107.5,
-          -244
+          -258
         ],
         [
           "draftkings",
@@ -182,7 +182,7 @@
           null,
           "Under",
           107.5,
-          191
+          201
         ],
         [
           "draftkings",
@@ -190,7 +190,7 @@
           null,
           "Over",
           107.5,
-          -410
+          -382
         ],
         [
           "draftkings",
@@ -198,7 +198,7 @@
           null,
           "Under",
           107.5,
-          302
+          284
         ],
         [
           "draftkings",
@@ -206,7 +206,7 @@
           null,
           "Over",
           108.5,
-          -210
+          -222
         ],
         [
           "draftkings",
@@ -214,7 +214,7 @@
           null,
           "Under",
           108.5,
-          166
+          175
         ],
         [
           "draftkings",
@@ -222,7 +222,7 @@
           null,
           "Over",
           108.5,
-          -344
+          -324
         ],
         [
           "draftkings",
@@ -230,7 +230,7 @@
           null,
           "Under",
           108.5,
-          259
+          246
         ],
         [
           "draftkings",
@@ -238,7 +238,7 @@
           null,
           "Over",
           109.5,
-          -182
+          -189
         ],
         [
           "draftkings",
@@ -246,7 +246,7 @@
           null,
           "Under",
           109.5,
-          145
+          150
         ]
       ]
     }
