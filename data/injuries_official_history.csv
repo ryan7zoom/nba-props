@@ -7185,3 +7185,6 @@ report_et,report_utc,game_date_et,game_time_et,matchup,team,player_raw,player_no
 2026-12-05T19:00-05:00,2026-12-06T00:00+00:00,2026-12-06,21:00,SAC@DEN,DEN,"Whitmore,Cam",cam whitmore,Out,GLeague-Two-Way,2026-12-05_07_00PM,2
 2026-12-06T10:00-05:00,2026-12-06T15:00+00:00,2026-12-06,19:00,LAL@OKC,OKC,"Clifford,Nique",nique clifford,Available,GLeague-OnAssignment,2026-12-06_10_00AM,2
 2026-12-06T10:00-05:00,2026-12-06T15:00+00:00,2026-12-06,19:00,LAL@OKC,OKC,"Topic,Nikola",nikola topic,Out,GLeague-OnAssignment,2026-12-06_10_00AM,2
+2026-12-06T12:15-05:00,2026-12-06T17:15+00:00,2026-12-06,18:00,WSH@NY,WSH,"Ayton,Deandre",deandre ayton,Out,Injury/Illness-Illness,2026-12-06_12_15PM,2
+2026-12-06T12:30-05:00,2026-12-06T17:30+00:00,2026-12-06,19:00,LAC@MIN,MIN,"McDaniels,Jaden",jaden mcdaniels,Questionable,Injury/Illness-Illness,2026-12-06_12_30PM,2
+2026-12-06T12:45-05:00,2026-12-06T17:45+00:00,2026-12-06,18:00,ORL@CLE,CLE,"Thomas,Meleek",meleek thomas,Questionable,Injury/Illness-Illness,2026-12-06_12_45PM,2
