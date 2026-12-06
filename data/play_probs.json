@@ -2,20 +2,20 @@
   "source": "history",
   "status_taken_minutes_before_tip": 120,
   "probs": {
-    "Out": 0.011,
+    "Out": 0.0109,
     "Doubtful": 0.0327,
     "Questionable": 0.5724,
     "Probable": 0.9455,
-    "Available": 0.765
+    "Available": 0.7635
   },
-  "non_injury": 0.0417,
+  "non_injury": 0.0416,
   "non_injury_counts": {
-    "n": 1228,
+    "n": 1231,
     "played": 50
   },
   "stats": {
     "Out": {
-      "n": 2470,
+      "n": 2483,
       "played": 27,
       "raw_rate": 0.011,
       "default": 0.02
@@ -39,9 +39,9 @@
       "default": 0.9
     },
     "Available": {
-      "n": 340,
-      "played": 256,
-      "raw_rate": 0.753,
+      "n": 342,
+      "played": 257,
+      "raw_rate": 0.751,
       "default": 0.97
     }
   },
@@ -62,6 +62,6 @@
       "raw_rate": 0.5
     }
   },
-  "players_with_status_but_no_box_score_day": 135,
-  "as_of": "06/12/2026 01:25 UTC"
+  "players_with_status_but_no_box_score_day": 118,
+  "as_of": "06/12/2026 16:26 UTC"
 }

@@ -1,13 +1,11 @@
 {
-  "run": "06/12/2026 15:49 GMT+8",
+  "run": "07/12/2026 00:26 GMT+8",
   "ok": true,
   "errors": [],
   "error_count": 0,
-  "warnings": [
-    "defense effects are older than the box scores (to 04/12/2026, games to 05/12/2026)"
-  ],
-  "warning_count": 1,
-  "player_games": 340,
+  "warnings": [],
+  "warning_count": 0,
+  "player_games": 339,
   "games": 13,
   "game_dates": [
     "06/12/2026",
@@ -18,10 +16,10 @@
   "data_through": "05/12/2026",
   "fit_rows": 34891,
   "defense_applied": true,
-  "seconds": 9,
+  "seconds": 8,
   "team_expected_minutes_total": {
     "mean": 263.4,
-    "min": 239.2,
+    "min": 240.2,
     "max": 295.3
   }
 }
