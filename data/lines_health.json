@@ -1,5 +1,5 @@
 {
-  "run": "07/12/2026 02:24 GMT+8",
+  "run": "07/12/2026 04:34 GMT+8",
   "ok": true,
   "errors": [],
   "warnings": [
@@ -18,23 +18,23 @@
   ],
   "warning_count": 12,
   "events_listed": 100,
-  "events_upcoming": 13,
-  "games_with_lines": 7,
-  "players_with_lines": 94,
+  "events_upcoming": 12,
+  "games_with_lines": 6,
+  "players_with_lines": 81,
   "book_players_unmatched": 0,
   "unmatched_examples": [],
   "requests_this_run": 13,
-  "games_reused_from_cache": 7,
-  "requests_left_today": 794,
+  "games_reused_from_cache": 6,
+  "requests_left_today": 752,
   "daily_limit": 1000,
   "history_rows_added": 0,
   "markets_priced": {
-    "pts": 94,
-    "pra": 73,
-    "reb": 89,
-    "ast": 73,
-    "pr": 89,
-    "pa": 73,
-    "ar": 73
+    "pts": 81,
+    "pra": 63,
+    "reb": 77,
+    "ast": 63,
+    "pr": 77,
+    "pa": 63,
+    "ar": 63
   }
 }
