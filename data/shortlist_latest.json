@@ -1,34 +1,144 @@
 {
- "generated_utc": "2026-12-06T01:26Z",
- "generated": "06/12/2026 09:26 GMT+8",
+ "generated_utc": "2026-12-06T02:17Z",
+ "generated": "06/12/2026 10:17 GMT+8",
  "top_n": 5,
- "locked_by_manual_run": true,
+ "locked_by_manual_run": false,
  "days": [
+  {
+   "game_date": "2026-12-05",
+   "value": [
+    {
+     "game_date": "2026-12-05",
+     "player": "Ausar Thompson",
+     "team": "DET",
+     "opp": "BOS",
+     "market": "ast",
+     "line": 5.5,
+     "book": "fanduel",
+     "price": -120,
+     "our_p": 0.5657,
+     "market_p": 0.5327,
+     "blend_p": 0.5657,
+     "edge": 0.0371,
+     "tipoff_utc": "2026-12-06T00:30Z",
+     "frozen": "1",
+     "logged_utc": "2026-12-05T20:33Z",
+     "all_lines": [
+      [
+       5.5,
+       -120,
+       109
+      ]
+     ],
+     "mean": 4.67,
+     "p_play": 1.0,
+     "side": "u",
+     "list": "value",
+     "level": null,
+     "source": "",
+     "calibration": "market blend only",
+     "p_appear": 0.896,
+     "locked": true,
+     "market_label": "assists"
+    },
+    {
+     "game_date": "2026-12-05",
+     "player": "Jayson Tatum",
+     "team": "BOS",
+     "opp": "DET",
+     "market": "pra",
+     "line": 41.5,
+     "book": "draftkings",
+     "price": -112,
+     "our_p": 0.5583,
+     "market_p": 0.4949,
+     "blend_p": 0.5583,
+     "edge": 0.0568,
+     "tipoff_utc": "2026-12-06T00:30Z",
+     "frozen": "1",
+     "logged_utc": "2026-12-05T20:33Z",
+     "all_lines": [
+      [
+       40.5,
+       -106,
+       -125
+      ],
+      [
+       41.5,
+       -112,
+       -117
+      ]
+     ],
+     "mean": 35.15,
+     "p_play": 1.0,
+     "side": "u",
+     "list": "value",
+     "level": null,
+     "source": "",
+     "calibration": "market blend only",
+     "p_appear": 0.896,
+     "locked": true,
+     "market_label": "PRA"
+    },
+    {
+     "game_date": "2026-12-05",
+     "team": "POR",
+     "opp": "MEM",
+     "player": "Robert Williams III",
+     "athlete_id": "4066211",
+     "market": "pts",
+     "line": 4.5,
+     "side": "o",
+     "book": "draftkings",
+     "price": -120,
+     "our_p": 0.5661,
+     "raw_p": 0.6843,
+     "market_p": 0.5267,
+     "dec": 1.833,
+     "edge": 0.0378,
+     "mean": 7.98,
+     "p_play": 0.765,
+     "p_appear": 0.765,
+     "tipoff_utc": "2026-12-06T03:00Z",
+     "event_id": "401909453",
+     "blend_p": 0.5661,
+     "all_lines": [
+      [
+       4.5,
+       104,
+       -120
+      ]
+     ],
+     "list": "value",
+     "frozen": "0",
+     "locked": false,
+     "logged_utc": "2026-12-06T02:17Z",
+     "calibration": "market blend only",
+     "level": null,
+     "market_label": "points"
+    }
+   ],
+   "safe": []
+  },
   {
    "game_date": "2026-12-06",
    "value": [
     {
      "game_date": "2026-12-06",
+     "player": "Bones Hyland",
      "team": "MIN",
      "opp": "LAC",
-     "player": "Bones Hyland",
-     "athlete_id": "4592492",
      "market": "pra",
      "line": 22.5,
-     "side": "u",
      "book": "fanduel",
      "price": -114,
      "our_p": 0.5568,
-     "raw_p": 0.7012,
      "market_p": 0.5087,
-     "dec": 1.877,
-     "edge": 0.0452,
-     "mean": 18.43,
-     "p_play": 1.0,
-     "p_appear": 0.819,
-     "tipoff_utc": "2026-12-07T00:00Z",
-     "event_id": "401937100",
      "blend_p": 0.5568,
+     "edge": 0.0452,
+     "tipoff_utc": "2026-12-07T00:00Z",
+     "frozen": "1",
+     "logged_utc": "2026-12-06T01:26Z",
      "all_lines": [
       [
        22.5,
@@ -36,36 +146,33 @@
        -106
       ]
      ],
+     "mean": 18.43,
+     "p_play": 1.0,
+     "side": "u",
      "list": "value",
-     "frozen": "1",
-     "locked": true,
-     "logged_utc": "2026-12-06T01:26Z",
-     "calibration": "market blend only",
      "level": null,
+     "source": "",
+     "calibration": "market blend only",
+     "p_appear": 0.819,
+     "locked": true,
      "market_label": "PRA"
     },
     {
      "game_date": "2026-12-06",
+     "player": "Brandon Ingram",
      "team": "LAC",
      "opp": "MIN",
-     "player": "Brandon Ingram",
-     "athlete_id": "3913176",
      "market": "pra",
      "line": 27.5,
-     "side": "u",
      "book": "fanduel",
      "price": -114,
      "our_p": 0.5516,
-     "raw_p": 0.7003,
      "market_p": 0.5021,
-     "dec": 1.877,
-     "edge": 0.0355,
-     "mean": 23.64,
-     "p_play": 1.0,
-     "p_appear": 0.896,
-     "tipoff_utc": "2026-12-07T00:00Z",
-     "event_id": "401937100",
      "blend_p": 0.5516,
+     "edge": 0.0355,
+     "tipoff_utc": "2026-12-07T00:00Z",
+     "frozen": "1",
+     "logged_utc": "2026-12-06T01:26Z",
      "all_lines": [
       [
        27.5,
@@ -73,13 +180,53 @@
        -112
       ]
      ],
+     "mean": 23.64,
+     "p_play": 1.0,
+     "side": "u",
      "list": "value",
-     "frozen": "1",
+     "level": null,
+     "source": "",
+     "calibration": "market blend only",
+     "p_appear": 0.896,
      "locked": true,
-     "logged_utc": "2026-12-06T01:26Z",
+     "market_label": "PRA"
+    },
+    {
+     "game_date": "2026-12-06",
+     "team": "SAC",
+     "opp": "DEN",
+     "player": "Keegan Murray",
+     "athlete_id": "4594327",
+     "market": "pts",
+     "line": 12.5,
+     "side": "u",
+     "book": "draftkings",
+     "price": -116,
+     "our_p": 0.5563,
+     "raw_p": 0.686,
+     "market_p": 0.513,
+     "dec": 1.862,
+     "edge": 0.0358,
+     "mean": 10.44,
+     "p_play": 1.0,
+     "p_appear": 0.896,
+     "tipoff_utc": "2026-12-07T02:00Z",
+     "event_id": "401937102",
+     "blend_p": 0.5563,
+     "all_lines": [
+      [
+       12.5,
+       -116,
+       -104
+      ]
+     ],
+     "list": "value",
+     "frozen": "0",
+     "locked": false,
+     "logged_utc": "2026-12-06T02:17Z",
      "calibration": "market blend only",
      "level": null,
-     "market_label": "PRA"
+     "market_label": "points"
     }
    ],
    "safe": []
@@ -88,7 +235,7 @@
  "calibration": {
   "mode": "market blend only",
   "rows": 9167,
-  "fitted_at": "06/12/2026 09:26 GMT+8"
+  "fitted_at": "06/12/2026 10:17 GMT+8"
  },
  "rules": {
   "min_edge": 0.03,

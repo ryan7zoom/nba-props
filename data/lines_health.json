@@ -1,5 +1,5 @@
 {
-  "run": "06/12/2026 09:26 GMT+8",
+  "run": "06/12/2026 10:16 GMT+8",
   "ok": true,
   "errors": [],
   "warnings": [
@@ -18,21 +18,24 @@
   "events_listed": 86,
   "events_upcoming": 12,
   "games_with_lines": 7,
-  "players_with_lines": 74,
-  "book_players_unmatched": 0,
-  "unmatched_examples": [],
-  "requests_this_run": 12,
-  "games_reused_from_cache": 6,
-  "requests_left_today": 989,
+  "players_with_lines": 80,
+  "book_players_unmatched": 2,
+  "unmatched_examples": [
+    "alexandre sarr",
+    "cam johnson"
+  ],
+  "requests_this_run": 18,
+  "games_reused_from_cache": 0,
+  "requests_left_today": 952,
   "daily_limit": 1000,
-  "history_rows_added": 168,
+  "history_rows_added": 983,
   "markets_priced": {
-    "pts": 74,
-    "pra": 61,
-    "reb": 72,
-    "ast": 60,
-    "pr": 72,
-    "pa": 60,
-    "ar": 60
+    "pts": 80,
+    "pra": 66,
+    "reb": 78,
+    "ast": 66,
+    "pr": 78,
+    "pa": 66,
+    "ar": 66
   }
 }
