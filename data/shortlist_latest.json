@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-07T08:35Z",
- "generated": "07/12/2026 16:35 GMT+8",
+ "generated_utc": "2026-12-07T20:51Z",
+ "generated": "08/12/2026 04:51 GMT+8",
  "top_n": 5,
  "locked_by_manual_run": false,
  "days": [
@@ -18,17 +18,17 @@
      "side": "u",
      "book": "fanduel",
      "price": -114,
-     "our_p": 0.5654,
-     "raw_p": 0.7446,
+     "our_p": 0.5544,
+     "raw_p": 0.6959,
      "market_p": 0.5134,
      "dec": 1.877,
-     "edge": 0.0614,
-     "mean": 16.22,
+     "edge": 0.0408,
+     "mean": 17.22,
      "p_play": 1.0,
      "p_appear": 0.897,
      "tipoff_utc": "2026-12-09T00:00Z",
      "event_id": "401937079",
-     "blend_p": 0.5654,
+     "blend_p": 0.5544,
      "all_lines": [
       [
        20.5,
@@ -39,7 +39,7 @@
      "list": "value",
      "frozen": "0",
      "locked": false,
-     "logged_utc": "2026-12-07T08:35Z",
+     "logged_utc": "2026-12-07T20:51Z",
      "calibration": "market blend only",
      "level": null,
      "market_label": "points"
@@ -51,7 +51,7 @@
  "calibration": {
   "mode": "market blend only",
   "rows": 9888,
-  "fitted_at": "07/12/2026 16:35 GMT+8"
+  "fitted_at": "08/12/2026 04:50 GMT+8"
  },
  "rules": {
   "min_edge": 0.03,

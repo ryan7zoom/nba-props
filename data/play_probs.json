@@ -2,20 +2,20 @@
   "source": "history",
   "status_taken_minutes_before_tip": 120,
   "probs": {
-    "Out": 0.0109,
+    "Out": 0.0108,
     "Doubtful": 0.0327,
-    "Questionable": 0.5724,
-    "Probable": 0.9455,
-    "Available": 0.7635
+    "Questionable": 0.5707,
+    "Probable": 0.9458,
+    "Available": 0.7627
   },
-  "non_injury": 0.0416,
+  "non_injury": 0.0408,
   "non_injury_counts": {
-    "n": 1231,
+    "n": 1256,
     "played": 50
   },
   "stats": {
     "Out": {
-      "n": 2483,
+      "n": 2515,
       "played": 27,
       "raw_rate": 0.011,
       "default": 0.02
@@ -27,29 +27,29 @@
       "default": 0.12
     },
     "Questionable": {
-      "n": 553,
-      "played": 317,
-      "raw_rate": 0.573,
+      "n": 560,
+      "played": 320,
+      "raw_rate": 0.571,
       "default": 0.55
     },
     "Probable": {
-      "n": 182,
-      "played": 173,
+      "n": 183,
+      "played": 174,
       "raw_rate": 0.951,
       "default": 0.9
     },
     "Available": {
-      "n": 342,
-      "played": 257,
+      "n": 345,
+      "played": 259,
       "raw_rate": 0.751,
       "default": 0.97
     }
   },
   "questionable_by_reason": {
     "illness": {
-      "n": 505,
-      "played": 293,
-      "raw_rate": 0.58
+      "n": 511,
+      "played": 296,
+      "raw_rate": 0.579
     },
     "rest/management": {
       "n": 46,
@@ -57,11 +57,11 @@
       "raw_rate": 0.5
     },
     "injury": {
-      "n": 2,
+      "n": 3,
       "played": 1,
-      "raw_rate": 0.5
+      "raw_rate": 0.333
     }
   },
-  "players_with_status_but_no_box_score_day": 131,
-  "as_of": "06/12/2026 20:34 UTC"
+  "players_with_status_but_no_box_score_day": 92,
+  "as_of": "07/12/2026 20:50 UTC"
 }
