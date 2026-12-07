@@ -112,4 +112,4 @@ game_date,player,team,opp,market,line,book,price,our_p,market_p,blend_p,edge,tip
 2026-12-05,Robert Williams III,POR,MEM,pts,4.5,draftkings,-120,0.5661,0.5267,0.5661,0.0378,2026-12-06T03:00Z,1,2026-12-06T02:17Z,"[[4.5, 104, -120]]",7.98,0.765,o,value,,,market blend only,0.765
 2026-12-06,Bones Hyland,MIN,LAC,pra,22.5,fanduel,-114,0.5568,0.5087,0.5568,0.0452,2026-12-07T00:00Z,1,2026-12-06T01:26Z,"[[22.5, -114, -106]]",18.43,1.0,u,value,,,market blend only,0.819
 2026-12-06,Brandon Ingram,LAC,MIN,pra,27.5,fanduel,-114,0.5516,0.5021,0.5516,0.0355,2026-12-07T00:00Z,1,2026-12-06T01:26Z,"[[27.5, -114, -112]]",23.64,1.0,u,value,,,market blend only,0.896
-2026-12-08,Nickeil Alexander-Walker,ATL,BOS,pts,20.5,fanduel,-114,0.5546,0.5,0.5546,0.0411,2026-12-09T00:00Z,0,2026-12-07T04:18Z,"[[20.5, -114, -114]]",16.25,1.0,u,value,,,market blend only,0.897
+2026-12-08,Nickeil Alexander-Walker,ATL,BOS,pts,20.5,fanduel,-114,0.5654,0.5134,0.5654,0.0614,2026-12-09T00:00Z,0,2026-12-07T08:35Z,"[[20.5, -114, -102]]",16.22,1.0,u,value,,,market blend only,0.897
