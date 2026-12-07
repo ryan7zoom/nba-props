@@ -1,79 +1,48 @@
 {
- "generated_utc": "2026-12-06T20:35Z",
- "generated": "07/12/2026 04:35 GMT+8",
+ "generated_utc": "2026-12-07T02:28Z",
+ "generated": "07/12/2026 10:28 GMT+8",
  "top_n": 5,
  "locked_by_manual_run": false,
  "days": [
   {
-   "game_date": "2026-12-06",
+   "game_date": "2026-12-08",
    "value": [
     {
-     "game_date": "2026-12-06",
-     "player": "Bones Hyland",
-     "team": "MIN",
-     "opp": "LAC",
-     "market": "pra",
-     "line": 22.5,
+     "game_date": "2026-12-08",
+     "team": "ATL",
+     "opp": "BOS",
+     "player": "Nickeil Alexander-Walker",
+     "athlete_id": "4278039",
+     "market": "pts",
+     "line": 20.5,
+     "side": "u",
      "book": "fanduel",
-     "price": -114,
-     "our_p": 0.5568,
-     "market_p": 0.5087,
-     "blend_p": 0.5568,
-     "edge": 0.0452,
-     "tipoff_utc": "2026-12-07T00:00Z",
-     "frozen": "1",
-     "logged_utc": "2026-12-06T01:26Z",
+     "price": -120,
+     "our_p": 0.5621,
+     "raw_p": 0.7412,
+     "market_p": 0.5101,
+     "dec": 1.833,
+     "edge": 0.0305,
+     "mean": 16.26,
+     "p_play": 1.0,
+     "p_appear": 0.897,
+     "tipoff_utc": "2026-12-09T00:00Z",
+     "event_id": "401937079",
+     "blend_p": 0.5621,
      "all_lines": [
       [
-       22.5,
-       -114,
-       -106
+       20.5,
+       -120,
+       -110
       ]
      ],
-     "mean": 18.43,
-     "p_play": 1.0,
-     "side": "u",
      "list": "value",
-     "level": null,
-     "source": "",
+     "frozen": "0",
+     "locked": false,
+     "logged_utc": "2026-12-07T02:28Z",
      "calibration": "market blend only",
-     "p_appear": 0.819,
-     "locked": true,
-     "market_label": "PRA"
-    },
-    {
-     "game_date": "2026-12-06",
-     "player": "Brandon Ingram",
-     "team": "LAC",
-     "opp": "MIN",
-     "market": "pra",
-     "line": 27.5,
-     "book": "fanduel",
-     "price": -114,
-     "our_p": 0.5516,
-     "market_p": 0.5021,
-     "blend_p": 0.5516,
-     "edge": 0.0355,
-     "tipoff_utc": "2026-12-07T00:00Z",
-     "frozen": "1",
-     "logged_utc": "2026-12-06T01:26Z",
-     "all_lines": [
-      [
-       27.5,
-       -114,
-       -112
-      ]
-     ],
-     "mean": 23.64,
-     "p_play": 1.0,
-     "side": "u",
-     "list": "value",
      "level": null,
-     "source": "",
-     "calibration": "market blend only",
-     "p_appear": 0.896,
-     "locked": true,
-     "market_label": "PRA"
+     "market_label": "points"
     }
    ],
    "safe": []
@@ -81,8 +50,8 @@
  ],
  "calibration": {
   "mode": "market blend only",
-  "rows": 9338,
-  "fitted_at": "07/12/2026 04:34 GMT+8"
+  "rows": 9744,
+  "fitted_at": "07/12/2026 10:28 GMT+8"
  },
  "rules": {
   "min_edge": 0.03,

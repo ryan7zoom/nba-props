@@ -1,5 +1,5 @@
 {
- "graded_utc": "2026-12-06T20:35Z",
+ "graded_utc": "2026-12-07T02:28Z",
  "bets": 109,
  "wins": 59,
  "losses": 50,
@@ -159,8 +159,8 @@
   }
  },
  "every_main_line_under_baseline": {
-  "bets": 9338,
-  "win_rate": 0.516
+  "bets": 9744,
+  "win_rate": 0.513
  },
  "bets_needed_note": "A 95% interval is about +/-6 points at 60 bets and +/-3 points at 250. Judge on 250+ bets, not 60.",
  "verdict": "undecided: the interval still covers break-even, keep logging"
