@@ -1,16 +1,16 @@
 report_et,report_utc,game_date_et,game_time_et,matchup,team,player_raw,player_norm,status,reason,file,norm_v
-2026-12-08T06:00-05:00,2026-12-08T11:00+00:00,2026-12-08,19:00,BOS@ATL,ATL,"Dort,Luguentz",luguentz dort,Out,Injury/Illness-LeftShoulderACJoint Sprain,2026-12-08_06_00AM,2
-2026-12-08T06:00-05:00,2026-12-08T11:00+00:00,2026-12-08,19:00,BOS@ATL,ATL,"Gueye,Mouhamed",mouhamed gueye,Out,Injury/Illness-LeftFootFracture,2026-12-08_06_00AM,2
-2026-12-08T06:00-05:00,2026-12-08T11:00+00:00,2026-12-08,19:00,BOS@ATL,ATL,"McCollum,CJ",cj mccollum,Out,Injury/Illness-LeftCalfStrain,2026-12-08_06_00AM,2
-2026-12-08T06:00-05:00,2026-12-08T11:00+00:00,2026-12-08,19:00,BOS@ATL,ATL,"Newell,Asa",asa newell,Out,Injury/Illness-LeftGreatToeSurgery,2026-12-08_06_00AM,2
-2026-12-08T06:00-05:00,2026-12-08T11:00+00:00,2026-12-08,19:00,BOS@ATL,ATL,"Veesaar,Henri",henri veesaar,Out,Injury/Illness-RightACLRepair/ Surgery,2026-12-08_06_00AM,2
-2026-12-08T06:00-05:00,2026-12-08T11:00+00:00,2026-12-08,21:30,SA@MEM,SA,"Harris,Tobias",tobias harris,Out,Injury/Illness-LeftCalfStrain,2026-12-08_06_00AM,2
-2026-12-08T06:00-05:00,2026-12-08T11:00+00:00,2026-12-08,21:30,SA@MEM,SA,"Quaintance,Jayden",jayden quaintance,Out,Injury/Illness-RightKneeSurgery,2026-12-08_06_00AM,2
-2026-12-08T06:00-05:00,2026-12-08T11:00+00:00,2026-12-08,21:30,SA@MEM,MEM,"Boozer,Cameron",cameron boozer,Out,Injury/Illness-RightMedialAnkle Sprain,2026-12-08_06_00AM,2
-2026-12-08T06:00-05:00,2026-12-08T11:00+00:00,2026-12-08,21:30,SA@MEM,MEM,"Coward,Cedric",cedric coward,Questionable,Injury/Illness-RightCalfSoreness,2026-12-08_06_00AM,2
-2026-12-08T06:00-05:00,2026-12-08T11:00+00:00,2026-12-08,21:30,SA@MEM,MEM,"Grant,Jerami",jerami grant,Questionable,Injury/Illness-LeftCalfStrain,2026-12-08_06_00AM,2
-2026-12-08T06:00-05:00,2026-12-08T11:00+00:00,2026-12-08,21:30,SA@MEM,MEM,"Jackson,GG",gg jackson,Out,Injury/Illness-Left5thMetatarsal,2026-12-08_06_00AM,2
-2026-12-08T06:00-05:00,2026-12-08T11:00+00:00,2026-12-08,21:30,SA@MEM,MEM,"Jerome,Ty",ty jerome,Questionable,Fracture Injury/Illness-RightHamstring Soreness,2026-12-08_06_00AM,2
-2026-12-08T06:00-05:00,2026-12-08T11:00+00:00,2026-12-08,21:30,SA@MEM,MEM,"Lopez,Karim",karim lopez,Out,GLeague-OnAssignment,2026-12-08_06_00AM,2
-2026-12-08T06:00-05:00,2026-12-08T11:00+00:00,2026-12-08,21:30,SA@MEM,MEM,"PippenJr.,Scotty",scotty pippen,Questionable,Injury/Illness-LumbarDisc Herniation,2026-12-08_06_00AM,2
-2026-12-08T06:00-05:00,2026-12-08T11:00+00:00,2026-12-08,21:30,SA@MEM,MEM,"Saunders,Richie",richie saunders,Out,Injury/Illness-RightKneeSurgery,2026-12-08_06_00AM,2
+2026-12-08T11:00-05:00,2026-12-08T16:00+00:00,2026-12-08,19:00,BOS@ATL,ATL,"Dort,Luguentz",luguentz dort,Out,Injury/Illness-LeftShoulderACJoint Sprain,2026-12-08_11_00AM,2
+2026-12-08T11:00-05:00,2026-12-08T16:00+00:00,2026-12-08,19:00,BOS@ATL,ATL,"Gueye,Mouhamed",mouhamed gueye,Out,Injury/Illness-LeftFootFracture,2026-12-08_11_00AM,2
+2026-12-08T11:00-05:00,2026-12-08T16:00+00:00,2026-12-08,19:00,BOS@ATL,ATL,"McCollum,CJ",cj mccollum,Out,Injury/Illness-LeftCalfStrain,2026-12-08_11_00AM,2
+2026-12-08T11:00-05:00,2026-12-08T16:00+00:00,2026-12-08,19:00,BOS@ATL,ATL,"Newell,Asa",asa newell,Out,Injury/Illness-LeftGreatToeSurgery,2026-12-08_11_00AM,2
+2026-12-08T11:00-05:00,2026-12-08T16:00+00:00,2026-12-08,19:00,BOS@ATL,ATL,"Veesaar,Henri",henri veesaar,Out,Injury/Illness-RightACLRepair/ Surgery,2026-12-08_11_00AM,2
+2026-12-08T11:00-05:00,2026-12-08T16:00+00:00,2026-12-08,21:30,SA@MEM,SA,"Harris,Tobias",tobias harris,Out,Injury/Illness-LeftCalfStrain,2026-12-08_11_00AM,2
+2026-12-08T11:00-05:00,2026-12-08T16:00+00:00,2026-12-08,21:30,SA@MEM,SA,"Quaintance,Jayden",jayden quaintance,Out,Injury/Illness-RightKneeSurgery,2026-12-08_11_00AM,2
+2026-12-08T11:00-05:00,2026-12-08T16:00+00:00,2026-12-08,21:30,SA@MEM,MEM,"Boozer,Cameron",cameron boozer,Out,Injury/Illness-RightMedialAnkle Sprain,2026-12-08_11_00AM,2
+2026-12-08T11:00-05:00,2026-12-08T16:00+00:00,2026-12-08,21:30,SA@MEM,MEM,"Coward,Cedric",cedric coward,Questionable,Injury/Illness-RightCalfSoreness,2026-12-08_11_00AM,2
+2026-12-08T11:00-05:00,2026-12-08T16:00+00:00,2026-12-08,21:30,SA@MEM,MEM,"Grant,Jerami",jerami grant,Questionable,Injury/Illness-LeftCalfStrain,2026-12-08_11_00AM,2
+2026-12-08T11:00-05:00,2026-12-08T16:00+00:00,2026-12-08,21:30,SA@MEM,MEM,"Jackson,GG",gg jackson,Out,Injury/Illness-Left5thMetatarsal,2026-12-08_11_00AM,2
+2026-12-08T11:00-05:00,2026-12-08T16:00+00:00,2026-12-08,21:30,SA@MEM,MEM,"Jerome,Ty",ty jerome,Questionable,Fracture Injury/Illness-RightHamstring Soreness,2026-12-08_11_00AM,2
+2026-12-08T11:00-05:00,2026-12-08T16:00+00:00,2026-12-08,21:30,SA@MEM,MEM,"Lopez,Karim",karim lopez,Out,GLeague-OnAssignment,2026-12-08_11_00AM,2
+2026-12-08T11:00-05:00,2026-12-08T16:00+00:00,2026-12-08,21:30,SA@MEM,MEM,"PippenJr.,Scotty",scotty pippen,Questionable,Injury/Illness-LumbarDisc Herniation,2026-12-08_11_00AM,2
+2026-12-08T11:00-05:00,2026-12-08T16:00+00:00,2026-12-08,21:30,SA@MEM,MEM,"Saunders,Richie",richie saunders,Out,Injury/Illness-RightKneeSurgery,2026-12-08_11_00AM,2

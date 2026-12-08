@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-08T11:01Z",
- "generated": "08/12/2026 19:01 GMT+8",
+ "generated_utc": "2026-12-08T16:04Z",
+ "generated": "09/12/2026 00:04 GMT+8",
  "top_n": 5,
- "locked_by_manual_run": false,
+ "locked_by_manual_run": true,
  "days": [
   {
    "game_date": "2026-12-08",
@@ -18,17 +18,17 @@
      "side": "u",
      "book": "draftkings",
      "price": -113,
-     "our_p": 0.5559,
-     "raw_p": 0.6937,
+     "our_p": 0.5556,
+     "raw_p": 0.6927,
      "market_p": 0.51,
      "dec": 1.885,
-     "edge": 0.0478,
-     "mean": 11.95,
+     "edge": 0.0474,
+     "mean": 11.96,
      "p_play": 1.0,
      "p_appear": 0.898,
      "tipoff_utc": "2026-12-09T00:00Z",
      "event_id": "401937079",
-     "blend_p": 0.5559,
+     "blend_p": 0.5556,
      "all_lines": [
       [
        14.5,
@@ -37,9 +37,9 @@
       ]
      ],
      "list": "value",
-     "frozen": "0",
-     "locked": false,
-     "logged_utc": "2026-12-08T11:01Z",
+     "frozen": "1",
+     "locked": true,
+     "logged_utc": "2026-12-08T16:04Z",
      "calibration": "market blend only",
      "level": null,
      "market_label": "points"
@@ -48,38 +48,38 @@
      "game_date": "2026-12-08",
      "team": "ATL",
      "opp": "BOS",
-     "player": "Nickeil Alexander-Walker",
-     "athlete_id": "4278039",
-     "market": "pr",
-     "line": 23.5,
+     "player": "Dyson Daniels",
+     "athlete_id": "4869342",
+     "market": "ar",
+     "line": 14.5,
      "side": "u",
      "book": "fanduel",
-     "price": -112,
-     "our_p": 0.5506,
-     "raw_p": 0.6861,
-     "market_p": 0.5055,
-     "dec": 1.893,
-     "edge": 0.0422,
-     "mean": 20.25,
+     "price": -114,
+     "our_p": 0.555,
+     "raw_p": 0.6723,
+     "market_p": 0.5158,
+     "dec": 1.877,
+     "edge": 0.0418,
+     "mean": 12.88,
      "p_play": 1.0,
      "p_appear": 0.898,
      "tipoff_utc": "2026-12-09T00:00Z",
      "event_id": "401937079",
-     "blend_p": 0.5506,
+     "blend_p": 0.555,
      "all_lines": [
       [
-       23.5,
-       -112,
-       -107
+       14.5,
+       -114,
+       100
       ]
      ],
      "list": "value",
-     "frozen": "0",
-     "locked": false,
-     "logged_utc": "2026-12-08T11:01Z",
+     "frozen": "1",
+     "locked": true,
+     "logged_utc": "2026-12-08T16:04Z",
      "calibration": "market blend only",
      "level": null,
-     "market_label": "P+R"
+     "market_label": "A+R"
     }
    ],
    "safe": []
@@ -88,7 +88,7 @@
  "calibration": {
   "mode": "market blend only",
   "rows": 10176,
-  "fitted_at": "08/12/2026 19:01 GMT+8"
+  "fitted_at": "09/12/2026 00:04 GMT+8"
  },
  "rules": {
   "min_edge": 0.03,
