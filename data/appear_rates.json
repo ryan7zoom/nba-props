@@ -31,5 +31,5 @@
   ],
   "team_games_measured": 1050,
   "note": "Chance a player who is NOT on the official injury report still appears. Used by minutes_model.py when no status is on file; before this, 1.0 was assumed.",
-  "fitted_utc": "2026-12-09T03:36:15+08:00"
+  "fitted_utc": "2026-12-09T07:36:38+08:00"
 }
