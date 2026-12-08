@@ -7246,3 +7246,29 @@ report_et,report_utc,game_date_et,game_time_et,matchup,team,player_raw,player_no
 2026-12-07T12:30-05:00,2026-12-07T17:30+00:00,2026-12-07,20:00,GS@NO,NO,"Matkovic,Karlo",karlo matkovic,Out,Injury/Illness-LeftAchillesSoreness,2026-12-07_12_30PM,2
 2026-12-07T12:45-05:00,2026-12-07T17:45+00:00,2026-12-07,19:30,CHA@TOR,TOR,"McCullarJr.,Kevin",kevin mccullar,Out,GLeague-Two-Way,2026-12-07_12_45PM,2
 2026-12-07T13:15-05:00,2026-12-07T18:15+00:00,2026-12-07,20:00,BKN@CHI,BKN,"Demin,Egor",egor demin,Available,Injury/Illness-BackStiffness,2026-12-07_01_15PM,2
+2026-12-07T17:00-05:00,2026-12-07T22:00+00:00,2026-12-08,19:00,BOS@ATL,ATL,"Dort,Luguentz",luguentz dort,Out,Injury/Illness-LeftShoulderACJoint Sprain,2026-12-07_05_00PM,2
+2026-12-07T17:00-05:00,2026-12-07T22:00+00:00,2026-12-08,19:00,BOS@ATL,ATL,"Gueye,Mouhamed",mouhamed gueye,Out,Injury/Illness-LeftFootFracture,2026-12-07_05_00PM,2
+2026-12-07T17:00-05:00,2026-12-07T22:00+00:00,2026-12-08,19:00,BOS@ATL,ATL,"McCollum,CJ",cj mccollum,Out,Injury/Illness-LeftCalfStrain,2026-12-07_05_00PM,2
+2026-12-07T17:00-05:00,2026-12-07T22:00+00:00,2026-12-08,19:00,BOS@ATL,ATL,"Newell,Asa",asa newell,Out,Injury/Illness-LeftGreatToeSurgery,2026-12-07_05_00PM,2
+2026-12-07T17:00-05:00,2026-12-07T22:00+00:00,2026-12-08,19:00,BOS@ATL,ATL,"Veesaar,Henri",henri veesaar,Out,Injury/Illness-RightACLRepair/ Surgery,2026-12-07_05_00PM,2
+2026-12-07T17:30-05:00,2026-12-07T22:30+00:00,2026-12-07,19:00,MIA@IND,MIA,"Antetokounmpo,Giannis",giannis antetokounmpo,Doubtful,Injury/Illness-LeftToeSoreness,2026-12-07_05_30PM,2
+2026-12-07T17:30-05:00,2026-12-07T22:30+00:00,2026-12-07,19:00,MIA@IND,MIA,"Larsson,Pelle",pelle larsson,Available,Injury/Illness-RightAnkleSprain,2026-12-07_05_30PM,2
+2026-12-07T17:30-05:00,2026-12-07T22:30+00:00,2026-12-07,19:30,CHA@TOR,TOR,"Barrett,RJ",rj barrett,Doubtful,ReturntoCompetition Reconditioning,2026-12-07_05_30PM,2
+2026-12-07T18:00-05:00,2026-12-07T23:00+00:00,2026-12-07,19:00,MIA@IND,MIA,"Antetokounmpo,Giannis",giannis antetokounmpo,Out,Injury/Illness-LeftToeSoreness,2026-12-07_06_00PM,2
+2026-12-07T18:00-05:00,2026-12-07T23:00+00:00,2026-12-07,19:30,CHA@TOR,TOR,"Barrett,RJ",rj barrett,Out,ReturntoCompetition Reconditioning,2026-12-07_06_00PM,2
+2026-12-07T18:00-05:00,2026-12-07T23:00+00:00,2026-12-07,20:00,BKN@CHI,CHI,"Giddey,Josh",josh giddey,Questionable,Injury/Illness-RightHamstring Tightness/Soreness,2026-12-07_06_00PM,2
+2026-12-07T18:00-05:00,2026-12-07T23:00+00:00,2026-12-08,21:30,SA@MEM,SA,"Harris,Tobias",tobias harris,Out,Injury/Illness-LeftCalfStrain,2026-12-07_06_00PM,2
+2026-12-07T18:00-05:00,2026-12-07T23:00+00:00,2026-12-08,21:30,SA@MEM,SA,"Quaintance,Jayden",jayden quaintance,Out,Injury/Illness-RightKneeSurgery,2026-12-07_06_00PM,2
+2026-12-07T18:15-05:00,2026-12-07T23:15+00:00,2026-12-08,21:30,SA@MEM,MEM,"Boozer,Cameron",cameron boozer,Out,Injury/Illness-RightMedialAnkle Sprain,2026-12-07_06_15PM,2
+2026-12-07T18:15-05:00,2026-12-07T23:15+00:00,2026-12-08,21:30,SA@MEM,MEM,"Coward,Cedric",cedric coward,Questionable,Injury/Illness-RightCalfSoreness,2026-12-07_06_15PM,2
+2026-12-07T18:15-05:00,2026-12-07T23:15+00:00,2026-12-08,21:30,SA@MEM,MEM,"Grant,Jerami",jerami grant,Questionable,Injury/Illness-LeftCalfStrain,2026-12-07_06_15PM,2
+2026-12-07T18:15-05:00,2026-12-07T23:15+00:00,2026-12-08,21:30,SA@MEM,MEM,"Jackson,GG",gg jackson,Out,Injury/Illness-Left5thMetatarsal,2026-12-07_06_15PM,2
+2026-12-07T18:15-05:00,2026-12-07T23:15+00:00,2026-12-08,21:30,SA@MEM,MEM,"Jerome,Ty",ty jerome,Questionable,Fracture Injury/Illness-RightHamstring Soreness,2026-12-07_06_15PM,2
+2026-12-07T18:15-05:00,2026-12-07T23:15+00:00,2026-12-08,21:30,SA@MEM,MEM,"Lopez,Karim",karim lopez,Out,GLeague-OnAssignment,2026-12-07_06_15PM,2
+2026-12-07T18:15-05:00,2026-12-07T23:15+00:00,2026-12-08,21:30,SA@MEM,MEM,"PippenJr.,Scotty",scotty pippen,Questionable,Injury/Illness-LumbarDisc Herniation,2026-12-07_06_15PM,2
+2026-12-07T18:15-05:00,2026-12-07T23:15+00:00,2026-12-08,21:30,SA@MEM,MEM,"Saunders,Richie",richie saunders,Out,Injury/Illness-RightKneeSurgery,2026-12-07_06_15PM,2
+2026-12-07T18:45-05:00,2026-12-07T23:45+00:00,2026-12-07,19:30,CHA@TOR,CHA,"White,Coby",coby white,Available,Injury/Illness-LowBackSoreness,2026-12-07_06_45PM,2
+2026-12-07T18:45-05:00,2026-12-07T23:45+00:00,2026-12-07,20:00,BKN@CHI,CHI,"Giddey,Josh",josh giddey,Doubtful,Injury/Illness-RightHamstring Tightness/Soreness,2026-12-07_06_45PM,2
+2026-12-07T18:45-05:00,2026-12-07T23:45+00:00,2026-12-07,20:00,BKN@CHI,CHI,"Sellers,Jaylin",jaylin sellers,Available,-,2026-12-07_06_45PM,2
+2026-12-07T19:00-05:00,2026-12-08T00:00+00:00,2026-12-07,20:00,GS@NO,GS,"Curry,Stephen",stephen curry,Available,Injury/Illness-RightObliqueTear,2026-12-07_07_00PM,2
+2026-12-07T19:15-05:00,2026-12-08T00:15+00:00,2026-12-07,20:00,BKN@CHI,CHI,"Giddey,Josh",josh giddey,Out,Injury/Illness-RightHamstring Tightness/Soreness,2026-12-07_07_15PM,2
