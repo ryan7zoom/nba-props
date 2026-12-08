@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-08T08:14Z",
- "generated": "08/12/2026 16:14 GMT+8",
+ "generated_utc": "2026-12-08T11:01Z",
+ "generated": "08/12/2026 19:01 GMT+8",
  "top_n": 5,
  "locked_by_manual_run": false,
  "days": [
@@ -13,36 +13,73 @@
      "opp": "BOS",
      "player": "Aaron Wiggins",
      "athlete_id": "4397183",
-     "market": "pra",
-     "line": 20.5,
+     "market": "pts",
+     "line": 14.5,
      "side": "u",
-     "book": "fanduel",
-     "price": -114,
-     "our_p": 0.5519,
-     "raw_p": 0.6883,
-     "market_p": 0.5064,
-     "dec": 1.877,
-     "edge": 0.036,
-     "mean": 17.5,
+     "book": "draftkings",
+     "price": -113,
+     "our_p": 0.5559,
+     "raw_p": 0.6937,
+     "market_p": 0.51,
+     "dec": 1.885,
+     "edge": 0.0478,
+     "mean": 11.95,
      "p_play": 1.0,
      "p_appear": 0.898,
      "tipoff_utc": "2026-12-09T00:00Z",
      "event_id": "401937079",
-     "blend_p": 0.5519,
+     "blend_p": 0.5559,
      "all_lines": [
       [
-       20.5,
-       -114,
-       -108
+       14.5,
+       -113,
+       -104
       ]
      ],
      "list": "value",
      "frozen": "0",
      "locked": false,
-     "logged_utc": "2026-12-08T08:14Z",
+     "logged_utc": "2026-12-08T11:01Z",
      "calibration": "market blend only",
      "level": null,
-     "market_label": "PRA"
+     "market_label": "points"
+    },
+    {
+     "game_date": "2026-12-08",
+     "team": "ATL",
+     "opp": "BOS",
+     "player": "Nickeil Alexander-Walker",
+     "athlete_id": "4278039",
+     "market": "pr",
+     "line": 23.5,
+     "side": "u",
+     "book": "fanduel",
+     "price": -112,
+     "our_p": 0.5506,
+     "raw_p": 0.6861,
+     "market_p": 0.5055,
+     "dec": 1.893,
+     "edge": 0.0422,
+     "mean": 20.25,
+     "p_play": 1.0,
+     "p_appear": 0.898,
+     "tipoff_utc": "2026-12-09T00:00Z",
+     "event_id": "401937079",
+     "blend_p": 0.5506,
+     "all_lines": [
+      [
+       23.5,
+       -112,
+       -107
+      ]
+     ],
+     "list": "value",
+     "frozen": "0",
+     "locked": false,
+     "logged_utc": "2026-12-08T11:01Z",
+     "calibration": "market blend only",
+     "level": null,
+     "market_label": "P+R"
     }
    ],
    "safe": []
@@ -51,7 +88,7 @@
  "calibration": {
   "mode": "market blend only",
   "rows": 10176,
-  "fitted_at": "08/12/2026 16:14 GMT+8"
+  "fitted_at": "08/12/2026 19:01 GMT+8"
  },
  "rules": {
   "min_edge": 0.03,
