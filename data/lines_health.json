@@ -1,10 +1,10 @@
 {
-  "run": "08/12/2026 15:04 GMT+8",
+  "run": "08/12/2026 16:14 GMT+8",
   "ok": true,
   "errors": [],
   "warnings": [],
   "warning_count": 0,
-  "events_listed": 100,
+  "events_listed": 99,
   "events_upcoming": 2,
   "games_with_lines": 2,
   "players_with_lines": 32,
@@ -12,7 +12,7 @@
   "unmatched_examples": [],
   "requests_this_run": 3,
   "games_reused_from_cache": 0,
-  "requests_left_today": 991,
+  "requests_left_today": 983,
   "daily_limit": 1000,
   "history_rows_added": 378,
   "markets_priced": {

@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-08T07:05Z",
- "generated": "08/12/2026 15:05 GMT+8",
+ "generated_utc": "2026-12-08T08:14Z",
+ "generated": "08/12/2026 16:14 GMT+8",
  "top_n": 5,
  "locked_by_manual_run": false,
  "days": [
@@ -39,7 +39,7 @@
      "list": "value",
      "frozen": "0",
      "locked": false,
-     "logged_utc": "2026-12-08T07:05Z",
+     "logged_utc": "2026-12-08T08:14Z",
      "calibration": "market blend only",
      "level": null,
      "market_label": "PRA"
@@ -51,7 +51,7 @@
  "calibration": {
   "mode": "market blend only",
   "rows": 10176,
-  "fitted_at": "08/12/2026 15:04 GMT+8"
+  "fitted_at": "08/12/2026 16:14 GMT+8"
  },
  "rules": {
   "min_edge": 0.03,

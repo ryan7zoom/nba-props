@@ -1,5 +1,5 @@
 {
-  "run": "08/12/2026 15:04 GMT+8",
+  "run": "08/12/2026 16:14 GMT+8",
   "ok": true,
   "errors": [],
   "error_count": 0,
@@ -17,7 +17,7 @@
   "data_through": "07/12/2026",
   "fit_rows": 35133,
   "defense_applied": true,
-  "seconds": 8,
+  "seconds": 7,
   "team_expected_minutes_total": {
     "mean": 264.2,
     "min": 233.6,
