@@ -7,25 +7,25 @@
     ],
     "c": [
       0.9906,
-      0.9911,
-      1.0114
+      0.9912,
+      1.0112
     ],
     "phi": [
       2.5,
       1.092,
-      1.126
+      1.125
     ],
     "pi_pts": 0.01
   },
   "notes": {
     "pts_coupling": {
       "best_exponent": 0.18,
-      "deviance_gain": 0.01046,
+      "deviance_gain": 0.01051,
       "kept": true
     },
     "reb_coupling": {
       "best_exponent": 0.04,
-      "deviance_gain": 0.0003,
+      "deviance_gain": 0.00029,
       "kept": false
     },
     "ast_coupling": {
@@ -35,11 +35,11 @@
     },
     "pts_zero_share": {
       "best_share": 0.01,
-      "loglik_gain": 183.8,
+      "loglik_gain": 184.1,
       "kept": true
     }
   },
-  "fit_rows": 35041,
-  "fitted_through": "06/12/2026",
-  "fitted_at": "08/12/2026 10:04 GMT+8"
+  "fit_rows": 35133,
+  "fitted_through": "07/12/2026",
+  "fitted_at": "08/12/2026 15:04 GMT+8"
 }

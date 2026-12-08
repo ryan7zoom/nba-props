@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-08T02:04Z",
- "generated": "08/12/2026 10:04 GMT+8",
+ "generated_utc": "2026-12-08T07:05Z",
+ "generated": "08/12/2026 15:05 GMT+8",
  "top_n": 5,
  "locked_by_manual_run": false,
  "days": [
@@ -11,38 +11,38 @@
      "game_date": "2026-12-08",
      "team": "ATL",
      "opp": "BOS",
-     "player": "Nickeil Alexander-Walker",
-     "athlete_id": "4278039",
-     "market": "pts",
+     "player": "Aaron Wiggins",
+     "athlete_id": "4397183",
+     "market": "pra",
      "line": 20.5,
      "side": "u",
      "book": "fanduel",
      "price": -114,
-     "our_p": 0.555,
-     "raw_p": 0.6984,
-     "market_p": 0.5134,
+     "our_p": 0.5519,
+     "raw_p": 0.6883,
+     "market_p": 0.5064,
      "dec": 1.877,
-     "edge": 0.0419,
-     "mean": 17.2,
+     "edge": 0.036,
+     "mean": 17.5,
      "p_play": 1.0,
-     "p_appear": 0.897,
+     "p_appear": 0.898,
      "tipoff_utc": "2026-12-09T00:00Z",
      "event_id": "401937079",
-     "blend_p": 0.555,
+     "blend_p": 0.5519,
      "all_lines": [
       [
        20.5,
        -114,
-       -102
+       -108
       ]
      ],
      "list": "value",
      "frozen": "0",
      "locked": false,
-     "logged_utc": "2026-12-08T02:04Z",
+     "logged_utc": "2026-12-08T07:05Z",
      "calibration": "market blend only",
      "level": null,
-     "market_label": "points"
+     "market_label": "PRA"
     }
    ],
    "safe": []
@@ -50,8 +50,8 @@
  ],
  "calibration": {
   "mode": "market blend only",
-  "rows": 9888,
-  "fitted_at": "08/12/2026 10:04 GMT+8"
+  "rows": 10176,
+  "fitted_at": "08/12/2026 15:04 GMT+8"
  },
  "rules": {
   "min_edge": 0.03,
