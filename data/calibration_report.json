@@ -1,8 +1,8 @@
 {
-  "fitted_at": "09/12/2026 19:41 GMT+8",
+  "fitted_at": "10/12/2026 06:31 GMT+8",
   "rows": 10385,
   "skipped_integer_lines": 0,
-  "skipped_no_result": 570,
+  "skipped_no_result": 1011,
   "holdout": {
     "split_date": "2026-11-24",
     "train_rows": 4093,

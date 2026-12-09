@@ -114,3 +114,5 @@ game_date,player,team,opp,market,line,book,price,our_p,market_p,blend_p,edge,tip
 2026-12-06,Brandon Ingram,LAC,MIN,pra,27.5,fanduel,-114,0.5516,0.5021,0.5516,0.0355,2026-12-07T00:00Z,1,2026-12-06T01:26Z,"[[27.5, -114, -112]]",23.64,1.0,u,value,,,market blend only,0.896
 2026-12-08,Aaron Wiggins,ATL,BOS,pts,14.5,draftkings,-113,0.5556,0.51,0.5556,0.0474,2026-12-09T00:00Z,1,2026-12-08T16:04Z,"[[14.5, -113, -104]]",11.96,1.0,u,value,,,market blend only,0.898
 2026-12-08,Dyson Daniels,ATL,BOS,ar,14.5,fanduel,-114,0.555,0.5158,0.555,0.0418,2026-12-09T00:00Z,1,2026-12-08T16:04Z,"[[14.5, -114, 100]]",12.88,1.0,u,value,,,market blend only,0.898
+2026-12-10,Andrew Nembhard,IND,WSH,ar,8.5,draftkings,-117,0.5641,0.5286,0.5641,0.0462,2026-12-11T00:00Z,0,2026-12-09T22:32Z,"[[8.5, 108, -117]]",10.36,1.0,o,value,,,market blend only,0.898
+2026-12-10,Coby White,CHA,NY,pts,19.5,draftkings,-117,0.5576,0.514,0.5576,0.0341,2026-12-11T00:00Z,0,2026-12-09T22:32Z,"[[19.5, -117, -104]]",16.37,1.0,u,value,,,market blend only,0.898
