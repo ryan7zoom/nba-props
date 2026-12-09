@@ -1,5 +1,5 @@
 {
-  "run": "09/12/2026 15:42 GMT+8",
+  "run": "09/12/2026 19:41 GMT+8",
   "ok": false,
   "errors": [
     "no game had readable player lines (see warnings)"
@@ -41,7 +41,7 @@
   "unmatched_examples": [],
   "requests_this_run": 27,
   "games_reused_from_cache": 0,
-  "requests_left_today": 919,
+  "requests_left_today": 865,
   "daily_limit": 1000,
   "history_rows_added": 0,
   "markets_priced": {
