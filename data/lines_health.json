@@ -1,16 +1,26 @@
 {
-  "run": "10/12/2026 19:19 GMT+8",
+  "run": "10/12/2026 22:36 GMT+8",
   "ok": true,
   "errors": [],
   "warnings": [
     "MIL at MEM: nothing for the full market list, retrying points + PRA only",
-    "MIL at MEM: no player lines posted yet (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])"
+    "MIL at MEM: no player lines posted yet (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])",
+    "CHA at WSH: nothing for the full market list, retrying points + PRA only",
+    "CHA at WSH: no player lines posted yet (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])",
+    "ORL at PHI: nothing for the full market list, retrying points + PRA only",
+    "ORL at PHI: no player lines posted yet (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])",
+    "GS at CLE: nothing for the full market list, retrying points + PRA only",
+    "GS at CLE: no player lines posted yet (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])",
+    "NY at MIA: nothing for the full market list, retrying points + PRA only",
+    "NY at MIA: no player lines posted yet (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])",
+    "MIN at PHX: nothing for the full market list, retrying points + PRA only",
+    "MIN at PHX: no player lines posted yet (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])"
   ],
-  "warning_count": 2,
+  "warning_count": 12,
   "events_listed": 116,
-  "events_upcoming": 15,
+  "events_upcoming": 20,
   "games_with_lines": 14,
-  "players_with_lines": 176,
+  "players_with_lines": 177,
   "book_players_unmatched": 9,
   "unmatched_examples": [
     "alexandre sarr",
@@ -23,18 +33,18 @@
     "nicolas claxton",
     "stephen curry"
   ],
-  "requests_this_run": 17,
+  "requests_this_run": 27,
   "games_reused_from_cache": 0,
-  "requests_left_today": 903,
+  "requests_left_today": 844,
   "daily_limit": 1000,
-  "history_rows_added": 2165,
+  "history_rows_added": 2078,
   "markets_priced": {
-    "pts": 176,
-    "pra": 147,
-    "reb": 171,
-    "ast": 144,
+    "pts": 177,
+    "pra": 146,
+    "reb": 170,
+    "ast": 136,
     "pr": 171,
-    "pa": 146,
-    "ar": 146
+    "pa": 144,
+    "ar": 144
   }
 }

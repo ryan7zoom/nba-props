@@ -114,8 +114,8 @@ game_date,player,team,opp,market,line,book,price,our_p,market_p,blend_p,edge,tip
 2026-12-06,Brandon Ingram,LAC,MIN,pra,27.5,fanduel,-114,0.5516,0.5021,0.5516,0.0355,2026-12-07T00:00Z,1,2026-12-06T01:26Z,"[[27.5, -114, -112]]",23.64,1.0,u,value,,,market blend only,0.896
 2026-12-08,Aaron Wiggins,ATL,BOS,pts,14.5,draftkings,-113,0.5556,0.51,0.5556,0.0474,2026-12-09T00:00Z,1,2026-12-08T16:04Z,"[[14.5, -113, -104]]",11.96,1.0,u,value,,,market blend only,0.898
 2026-12-08,Dyson Daniels,ATL,BOS,ar,14.5,fanduel,-114,0.555,0.5158,0.555,0.0418,2026-12-09T00:00Z,1,2026-12-08T16:04Z,"[[14.5, -114, 100]]",12.88,1.0,u,value,,,market blend only,0.898
-2026-12-10,Andrew Nembhard,IND,WSH,ast,5.5,fanduel,-122,0.5729,0.5211,0.5729,0.0426,2026-12-11T00:00Z,0,2026-12-10T11:19Z,"[[5.5, -102, -122]]",7.57,1.0,o,value,,,market blend only,0.898
-2026-12-10,Austin Reaves,LAL,UTAH,pa,36.5,fanduel,-118,0.5788,0.5115,0.5788,0.0692,2026-12-11T03:00Z,0,2026-12-10T11:19Z,"[[36.5, -118, -107]]",29.49,1.0,u,value,,,market blend only,0.898
-2026-12-10,Brandon Ingram,LAC,HOU,pra,29.5,draftkings,-115,0.5566,0.501,0.5566,0.0407,2026-12-11T03:30Z,0,2026-12-10T11:19Z,"[[28.5, -106, -125], [29.5, -115, -114]]",24.9,1.0,u,value,,,market blend only,0.898
-2026-12-10,Collin Sexton,LAL,UTAH,pa,16.5,draftkings,-115,0.5674,0.5097,0.5674,0.0608,2026-12-11T03:00Z,0,2026-12-10T11:19Z,"[[16.5, -115, -106]]",12.05,1.0,u,value,,,market blend only,0.821
-2026-12-10,Joel Embiid,PHI,DET,pra,38.5,fanduel,-114,0.5561,0.5,0.5561,0.0439,2026-12-11T00:00Z,0,2026-12-10T11:19Z,"[[38.5, -114, -114]]",33.01,1.0,u,value,,,market blend only,0.898
+2026-12-10,Brandon Ingram,LAC,HOU,pra,29.5,draftkings,-113,0.5536,0.4969,0.5536,0.0435,2026-12-11T03:30Z,0,2026-12-10T14:37Z,"[[28.5, -106, -125], [29.5, -113, -116]]",24.9,1.0,u,value,,,market blend only,0.898
+2026-12-10,Coby White,CHA,NY,pts,19.5,draftkings,-117,0.5594,0.5164,0.5594,0.0375,2026-12-11T00:00Z,0,2026-12-10T14:37Z,"[[19.5, -117, -102]]",16.37,1.0,u,value,,,market blend only,0.898
+2026-12-10,Collin Sexton,LAL,UTAH,pa,16.5,draftkings,-114,0.5684,0.511,0.5684,0.0669,2026-12-11T03:00Z,0,2026-12-10T14:37Z,"[[16.5, -114, -104]]",12.05,1.0,u,value,,,market blend only,0.821
+2026-12-10,Joel Embiid,PHI,DET,pts,23.5,fanduel,-112,0.5514,0.5066,0.5514,0.0438,2026-12-11T00:00Z,0,2026-12-10T14:37Z,"[[23.5, -112, -106]]",20.19,1.0,u,value,,,market blend only,0.898
+2026-12-10,Quentin Grimes,LAL,UTAH,pa,19.5,draftkings,-109,0.5564,0.4888,0.5564,0.0669,2026-12-11T03:00Z,0,2026-12-10T14:37Z,"[[18.5, -108, -122], [19.5, -109, -120]]",14.98,0.763,u,value,,,market blend only,0.763
