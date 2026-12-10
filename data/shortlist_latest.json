@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-09T22:32Z",
- "generated": "10/12/2026 06:32 GMT+8",
+ "generated_utc": "2026-12-10T03:07Z",
+ "generated": "10/12/2026 11:07 GMT+8",
  "top_n": 5,
  "locked_by_manual_run": false,
  "days": [
@@ -39,10 +39,52 @@
      "list": "value",
      "frozen": "0",
      "locked": false,
-     "logged_utc": "2026-12-09T22:32Z",
+     "logged_utc": "2026-12-10T03:07Z",
      "calibration": "market blend only",
      "level": null,
      "market_label": "A+R"
+    },
+    {
+     "game_date": "2026-12-10",
+     "team": "PHI",
+     "opp": "DET",
+     "player": "Joel Embiid",
+     "athlete_id": "3059318",
+     "market": "pra",
+     "line": 38.5,
+     "side": "u",
+     "book": "fanduel",
+     "price": -112,
+     "our_p": 0.5515,
+     "raw_p": 0.7243,
+     "market_p": 0.4939,
+     "dec": 1.893,
+     "edge": 0.044,
+     "mean": 33.01,
+     "p_play": 1.0,
+     "p_appear": 0.898,
+     "tipoff_utc": "2026-12-11T00:00Z",
+     "event_id": "401938680",
+     "blend_p": 0.5515,
+     "all_lines": [
+      [
+       37.5,
+       -113,
+       -116
+      ],
+      [
+       38.5,
+       -112,
+       -118
+      ]
+     ],
+     "list": "value",
+     "frozen": "0",
+     "locked": false,
+     "logged_utc": "2026-12-10T03:07Z",
+     "calibration": "market blend only",
+     "level": null,
+     "market_label": "PRA"
     },
     {
      "game_date": "2026-12-10",
@@ -76,7 +118,7 @@
      "list": "value",
      "frozen": "0",
      "locked": false,
-     "logged_utc": "2026-12-09T22:32Z",
+     "logged_utc": "2026-12-10T03:07Z",
      "calibration": "market blend only",
      "level": null,
      "market_label": "points"
@@ -88,7 +130,7 @@
  "calibration": {
   "mode": "market blend only",
   "rows": 10385,
-  "fitted_at": "10/12/2026 06:31 GMT+8"
+  "fitted_at": "10/12/2026 11:07 GMT+8"
  },
  "rules": {
   "min_edge": 0.03,
