@@ -7400,3 +7400,17 @@ report_et,report_utc,game_date_et,game_time_et,matchup,team,player_raw,player_no
 2026-12-09T20:15-05:00,2026-12-10T01:15+00:00,2026-12-10,22:30,HOU@LAC,LAC,"Beal,Bradley",bradley beal,Out,Injury/Illness-RightKneeInjury,2026-12-09_08_15PM,2
 2026-12-09T20:15-05:00,2026-12-10T01:15+00:00,2026-12-10,22:30,HOU@LAC,LAC,"Miller,Jordan",jordan miller,Out,Management Injury/Illness-LeftRotatorCuff Surgery,2026-12-09_08_15PM,2
 2026-12-09T20:15-05:00,2026-12-10T01:15+00:00,2026-12-10,22:30,HOU@LAC,LAC,"Niederhauser,YanicKonan",yanickonan niederhauser,Questionable,Injury/Illness-RightToeInjury Management,2026-12-09_08_15PM,2
+2026-12-10T10:45-05:00,2026-12-10T15:45+00:00,2026-12-10,19:30,NO@BKN,NO,"Jordan,DeAndre",deandre jordan,Questionable,Injury/Illness-Illness,2026-12-10_10_45AM,2
+2026-12-10T10:45-05:00,2026-12-10T15:45+00:00,2026-12-10,19:30,NO@BKN,NO,"Matkovic,Karlo",karlo matkovic,Questionable,Injury/Illness-LeftAchillesSoreness,2026-12-10_10_45AM,2
+2026-12-10T10:45-05:00,2026-12-10T15:45+00:00,2026-12-10,22:30,HOU@LAC,LAC,"Miller,Jordan",jordan miller,Out,Management Injury/Illness-LeftRotatorCuff,2026-12-10_10_45AM,2
+2026-12-10T10:45-05:00,2026-12-10T15:45+00:00,2026-12-10,22:30,HOU@LAC,LAC,"Niederhauser,YanicKonan",yanickonan niederhauser,Questionable,Surgery Injury/Illness-RightToeInjury Management,2026-12-10_10_45AM,2
+2026-12-10T12:00-05:00,2026-12-10T17:00+00:00,2026-12-10,19:00,CHI@ORL,CHI,"Giddey,Josh",josh giddey,Available,-,2026-12-10_12_00PM,2
+2026-12-10T12:00-05:00,2026-12-10T17:00+00:00,2026-12-10,19:00,DET@PHI,DET,"Cunningham,Cade",cade cunningham,Out,hamstring Injury/Illness-RightKnee,2026-12-10_12_00PM,2
+2026-12-10T12:00-05:00,2026-12-10T17:00+00:00,2026-12-10,19:00,DET@PHI,DET,"Duren,Jalen",jalen duren,Out,Tendinopathy Injury/Illness-RightHamstring Strain;LeftAnkleSprain,2026-12-10_12_00PM,2
+2026-12-10T12:15-05:00,2026-12-10T17:15+00:00,2026-12-11,20:00,SA@BOS,SA,"Harper,Dylan",dylan harper,Questionable,Injury/Illness-RightAnkleSprain,2026-12-10_12_15PM,2
+2026-12-10T12:15-05:00,2026-12-10T17:15+00:00,2026-12-11,20:00,SA@BOS,SA,"Harris,Tobias",tobias harris,Out,Injury/Illness-LeftCalfStrain,2026-12-10_12_15PM,2
+2026-12-10T12:15-05:00,2026-12-10T17:15+00:00,2026-12-11,20:00,SA@BOS,SA,"Johnson,Keldon",keldon johnson,Out,Injury/Illness-RightHamstringStrain,2026-12-10_12_15PM,2
+2026-12-10T12:15-05:00,2026-12-10T17:15+00:00,2026-12-11,20:00,SA@BOS,SA,"Kornet,Luke",luke kornet,Out,PersonalReasons,2026-12-10_12_15PM,2
+2026-12-10T12:15-05:00,2026-12-10T17:15+00:00,2026-12-11,20:00,SA@BOS,SA,"Quaintance,Jayden",jayden quaintance,Out,Injury/Illness-RightKneeSurgery,2026-12-10_12_15PM,2
+2026-12-10T12:15-05:00,2026-12-10T17:15+00:00,2026-12-11,20:00,SA@BOS,SA,"Wembanyama,Victor",victor wembanyama,Questionable,Injury/Illness-LeftKneeContusion,2026-12-10_12_15PM,2
+2026-12-10T12:30-05:00,2026-12-10T17:30+00:00,2026-12-10,19:00,IND@WSH,WSH,"Dybantsa,AJ",aj dybantsa,Questionable,Injury/Illness-Illness,2026-12-10_12_30PM,2

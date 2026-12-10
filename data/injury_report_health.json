@@ -1,5 +1,5 @@
 {
-  "run_at": "10/12/2026 14:36 UTC",
+  "run_at": "10/12/2026 17:51 UTC",
   "mode": "fetch",
   "ok": true,
   "days": "08/12/2026 to 10/12/2026",
@@ -8,7 +8,7 @@
   "probe_errors": 0,
   "warnings": [],
   "errors": [],
-  "latest_report_et": "10/12/2026 09:30 ET",
-  "latest_rows": 113,
+  "latest_report_et": "10/12/2026 12:45 ET",
+  "latest_rows": 121,
   "latest_report_age_hours": 0.1
 }
