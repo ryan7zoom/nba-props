@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-10T03:07Z",
- "generated": "10/12/2026 11:07 GMT+8",
+ "generated_utc": "2026-12-10T09:28Z",
+ "generated": "10/12/2026 17:28 GMT+8",
  "top_n": 5,
  "locked_by_manual_run": false,
  "days": [
@@ -9,40 +9,77 @@
    "value": [
     {
      "game_date": "2026-12-10",
-     "team": "IND",
-     "opp": "WSH",
-     "player": "Andrew Nembhard",
-     "athlete_id": "4395712",
-     "market": "ar",
-     "line": 8.5,
-     "side": "o",
+     "team": "LAL",
+     "opp": "UTAH",
+     "player": "Collin Sexton",
+     "athlete_id": "4277811",
+     "market": "reb",
+     "line": 2.5,
+     "side": "u",
      "book": "draftkings",
      "price": -117,
-     "our_p": 0.5641,
-     "raw_p": 0.6704,
-     "market_p": 0.5286,
+     "our_p": 0.5893,
+     "raw_p": 0.7641,
+     "market_p": 0.531,
      "dec": 1.855,
-     "edge": 0.0462,
-     "mean": 10.36,
+     "edge": 0.0929,
+     "mean": 1.6,
      "p_play": 1.0,
-     "p_appear": 0.898,
-     "tipoff_utc": "2026-12-11T00:00Z",
-     "event_id": "401937109",
-     "blend_p": 0.5641,
+     "p_appear": 0.821,
+     "tipoff_utc": "2026-12-11T03:00Z",
+     "event_id": "401937115",
+     "blend_p": 0.5893,
      "all_lines": [
       [
-       8.5,
-       108,
-       -117
+       2.5,
+       -117,
+       110
       ]
      ],
      "list": "value",
      "frozen": "0",
      "locked": false,
-     "logged_utc": "2026-12-10T03:07Z",
+     "logged_utc": "2026-12-10T09:28Z",
      "calibration": "market blend only",
      "level": null,
-     "market_label": "A+R"
+     "market_label": "rebounds"
+    },
+    {
+     "game_date": "2026-12-10",
+     "team": "LAL",
+     "opp": "UTAH",
+     "player": "Austin Reaves",
+     "athlete_id": "4066457",
+     "market": "pr",
+     "line": 34.5,
+     "side": "u",
+     "book": "draftkings",
+     "price": -108,
+     "our_p": 0.5627,
+     "raw_p": 0.751,
+     "market_p": 0.5,
+     "dec": 1.926,
+     "edge": 0.0838,
+     "mean": 28.62,
+     "p_play": 1.0,
+     "p_appear": 0.898,
+     "tipoff_utc": "2026-12-11T03:00Z",
+     "event_id": "401937115",
+     "blend_p": 0.5627,
+     "all_lines": [
+      [
+       34.5,
+       -108,
+       -108
+      ]
+     ],
+     "list": "value",
+     "frozen": "0",
+     "locked": false,
+     "logged_utc": "2026-12-10T09:28Z",
+     "calibration": "market blend only",
+     "level": null,
+     "market_label": "P+R"
     },
     {
      "game_date": "2026-12-10",
@@ -50,41 +87,73 @@
      "opp": "DET",
      "player": "Joel Embiid",
      "athlete_id": "3059318",
-     "market": "pra",
-     "line": 38.5,
+     "market": "pts",
+     "line": 23.5,
      "side": "u",
      "book": "fanduel",
-     "price": -112,
-     "our_p": 0.5515,
-     "raw_p": 0.7243,
-     "market_p": 0.4939,
-     "dec": 1.893,
-     "edge": 0.044,
-     "mean": 33.01,
+     "price": -108,
+     "our_p": 0.5508,
+     "raw_p": 0.6859,
+     "market_p": 0.5058,
+     "dec": 1.926,
+     "edge": 0.0608,
+     "mean": 20.19,
      "p_play": 1.0,
      "p_appear": 0.898,
      "tipoff_utc": "2026-12-11T00:00Z",
      "event_id": "401938680",
-     "blend_p": 0.5515,
+     "blend_p": 0.5508,
      "all_lines": [
       [
-       37.5,
-       -113,
-       -116
-      ],
-      [
-       38.5,
-       -112,
-       -118
+       23.5,
+       -108,
+       -103
       ]
      ],
      "list": "value",
      "frozen": "0",
      "locked": false,
-     "logged_utc": "2026-12-10T03:07Z",
+     "logged_utc": "2026-12-10T09:28Z",
      "calibration": "market blend only",
      "level": null,
-     "market_label": "PRA"
+     "market_label": "points"
+    },
+    {
+     "game_date": "2026-12-10",
+     "team": "IND",
+     "opp": "WSH",
+     "player": "Andrew Nembhard",
+     "athlete_id": "4395712",
+     "market": "ast",
+     "line": 5.5,
+     "side": "o",
+     "book": "fanduel",
+     "price": -122,
+     "our_p": 0.5729,
+     "raw_p": 0.7283,
+     "market_p": 0.5211,
+     "dec": 1.82,
+     "edge": 0.0426,
+     "mean": 7.57,
+     "p_play": 1.0,
+     "p_appear": 0.898,
+     "tipoff_utc": "2026-12-11T00:00Z",
+     "event_id": "401937109",
+     "blend_p": 0.5729,
+     "all_lines": [
+      [
+       5.5,
+       -102,
+       -122
+      ]
+     ],
+     "list": "value",
+     "frozen": "0",
+     "locked": false,
+     "logged_utc": "2026-12-10T09:28Z",
+     "calibration": "market blend only",
+     "level": null,
+     "market_label": "assists"
     },
     {
      "game_date": "2026-12-10",
@@ -97,28 +166,28 @@
      "side": "u",
      "book": "draftkings",
      "price": -117,
-     "our_p": 0.5576,
+     "our_p": 0.5612,
      "raw_p": 0.6883,
-     "market_p": 0.514,
+     "market_p": 0.5188,
      "dec": 1.855,
-     "edge": 0.0341,
+     "edge": 0.0409,
      "mean": 16.37,
      "p_play": 1.0,
      "p_appear": 0.898,
      "tipoff_utc": "2026-12-11T00:00Z",
      "event_id": "401937107",
-     "blend_p": 0.5576,
+     "blend_p": 0.5612,
      "all_lines": [
       [
        19.5,
        -117,
-       -104
+       100
       ]
      ],
      "list": "value",
      "frozen": "0",
      "locked": false,
-     "logged_utc": "2026-12-10T03:07Z",
+     "logged_utc": "2026-12-10T09:28Z",
      "calibration": "market blend only",
      "level": null,
      "market_label": "points"
@@ -130,7 +199,7 @@
  "calibration": {
   "mode": "market blend only",
   "rows": 10385,
-  "fitted_at": "10/12/2026 11:07 GMT+8"
+  "fitted_at": "10/12/2026 17:28 GMT+8"
  },
  "rules": {
   "min_edge": 0.03,
