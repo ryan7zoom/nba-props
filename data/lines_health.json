@@ -1,5 +1,5 @@
 {
-  "run": "11/12/2026 08:18 GMT+8",
+  "run": "11/12/2026 13:54 GMT+8",
   "ok": true,
   "errors": [],
   "warnings": [
@@ -21,24 +21,24 @@
     "ATL at POR: no player lines posted yet (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])"
   ],
   "warning_count": 16,
-  "events_listed": 116,
-  "events_upcoming": 18,
-  "games_with_lines": 10,
-  "players_with_lines": 125,
+  "events_listed": 104,
+  "events_upcoming": 9,
+  "games_with_lines": 1,
+  "players_with_lines": 10,
   "book_players_unmatched": 0,
   "unmatched_examples": [],
   "requests_this_run": 17,
-  "games_reused_from_cache": 10,
-  "requests_left_today": 988,
+  "games_reused_from_cache": 1,
+  "requests_left_today": 931,
   "daily_limit": 1000,
   "history_rows_added": 0,
   "markets_priced": {
-    "pts": 125,
-    "pra": 103,
-    "reb": 120,
-    "ast": 101,
-    "pr": 120,
-    "pa": 103,
-    "ar": 103
+    "pts": 10,
+    "pra": 10,
+    "reb": 10,
+    "ast": 10,
+    "pr": 10,
+    "pa": 10,
+    "ar": 10
   }
 }

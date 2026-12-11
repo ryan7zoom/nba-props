@@ -7445,3 +7445,17 @@ report_et,report_utc,game_date_et,game_time_et,matchup,team,player_raw,player_no
 2026-12-10T19:00-05:00,2026-12-11T00:00+00:00,2026-12-10,20:00,POR@DAL,DAL,"Washington,P.J.",pj washington,Available,Injury/Illness-Illness,2026-12-10_07_00PM,2
 2026-12-10T19:15-05:00,2026-12-11T00:15+00:00,2026-12-10,20:00,TOR@MIL,MIL,"Jones,Kam",kam jones,Out,GLeague-Two-Way,2026-12-10_07_15PM,2
 2026-12-10T19:15-05:00,2026-12-11T00:15+00:00,2026-12-10,20:00,TOR@MIL,MIL,"Ryan,Cormac",cormac ryan,Out,GLeague-Two-Way,2026-12-10_07_15PM,2
+2026-12-10T19:45-05:00,2026-12-11T00:45+00:00,2026-12-10,21:00,OKC@PHX,PHX,"Kennard,Luke",luke kennard,Out,Injury/Illness-CervicalThoracic Soreness,2026-12-10_07_45PM,2
+2026-12-10T20:00-05:00,2026-12-11T01:00+00:00,2026-12-10,21:00,OKC@PHX,PHX,"Reath,Duop",duop reath,Out,GLeague-Two-Way,2026-12-10_08_00PM,2
+2026-12-10T20:00-05:00,2026-12-11T01:00+00:00,2026-12-10,21:00,OKC@PHX,PHX,"Timme,Drew",drew timme,Out,GLeague-Two-Way,2026-12-10_08_00PM,2
+2026-12-10T20:00-05:00,2026-12-11T01:00+00:00,2026-12-10,22:00,DEN@GS,GS,"PaytonII,Gary",gary payton,Available,Repair/Surgery Injury/Illness-LeftKneeEffusion/ Swelling,2026-12-10_08_00PM,2
+2026-12-10T20:45-05:00,2026-12-11T01:45+00:00,2026-12-10,22:00,UTAH@LAL,UTAH,"Markkanen,Lauri",lauri markkanen,Available,Injury/Illness-RightHandFracture,2026-12-10_08_45PM,2
+2026-12-10T21:15-05:00,2026-12-11T02:15+00:00,2026-12-10,22:30,HOU@LAC,LAC,"Beal,Bradley",bradley beal,Out,Injury/Illness-RightKneeInjury Management,2026-12-10_09_15PM,2
+2026-12-10T21:15-05:00,2026-12-11T02:15+00:00,2026-12-10,22:30,HOU@LAC,LAC,"Christie,Cam",cam christie,Out,GLeague-Two-Way,2026-12-10_09_15PM,2
+2026-12-10T21:15-05:00,2026-12-11T02:15+00:00,2026-12-10,22:30,HOU@LAC,LAC,"Martinelli,Nick",nick martinelli,Out,GLeague-Two-Way,2026-12-10_09_15PM,2
+2026-12-10T21:15-05:00,2026-12-11T02:15+00:00,2026-12-10,22:30,HOU@LAC,LAC,"Miller,Jordan",jordan miller,Out,Injury/Illness-LeftRotatorCuff,2026-12-10_09_15PM,2
+2026-12-10T21:15-05:00,2026-12-11T02:15+00:00,2026-12-10,22:30,HOU@LAC,LAC,"Niederhauser,YanicKonan",yanickonan niederhauser,Out,Surgery Injury/Illness-RightToeInjury Management,2026-12-10_09_15PM,2
+2026-12-10T21:30-05:00,2026-12-11T02:30+00:00,2026-12-10,22:00,DEN@GS,GS,"Melton,De'Anthony",deanthony melton,Out,Surgery Injury/Illness-RightLowBack,2026-12-10_09_30PM,2
+2026-12-10T21:30-05:00,2026-12-11T02:30+00:00,2026-12-10,22:00,DEN@GS,GS,"Moody,Moses",moses moody,Out,Spasms Injury/Illness-LeftPatellarTendon,2026-12-10_09_30PM,2
+2026-12-10T22:15-05:00,2026-12-11T03:15+00:00,2026-12-10,22:00,DEN@GS,GS,"Green,Draymond",draymond green,Out,Surgery Injury/Illness-RightNeckStiffness/,2026-12-10_10_15PM,2
+2026-12-10T22:15-05:00,2026-12-11T03:15+00:00,2026-12-10,22:00,DEN@GS,GS,"Melton,De'Anthony",deanthony melton,Out,Soreness Injury/Illness-RightLowBack,2026-12-10_10_15PM,2
