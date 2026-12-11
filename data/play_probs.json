@@ -4,7 +4,7 @@
   "probs": {
     "Out": 0.0105,
     "Doubtful": 0.0321,
-    "Questionable": 0.5712,
+    "Questionable": 0.5702,
     "Probable": 0.9466,
     "Available": 0.7684
   },
@@ -15,7 +15,7 @@
   },
   "stats": {
     "Out": {
-      "n": 2598,
+      "n": 2600,
       "played": 27,
       "raw_rate": 0.01,
       "default": 0.02
@@ -27,9 +27,9 @@
       "default": 0.12
     },
     "Questionable": {
-      "n": 577,
+      "n": 578,
       "played": 330,
-      "raw_rate": 0.572,
+      "raw_rate": 0.571,
       "default": 0.55
     },
     "Probable": {
@@ -52,9 +52,9 @@
       "raw_rate": 0.579
     },
     "rest/management": {
-      "n": 46,
+      "n": 47,
       "played": 23,
-      "raw_rate": 0.5
+      "raw_rate": 0.489
     },
     "injury": {
       "n": 4,
@@ -62,6 +62,6 @@
       "raw_rate": 0.5
     }
   },
-  "players_with_status_but_no_box_score_day": 61,
-  "as_of": "11/12/2026 05:54 UTC"
+  "players_with_status_but_no_box_score_day": 58,
+  "as_of": "11/12/2026 15:06 UTC"
 }
