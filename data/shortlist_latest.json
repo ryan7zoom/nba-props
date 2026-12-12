@@ -1,57 +1,13 @@
 {
- "generated_utc": "2026-12-12T00:36Z",
- "generated": "12/12/2026 08:36 GMT+8",
+ "generated_utc": "2026-12-12T05:54Z",
+ "generated": "12/12/2026 13:54 GMT+8",
  "top_n": 5,
  "locked_by_manual_run": false,
- "days": [
-  {
-   "game_date": "2026-12-11",
-   "value": [
-    {
-     "game_date": "2026-12-11",
-     "team": "SA",
-     "opp": "BOS",
-     "player": "Dylan Harper",
-     "athlete_id": "5037871",
-     "market": "pa",
-     "line": 22.5,
-     "side": "u",
-     "book": "fanduel",
-     "price": -110,
-     "our_p": 0.5502,
-     "raw_p": 0.7079,
-     "market_p": 0.5045,
-     "dec": 1.909,
-     "edge": 0.0504,
-     "mean": 18.65,
-     "p_play": 0.768,
-     "p_appear": 0.768,
-     "tipoff_utc": "2026-12-12T01:00Z",
-     "event_id": "401909456",
-     "blend_p": 0.5502,
-     "all_lines": [
-      [
-       22.5,
-       -110,
-       -106
-      ]
-     ],
-     "list": "value",
-     "frozen": "0",
-     "locked": false,
-     "logged_utc": "2026-12-12T00:36Z",
-     "calibration": "market blend only",
-     "level": null,
-     "market_label": "P+A"
-    }
-   ],
-   "safe": []
-  }
- ],
+ "days": [],
  "calibration": {
   "mode": "market blend only",
-  "rows": 11404,
-  "fitted_at": "12/12/2026 08:36 GMT+8"
+  "rows": 11483,
+  "fitted_at": "12/12/2026 13:54 GMT+8"
  },
  "rules": {
   "min_edge": 0.03,
