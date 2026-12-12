@@ -1,5 +1,5 @@
 {
-  "run": "12/12/2026 13:54 GMT+8",
+  "run": "12/12/2026 18:59 GMT+8",
   "ok": true,
   "errors": [],
   "warnings": [
@@ -20,25 +20,27 @@
   "events_listed": 110,
   "events_upcoming": 14,
   "games_with_lines": 8,
-  "players_with_lines": 97,
-  "book_players_unmatched": 3,
+  "players_with_lines": 102,
+  "book_players_unmatched": 5,
   "unmatched_examples": [
+    "alexandre sarr",
+    "cam johnson",
     "dejounte murray",
     "evan mobley",
     "lauri markkanen"
   ],
-  "requests_this_run": 17,
-  "games_reused_from_cache": 4,
-  "requests_left_today": 932,
+  "requests_this_run": 21,
+  "games_reused_from_cache": 0,
+  "requests_left_today": 877,
   "daily_limit": 1000,
-  "history_rows_added": 529,
+  "history_rows_added": 1184,
   "markets_priced": {
-    "pts": 97,
-    "pra": 84,
-    "reb": 93,
-    "ast": 81,
-    "pr": 95,
-    "pa": 85,
-    "ar": 83
+    "pts": 102,
+    "pra": 83,
+    "reb": 96,
+    "ast": 80,
+    "pr": 97,
+    "pa": 83,
+    "ar": 82
   }
 }
