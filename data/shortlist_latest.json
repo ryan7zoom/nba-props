@@ -1,57 +1,19 @@
 {
- "generated_utc": "2026-12-12T11:00Z",
- "generated": "12/12/2026 19:00 GMT+8",
+ "generated_utc": "2026-12-12T12:21Z",
+ "generated": "12/12/2026 20:21 GMT+8",
  "top_n": 5,
  "locked_by_manual_run": false,
  "days": [
   {
    "game_date": "2026-12-12",
-   "value": [
-    {
-     "game_date": "2026-12-12",
-     "team": "MIA",
-     "opp": "NY",
-     "player": "Davion Mitchell",
-     "athlete_id": "4278053",
-     "market": "ast",
-     "line": 8.5,
-     "side": "u",
-     "book": "draftkings",
-     "price": -127,
-     "our_p": 0.5772,
-     "raw_p": 0.6884,
-     "market_p": 0.5449,
-     "dec": 1.787,
-     "edge": 0.0317,
-     "mean": 7.21,
-     "p_play": 1.0,
-     "p_appear": 0.9,
-     "tipoff_utc": "2026-12-13T01:30Z",
-     "event_id": "401910094",
-     "blend_p": 0.5772,
-     "all_lines": [
-      [
-       8.5,
-       -127,
-       114
-      ]
-     ],
-     "list": "value",
-     "frozen": "0",
-     "locked": false,
-     "logged_utc": "2026-12-12T11:00Z",
-     "calibration": "market blend only",
-     "level": null,
-     "market_label": "assists"
-    }
-   ],
+   "value": [],
    "safe": []
   }
  ],
  "calibration": {
   "mode": "market blend only",
   "rows": 11483,
-  "fitted_at": "12/12/2026 19:00 GMT+8"
+  "fitted_at": "12/12/2026 20:21 GMT+8"
  },
  "rules": {
   "min_edge": 0.03,
