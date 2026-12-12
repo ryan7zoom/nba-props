@@ -1,8 +1,7 @@
 {
-  "run": "13/12/2026 05:20 GMT+8",
-  "games_with_lines": 8,
+  "run": "13/12/2026 07:01 GMT+8",
+  "games_with_lines": 7,
   "warnings": [
-    "MIL at MEM: no team total lines (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys []); using game total and spread",
     "CHA at WSH: no team total lines (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys []); using game total and spread",
     "ORL at PHI: no team total lines (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys []); using game total and spread",
     "GS at CLE: no team total lines (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys []); using game total and spread",
@@ -28,125 +27,8 @@
     "ATL at PHX: no game lines (spread/total/moneyline) in the answer (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])",
     "NO at LAL: no game lines (spread/total/moneyline) in the answer (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])"
   ],
-  "requests": 51,
+  "requests": 49,
   "raw_totals_sample": [
-    {
-      "game": "MIL at MEM",
-      "totals_rows [book, market line_type, outcome line_type, name, point, price]": [
-        [
-          "draftkings",
-          "alternate",
-          null,
-          "Over",
-          100.5,
-          -455
-        ],
-        [
-          "draftkings",
-          "alternate",
-          null,
-          "Under",
-          100.5,
-          329
-        ],
-        [
-          "draftkings",
-          "alternate",
-          null,
-          "Over",
-          101.5,
-          -383
-        ],
-        [
-          "draftkings",
-          "alternate",
-          null,
-          "Under",
-          101.5,
-          285
-        ],
-        [
-          "draftkings",
-          "alternate",
-          null,
-          "Over",
-          102.5,
-          -322
-        ],
-        [
-          "draftkings",
-          "alternate",
-          null,
-          "Under",
-          102.5,
-          245
-        ],
-        [
-          "draftkings",
-          "alternate",
-          null,
-          "Over",
-          103.5,
-          -272
-        ],
-        [
-          "draftkings",
-          "alternate",
-          null,
-          "Under",
-          103.5,
-          211
-        ],
-        [
-          "draftkings",
-          "alternate",
-          null,
-          "Over",
-          104.5,
-          -230
-        ],
-        [
-          "draftkings",
-          "alternate",
-          null,
-          "Under",
-          104.5,
-          181
-        ],
-        [
-          "draftkings",
-          "alternate",
-          null,
-          "Over",
-          105.5,
-          -196
-        ],
-        [
-          "draftkings",
-          "alternate",
-          null,
-          "Under",
-          105.5,
-          155
-        ],
-        [
-          "draftkings",
-          "alternate",
-          null,
-          "Over",
-          106.5,
-          -168
-        ],
-        [
-          "draftkings",
-          "alternate",
-          null,
-          "Under",
-          106.5,
-          134
-        ]
-      ]
-    },
     {
       "game": "CHA at WSH",
       "totals_rows [book, market line_type, outcome line_type, name, point, price]": [
@@ -156,7 +38,7 @@
           null,
           "Over",
           100.5,
-          -362
+          -361
         ],
         [
           "draftkings",
@@ -164,7 +46,7 @@
           null,
           "Under",
           100.5,
-          271
+          270
         ],
         [
           "draftkings",
@@ -172,7 +54,7 @@
           null,
           "Over",
           100.5,
-          -333
+          -323
         ],
         [
           "draftkings",
@@ -180,7 +62,7 @@
           null,
           "Under",
           100.5,
-          252
+          245
         ],
         [
           "draftkings",
@@ -188,7 +70,7 @@
           null,
           "Over",
           101.5,
-          -308
+          -303
         ],
         [
           "draftkings",
@@ -196,7 +78,7 @@
           null,
           "Under",
           101.5,
-          236
+          232
         ],
         [
           "draftkings",
@@ -204,7 +86,7 @@
           null,
           "Over",
           101.5,
-          -279
+          -273
         ],
         [
           "draftkings",
@@ -212,7 +94,7 @@
           null,
           "Under",
           101.5,
-          215
+          211
         ],
         [
           "draftkings",
@@ -220,7 +102,7 @@
           null,
           "Over",
           102.5,
-          -265
+          -261
         ],
         [
           "draftkings",
@@ -228,7 +110,7 @@
           null,
           "Under",
           102.5,
-          206
+          203
         ],
         [
           "draftkings",
@@ -236,7 +118,7 @@
           null,
           "Over",
           102.5,
-          -237
+          -232
         ],
         [
           "draftkings",
@@ -244,7 +126,7 @@
           null,
           "Under",
           102.5,
-          186
+          182
         ],
         [
           "draftkings",
@@ -260,7 +142,124 @@
           null,
           "Under",
           103.5,
-          177
+          176
+        ]
+      ]
+    },
+    {
+      "game": "ORL at PHI",
+      "totals_rows [book, market line_type, outcome line_type, name, point, price]": [
+        [
+          "draftkings",
+          "alternate",
+          null,
+          "Over",
+          100.5,
+          -251
+        ],
+        [
+          "draftkings",
+          "alternate",
+          null,
+          "Under",
+          100.5,
+          196
+        ],
+        [
+          "draftkings",
+          "alternate",
+          null,
+          "Over",
+          100.5,
+          -312
+        ],
+        [
+          "draftkings",
+          "alternate",
+          null,
+          "Under",
+          100.5,
+          238
+        ],
+        [
+          "draftkings",
+          "alternate",
+          null,
+          "Over",
+          101.5,
+          -215
+        ],
+        [
+          "draftkings",
+          "alternate",
+          null,
+          "Under",
+          101.5,
+          169
+        ],
+        [
+          "draftkings",
+          "alternate",
+          null,
+          "Over",
+          101.5,
+          -265
+        ],
+        [
+          "draftkings",
+          "alternate",
+          null,
+          "Under",
+          101.5,
+          205
+        ],
+        [
+          "draftkings",
+          "alternate",
+          null,
+          "Over",
+          102.5,
+          -185
+        ],
+        [
+          "draftkings",
+          "alternate",
+          null,
+          "Under",
+          102.5,
+          147
+        ],
+        [
+          "draftkings",
+          "alternate",
+          null,
+          "Over",
+          102.5,
+          -226
+        ],
+        [
+          "draftkings",
+          "alternate",
+          null,
+          "Under",
+          102.5,
+          178
+        ],
+        [
+          "draftkings",
+          "alternate",
+          null,
+          "Over",
+          103.5,
+          -159
+        ],
+        [
+          "draftkings",
+          "alternate",
+          null,
+          "Under",
+          103.5,
+          127
         ]
       ]
     }
