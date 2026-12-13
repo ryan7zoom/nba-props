@@ -1,14 +1,8 @@
 {
-  "run": "13/12/2026 12:30 GMT+8",
+  "run": "13/12/2026 17:04 GMT+8",
   "ok": true,
   "errors": [],
   "warnings": [
-    "BOS at BKN: nothing for the full market list, retrying points + PRA only",
-    "BOS at BKN: no player lines posted yet (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])",
-    "LAC at SA: nothing for the full market list, retrying points + PRA only",
-    "LAC at SA: no player lines posted yet (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])",
-    "NO at SAC: nothing for the full market list, retrying points + PRA only",
-    "NO at SAC: no player lines posted yet (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])",
     "BKN at DET: nothing for the full market list, retrying points + PRA only",
     "BKN at DET: no player lines posted yet (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])",
     "TOR at CHA: nothing for the full market list, retrying points + PRA only",
@@ -32,25 +26,30 @@
     "NO at LAL: nothing for the full market list, retrying points + PRA only",
     "NO at LAL: no player lines posted yet (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])"
   ],
-  "warning_count": 28,
-  "events_listed": 105,
+  "warning_count": 22,
+  "events_listed": 103,
   "events_upcoming": 17,
-  "games_with_lines": 3,
-  "players_with_lines": 41,
-  "book_players_unmatched": 0,
-  "unmatched_examples": [],
-  "requests_this_run": 32,
+  "games_with_lines": 6,
+  "players_with_lines": 72,
+  "book_players_unmatched": 4,
+  "unmatched_examples": [
+    "michael porter",
+    "nicolas claxton",
+    "tobias harris",
+    "trey murphy"
+  ],
+  "requests_this_run": 29,
   "games_reused_from_cache": 0,
-  "requests_left_today": 974,
+  "requests_left_today": 908,
   "daily_limit": 1000,
-  "history_rows_added": 266,
+  "history_rows_added": 851,
   "markets_priced": {
-    "pts": 41,
-    "pra": 36,
-    "reb": 40,
-    "ast": 37,
-    "pr": 40,
-    "pa": 36,
-    "ar": 36
+    "pts": 72,
+    "pra": 57,
+    "reb": 71,
+    "ast": 51,
+    "pr": 71,
+    "pa": 57,
+    "ar": 57
   }
 }
