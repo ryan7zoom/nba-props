@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-13T21:02Z",
- "generated": "14/12/2026 05:02 GMT+8",
+ "generated_utc": "2026-12-13T22:56Z",
+ "generated": "14/12/2026 06:56 GMT+8",
  "top_n": 5,
- "locked_by_manual_run": true,
+ "locked_by_manual_run": false,
  "days": [
   {
    "game_date": "2026-12-13",
@@ -108,6 +108,43 @@
      "p_appear": 0.822,
      "locked": true,
      "market_label": "P+R"
+    },
+    {
+     "game_date": "2026-12-13",
+     "team": "SAC",
+     "opp": "NO",
+     "player": "Zach LaVine",
+     "athlete_id": "3064440",
+     "market": "pts",
+     "line": 14.5,
+     "side": "o",
+     "book": "draftkings",
+     "price": -116,
+     "our_p": 0.5586,
+     "raw_p": 0.7076,
+     "market_p": 0.5154,
+     "dec": 1.862,
+     "edge": 0.0402,
+     "mean": 19.25,
+     "p_play": 1.0,
+     "p_appear": 0.901,
+     "tipoff_utc": "2026-12-14T02:00Z",
+     "event_id": "401910103",
+     "blend_p": 0.5586,
+     "all_lines": [
+      [
+       14.5,
+       -102,
+       -116
+      ]
+     ],
+     "list": "value",
+     "frozen": "0",
+     "locked": false,
+     "logged_utc": "2026-12-13T22:56Z",
+     "calibration": "market blend only",
+     "level": null,
+     "market_label": "points"
     }
    ],
    "safe": []
@@ -115,8 +152,8 @@
  ],
  "calibration": {
   "mode": "market blend only",
-  "rows": 12120,
-  "fitted_at": "14/12/2026 05:02 GMT+8"
+  "rows": 12188,
+  "fitted_at": "14/12/2026 06:55 GMT+8"
  },
  "rules": {
   "min_edge": 0.03,

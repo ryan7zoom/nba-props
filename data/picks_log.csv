@@ -123,3 +123,4 @@ game_date,player,team,opp,market,line,book,price,our_p,market_p,blend_p,edge,tip
 2026-12-13,Baylor Scheierman,BOS,BKN,ast,2.5,fanduel,-111,0.5625,0.5189,0.5625,0.0693,2026-12-13T20:00Z,1,2026-12-13T19:21Z,"[[2.5, -111, 105]]",1.85,1.0,u,value,,,market blend only,0.822
 2026-12-13,Hugo Gonzalez,BOS,BKN,pr,10.5,fanduel,-120,0.5681,0.5146,0.5681,0.0414,2026-12-13T20:00Z,1,2026-12-13T19:21Z,"[[10.5, -120, -106]]",7.47,1.0,u,value,,,market blend only,0.822
 2026-12-13,Luke Kornet,SA,LAC,pr,14.5,fanduel,-104,0.5577,0.4803,0.5577,0.0939,2026-12-14T00:00Z,1,2026-12-13T19:21Z,"[[14.5, -104, -123]]",9.2,1.0,u,value,,,market blend only,0.822
+2026-12-13,Zach LaVine,SAC,NO,pts,14.5,draftkings,-116,0.5586,0.5154,0.5586,0.0402,2026-12-14T02:00Z,0,2026-12-13T22:56Z,"[[14.5, -102, -116]]",19.25,1.0,o,value,,,market blend only,0.901

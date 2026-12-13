@@ -1,32 +1,32 @@
 {
-  "fitted_at": "14/12/2026 05:02 GMT+8",
-  "rows": 12120,
+  "fitted_at": "14/12/2026 06:55 GMT+8",
+  "rows": 12188,
   "skipped_integer_lines": 0,
-  "skipped_no_result": 1074,
+  "skipped_no_result": 1006,
   "holdout": {
-    "split_date": "2026-11-27",
-    "train_rows": 4936,
-    "test_rows": 7184,
+    "split_date": "2026-11-28",
+    "train_rows": 5828,
+    "test_rows": 6360,
     "scores": {
       "raw model": {
-        "logloss": 0.69553,
-        "brier": 0.25106,
-        "rows": 7184
+        "logloss": 0.69745,
+        "brier": 0.25198,
+        "rows": 6360
       },
       "market blend only": {
-        "logloss": 0.68857,
-        "brier": 0.24774,
-        "rows": 7184
+        "logloss": 0.68992,
+        "brier": 0.2484,
+        "rows": 6360
       },
       "recalibrated": {
-        "logloss": 0.69305,
-        "brier": 0.24991,
-        "rows": 7184
+        "logloss": 0.69253,
+        "brier": 0.24968,
+        "rows": 6360
       },
       "recalibrated + market blend": {
-        "logloss": 0.68911,
-        "brier": 0.248,
-        "rows": 7184
+        "logloss": 0.68965,
+        "brier": 0.24827,
+        "rows": 6360
       }
     },
     "chosen": "market blend only",
@@ -34,7 +34,7 @@
   },
   "calibration": {
     "mode": "market blend only",
-    "rows": 12120,
+    "rows": 12188,
     "global": {
       "knots": [],
       "w": 0.225
@@ -43,43 +43,43 @@
       "pts": {
         "knots": [],
         "w": 0.225,
-        "rows": 3574,
+        "rows": 3587,
         "reliability": []
       },
       "reb": {
         "knots": [],
         "w": 0.225,
-        "rows": 1248,
+        "rows": 1260,
         "reliability": []
       },
       "ast": {
         "knots": [],
         "w": 0.225,
-        "rows": 1029,
+        "rows": 1036,
         "reliability": []
       },
       "pr": {
         "knots": [],
         "w": 0.225,
-        "rows": 1257,
+        "rows": 1270,
         "reliability": []
       },
       "pa": {
         "knots": [],
         "w": 0.225,
-        "rows": 1061,
+        "rows": 1069,
         "reliability": []
       },
       "ar": {
         "knots": [],
         "w": 0.225,
-        "rows": 1050,
+        "rows": 1057,
         "reliability": []
       },
       "pra": {
         "knots": [],
         "w": 0.225,
-        "rows": 2901,
+        "rows": 2909,
         "reliability": []
       }
     }
