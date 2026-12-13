@@ -7643,3 +7643,13 @@ report_et,report_utc,game_date_et,game_time_et,matchup,team,player_raw,player_no
 2026-12-12T20:30-05:00,2026-12-13T01:30+00:00,2026-12-12,22:00,ATL@POR,POR,"Yang,Hansen",hansen yang,Available,Injury/Illness-LeftAnkleSprain,2026-12-12_08_30PM,2
 2026-12-12T21:45-05:00,2026-12-13T02:45+00:00,2026-12-13,15:00,BOS@BKN,BKN,"MurphyIII,Trey",trey murphy,Available,TradePending,2026-12-12_09_45PM,2
 2026-12-12T21:45-05:00,2026-12-13T02:45+00:00,2026-12-13,15:00,BOS@BKN,BKN,"Poole,Jordan",jordan poole,Available,TradePending,2026-12-12_09_45PM,2
+2026-12-13T09:30-05:00,2026-12-13T14:30+00:00,2026-12-13,15:00,BOS@BKN,BOS,"Pritchard,Payton",payton pritchard,Out,PersonalReasons,2026-12-13_09_30AM,2
+2026-12-13T09:30-05:00,2026-12-13T14:30+00:00,2026-12-13,17:00,DET@IND,IND,"Haliburton,Tyrese",tyrese haliburton,Questionable,Reconditioning Injury/Illness-RightCalfTightness/ Soreness,2026-12-13_09_30AM,2
+2026-12-13T09:30-05:00,2026-12-13T14:30+00:00,2026-12-13,17:00,DET@IND,IND,"Jackson,Quenton",quenton jackson,Out,Injury/Illness-Left5thMetatarsal Fracture(JonesFracture),2026-12-13_09_30AM,2
+2026-12-13T13:00-05:00,2026-12-13T18:00+00:00,2026-12-13,18:00,HOU@CHI,CHI,"Miller,Leonard",leonard miller,Out,Injury/Illness-Illness,2026-12-13_01_00PM,2
+2026-12-13T13:45-05:00,2026-12-13T18:45+00:00,2026-12-13,15:00,BOS@BKN,BOS,"George,Paul",paul george,Out,Rest,2026-12-13_01_45PM,2
+2026-12-13T13:45-05:00,2026-12-13T18:45+00:00,2026-12-13,15:00,BOS@BKN,BOS,"Queta,Neemias",neemias queta,Out,Rest,2026-12-13_01_45PM,2
+2026-12-13T13:45-05:00,2026-12-13T18:45+00:00,2026-12-13,15:30,TOR@OKC,OKC,"Hartenstein,Isaiah",isaiah hartenstein,Out,Injury/Illness-LowBackSpasms,2026-12-13_01_45PM,2
+2026-12-13T13:45-05:00,2026-12-13T18:45+00:00,2026-12-13,17:00,DET@IND,IND,"Haliburton,Tyrese",tyrese haliburton,Questionable,Reconditioning Injury/Illness-RightCalfTightness/,2026-12-13_01_45PM,2
+2026-12-13T13:45-05:00,2026-12-13T18:45+00:00,2026-12-13,17:00,DET@IND,IND,"Jackson,Quenton",quenton jackson,Out,Soreness Injury/Illness-Left5thMetatarsal Fracture(JonesFracture),2026-12-13_01_45PM,2
+2026-12-13T14:15-05:00,2026-12-13T19:15+00:00,2026-12-13,15:30,TOR@OKC,TOR,"Murray-Boyles,Collin",collin murray boyles,Doubtful,Injury/Illness-LeftShin/Tibia Contusion,2026-12-13_02_15PM,2
