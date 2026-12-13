@@ -1,5 +1,5 @@
 {
-  "run": "14/12/2026 03:20 GMT+8",
+  "run": "14/12/2026 05:01 GMT+8",
   "ok": true,
   "errors": [],
   "warnings": [
@@ -32,25 +32,23 @@
   ],
   "warning_count": 26,
   "events_listed": 107,
-  "events_upcoming": 19,
-  "games_with_lines": 6,
-  "players_with_lines": 78,
-  "book_players_unmatched": 1,
-  "unmatched_examples": [
-    "trey murphy"
-  ],
-  "requests_this_run": 28,
-  "games_reused_from_cache": 5,
-  "requests_left_today": 711,
+  "events_upcoming": 17,
+  "games_with_lines": 4,
+  "players_with_lines": 51,
+  "book_players_unmatched": 0,
+  "unmatched_examples": [],
+  "requests_this_run": 27,
+  "games_reused_from_cache": 4,
+  "requests_left_today": 649,
   "daily_limit": 1000,
-  "history_rows_added": 127,
+  "history_rows_added": 0,
   "markets_priced": {
-    "pts": 78,
-    "pra": 58,
-    "reb": 76,
-    "ast": 50,
-    "pr": 77,
-    "pa": 57,
-    "ar": 54
+    "pts": 51,
+    "pra": 37,
+    "reb": 50,
+    "ast": 36,
+    "pr": 50,
+    "pa": 37,
+    "ar": 37
   }
 }
