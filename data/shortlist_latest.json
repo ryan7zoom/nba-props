@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-13T10:01Z",
- "generated": "13/12/2026 18:01 GMT+8",
+ "generated_utc": "2026-12-13T13:38Z",
+ "generated": "13/12/2026 21:38 GMT+8",
  "top_n": 5,
  "locked_by_manual_run": false,
  "days": [
@@ -13,73 +13,36 @@
      "opp": "LAC",
      "player": "Luke Kornet",
      "athlete_id": "3064560",
-     "market": "pa",
-     "line": 9.5,
+     "market": "pr",
+     "line": 14.5,
      "side": "u",
      "book": "fanduel",
      "price": -104,
-     "our_p": 0.5541,
-     "raw_p": 0.7782,
-     "market_p": 0.489,
+     "our_p": 0.5576,
+     "raw_p": 0.8238,
+     "market_p": 0.4803,
      "dec": 1.962,
-     "edge": 0.0869,
-     "mean": 6.33,
+     "edge": 0.0938,
+     "mean": 9.2,
      "p_play": 1.0,
      "p_appear": 0.822,
      "tipoff_utc": "2026-12-14T00:00Z",
      "event_id": "401910102",
-     "blend_p": 0.5541,
+     "blend_p": 0.5576,
      "all_lines": [
       [
-       9.5,
+       14.5,
        -104,
-       -114
+       -123
       ]
      ],
      "list": "value",
      "frozen": "0",
      "locked": false,
-     "logged_utc": "2026-12-13T10:01Z",
+     "logged_utc": "2026-12-13T13:38Z",
      "calibration": "market blend only",
      "level": null,
-     "market_label": "P+A"
-    },
-    {
-     "game_date": "2026-12-13",
-     "team": "LAC",
-     "opp": "SA",
-     "player": "Brandon Ingram",
-     "athlete_id": "3913176",
-     "market": "pra",
-     "line": 31.5,
-     "side": "u",
-     "book": "fanduel",
-     "price": -114,
-     "our_p": 0.5526,
-     "raw_p": 0.7301,
-     "market_p": 0.501,
-     "dec": 1.877,
-     "edge": 0.0373,
-     "mean": 26.55,
-     "p_play": 1.0,
-     "p_appear": 0.901,
-     "tipoff_utc": "2026-12-14T00:00Z",
-     "event_id": "401910102",
-     "blend_p": 0.5526,
-     "all_lines": [
-      [
-       31.5,
-       -114,
-       -113
-      ]
-     ],
-     "list": "value",
-     "frozen": "0",
-     "locked": false,
-     "logged_utc": "2026-12-13T10:01Z",
-     "calibration": "market blend only",
-     "level": null,
-     "market_label": "PRA"
+     "market_label": "P+R"
     }
    ],
    "safe": []
@@ -88,7 +51,7 @@
  "calibration": {
   "mode": "market blend only",
   "rows": 12120,
-  "fitted_at": "13/12/2026 18:01 GMT+8"
+  "fitted_at": "13/12/2026 21:38 GMT+8"
  },
  "rules": {
   "min_edge": 0.03,
