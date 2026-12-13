@@ -120,6 +120,5 @@ game_date,player,team,opp,market,line,book,price,our_p,market_p,blend_p,edge,tip
 2026-12-10,Joel Embiid,PHI,DET,pts,23.5,fanduel,-112,0.5508,0.5066,0.5508,0.0427,2026-12-11T00:00Z,1,2026-12-10T17:52Z,"[[23.5, -112, -106]]",20.18,1.0,u,value,,,market blend only,0.898
 2026-12-10,Quentin Grimes,LAL,UTAH,pa,19.5,draftkings,-109,0.5571,0.4888,0.5571,0.0681,2026-12-11T03:00Z,1,2026-12-10T17:52Z,"[[18.5, -108, -122], [19.5, -109, -120]]",14.9,0.763,u,value,,,market blend only,0.763
 2026-12-11,Dylan Harper,SA,BOS,pa,22.5,fanduel,-110,0.5502,0.5045,0.5502,0.0504,2026-12-12T01:00Z,1,2026-12-12T00:36Z,"[[22.5, -110, -106]]",18.65,0.768,u,value,,,market blend only,0.768
-2026-12-13,Brandon Ingram,LAC,SA,pra,31.5,draftkings,-116,0.5566,0.5062,0.5566,0.0364,2026-12-14T00:00Z,0,2026-12-13T09:05Z,"[[31.5, -116, -110]]",26.55,1.0,u,value,,,market blend only,0.901
-2026-12-13,Luke Kornet,SA,LAC,pr,14.5,fanduel,-104,0.5569,0.4794,0.5569,0.0924,2026-12-14T00:00Z,0,2026-12-13T09:05Z,"[[14.5, -104, -124]]",9.2,1.0,u,value,,,market blend only,0.822
-2026-12-13,Zach LaVine,SAC,NO,pr,16.5,fanduel,-114,0.5541,0.5053,0.5541,0.0402,2026-12-14T02:00Z,0,2026-12-13T09:05Z,"[[16.5, -109, -114]]",21.82,1.0,o,value,,,market blend only,0.901
+2026-12-13,Brandon Ingram,LAC,SA,pra,31.5,fanduel,-114,0.5526,0.501,0.5526,0.0373,2026-12-14T00:00Z,0,2026-12-13T10:01Z,"[[31.5, -114, -113]]",26.55,1.0,u,value,,,market blend only,0.901
+2026-12-13,Luke Kornet,SA,LAC,pa,9.5,fanduel,-104,0.5541,0.489,0.5541,0.0869,2026-12-14T00:00Z,0,2026-12-13T10:01Z,"[[9.5, -104, -114]]",6.33,1.0,u,value,,,market blend only,0.822

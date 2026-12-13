@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-13T09:05Z",
- "generated": "13/12/2026 17:05 GMT+8",
+ "generated_utc": "2026-12-13T10:01Z",
+ "generated": "13/12/2026 18:01 GMT+8",
  "top_n": 5,
  "locked_by_manual_run": false,
  "days": [
@@ -13,73 +13,36 @@
      "opp": "LAC",
      "player": "Luke Kornet",
      "athlete_id": "3064560",
-     "market": "pr",
-     "line": 14.5,
+     "market": "pa",
+     "line": 9.5,
      "side": "u",
      "book": "fanduel",
      "price": -104,
-     "our_p": 0.5569,
-     "raw_p": 0.8238,
-     "market_p": 0.4794,
+     "our_p": 0.5541,
+     "raw_p": 0.7782,
+     "market_p": 0.489,
      "dec": 1.962,
-     "edge": 0.0924,
-     "mean": 9.2,
+     "edge": 0.0869,
+     "mean": 6.33,
      "p_play": 1.0,
      "p_appear": 0.822,
      "tipoff_utc": "2026-12-14T00:00Z",
      "event_id": "401910102",
-     "blend_p": 0.5569,
-     "all_lines": [
-      [
-       14.5,
-       -104,
-       -124
-      ]
-     ],
-     "list": "value",
-     "frozen": "0",
-     "locked": false,
-     "logged_utc": "2026-12-13T09:05Z",
-     "calibration": "market blend only",
-     "level": null,
-     "market_label": "P+R"
-    },
-    {
-     "game_date": "2026-12-13",
-     "team": "SAC",
-     "opp": "NO",
-     "player": "Zach LaVine",
-     "athlete_id": "3064440",
-     "market": "pr",
-     "line": 16.5,
-     "side": "o",
-     "book": "fanduel",
-     "price": -114,
-     "our_p": 0.5541,
-     "raw_p": 0.7222,
-     "market_p": 0.5053,
-     "dec": 1.877,
-     "edge": 0.0402,
-     "mean": 21.82,
-     "p_play": 1.0,
-     "p_appear": 0.901,
-     "tipoff_utc": "2026-12-14T02:00Z",
-     "event_id": "401910103",
      "blend_p": 0.5541,
      "all_lines": [
       [
-       16.5,
-       -109,
+       9.5,
+       -104,
        -114
       ]
      ],
      "list": "value",
      "frozen": "0",
      "locked": false,
-     "logged_utc": "2026-12-13T09:05Z",
+     "logged_utc": "2026-12-13T10:01Z",
      "calibration": "market blend only",
      "level": null,
-     "market_label": "P+R"
+     "market_label": "P+A"
     },
     {
      "game_date": "2026-12-13",
@@ -90,30 +53,30 @@
      "market": "pra",
      "line": 31.5,
      "side": "u",
-     "book": "draftkings",
-     "price": -116,
-     "our_p": 0.5566,
+     "book": "fanduel",
+     "price": -114,
+     "our_p": 0.5526,
      "raw_p": 0.7301,
-     "market_p": 0.5062,
-     "dec": 1.862,
-     "edge": 0.0364,
+     "market_p": 0.501,
+     "dec": 1.877,
+     "edge": 0.0373,
      "mean": 26.55,
      "p_play": 1.0,
      "p_appear": 0.901,
      "tipoff_utc": "2026-12-14T00:00Z",
      "event_id": "401910102",
-     "blend_p": 0.5566,
+     "blend_p": 0.5526,
      "all_lines": [
       [
        31.5,
-       -116,
-       -110
+       -114,
+       -113
       ]
      ],
      "list": "value",
      "frozen": "0",
      "locked": false,
-     "logged_utc": "2026-12-13T09:05Z",
+     "logged_utc": "2026-12-13T10:01Z",
      "calibration": "market blend only",
      "level": null,
      "market_label": "PRA"
@@ -125,7 +88,7 @@
  "calibration": {
   "mode": "market blend only",
   "rows": 12120,
-  "fitted_at": "13/12/2026 17:05 GMT+8"
+  "fitted_at": "13/12/2026 18:01 GMT+8"
  },
  "rules": {
   "min_edge": 0.03,
