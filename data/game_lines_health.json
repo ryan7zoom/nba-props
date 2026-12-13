@@ -1,20 +1,13 @@
 {
-  "run": "13/12/2026 07:11 GMT+8",
-  "games_with_lines": 7,
+  "run": "13/12/2026 12:31 GMT+8",
+  "games_with_lines": 6,
   "warnings": [
-    "CHA at WSH: no team total lines (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys []); using game total and spread",
-    "ORL at PHI: no team total lines (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys []); using game total and spread",
-    "GS at CLE: no team total lines (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys []); using game total and spread",
-    "NY at MIA: no team total lines (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys []); using game total and spread",
-    "MIN at PHX: no team total lines (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys []); using game total and spread",
-    "DEN at UTAH: no team total lines (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys []); using game total and spread",
-    "ATL at POR: no team total lines (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys []); using game total and spread",
-    "BOS at BKN: no game lines (spread/total/moneyline) in the answer (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])",
-    "TOR at OKC: no game lines (spread/total/moneyline) in the answer (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])",
-    "DET at IND: no game lines (spread/total/moneyline) in the answer (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])",
-    "HOU at CHI: no game lines (spread/total/moneyline) in the answer (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])",
-    "LAC at SA: no game lines (spread/total/moneyline) in the answer (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])",
-    "NO at SAC: no game lines (spread/total/moneyline) in the answer (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])",
+    "BOS at BKN: no team total lines (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys []); using game total and spread",
+    "TOR at OKC: no team total lines (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys []); using game total and spread",
+    "DET at IND: no team total lines (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys []); using game total and spread",
+    "HOU at CHI: no team total lines (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys []); using game total and spread",
+    "LAC at SA: no team total lines (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys []); using game total and spread",
+    "NO at SAC: no team total lines (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys []); using game total and spread",
     "BKN at DET: no game lines (spread/total/moneyline) in the answer (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])",
     "TOR at CHA: no game lines (spread/total/moneyline) in the answer (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])",
     "PHI at ORL: no game lines (spread/total/moneyline) in the answer (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])",
@@ -27,18 +20,34 @@
     "ATL at PHX: no game lines (spread/total/moneyline) in the answer (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])",
     "NO at LAL: no game lines (spread/total/moneyline) in the answer (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])"
   ],
-  "requests": 49,
+  "requests": 35,
   "raw_totals_sample": [
     {
-      "game": "CHA at WSH",
+      "game": "BOS at BKN",
       "totals_rows [book, market line_type, outcome line_type, name, point, price]": [
         [
           "draftkings",
+          "main",
+          null,
+          "Over",
+          212.5,
+          -105
+        ],
+        [
+          "draftkings",
+          "main",
+          null,
+          "Under",
+          212.5,
+          -115
+        ],
+        [
+          "draftkings",
           "alternate",
           null,
           "Over",
           100.5,
-          -376
+          -130
         ],
         [
           "draftkings",
@@ -46,7 +55,7 @@
           null,
           "Under",
           100.5,
-          280
+          104
         ],
         [
           "draftkings",
@@ -54,7 +63,7 @@
           null,
           "Over",
           100.5,
-          -317
+          -546
         ],
         [
           "draftkings",
@@ -62,7 +71,7 @@
           null,
           "Under",
           100.5,
-          242
+          382
         ],
         [
           "draftkings",
@@ -70,7 +79,7 @@
           null,
           "Over",
           101.5,
-          -315
+          -457
         ],
         [
           "draftkings",
@@ -78,39 +87,23 @@
           null,
           "Under",
           101.5,
-          240
+          331
         ],
         [
           "draftkings",
-          "alternate",
-          null,
-          "Over",
-          101.5,
-          -269
-        ],
-        [
-          "draftkings",
-          "alternate",
-          null,
-          "Under",
-          101.5,
-          209
-        ],
-        [
-          "draftkings",
-          "alternate",
+          "main",
           null,
           "Over",
           102.5,
-          -270
+          103
         ],
         [
           "draftkings",
-          "alternate",
+          "main",
           null,
           "Under",
           102.5,
-          209
+          -128
         ],
         [
           "draftkings",
@@ -118,7 +111,7 @@
           null,
           "Over",
           102.5,
-          -229
+          -385
         ],
         [
           "draftkings",
@@ -126,7 +119,7 @@
           null,
           "Under",
           102.5,
-          180
+          286
         ],
         [
           "draftkings",
@@ -134,7 +127,7 @@
           null,
           "Over",
           103.5,
-          -231
+          119
         ],
         [
           "draftkings",
@@ -142,20 +135,36 @@
           null,
           "Under",
           103.5,
-          182
+          -148
         ]
       ]
     },
     {
-      "game": "ORL at PHI",
+      "game": "TOR at OKC",
       "totals_rows [book, market line_type, outcome line_type, name, point, price]": [
         [
           "draftkings",
+          "main",
+          null,
+          "Over",
+          223.5,
+          -108
+        ],
+        [
+          "draftkings",
+          "main",
+          null,
+          "Under",
+          223.5,
+          -112
+        ],
+        [
+          "draftkings",
           "alternate",
           null,
           "Over",
           100.5,
-          -251
+          -499
         ],
         [
           "draftkings",
@@ -163,23 +172,7 @@
           null,
           "Under",
           100.5,
-          196
-        ],
-        [
-          "draftkings",
-          "alternate",
-          null,
-          "Over",
-          100.5,
-          -300
-        ],
-        [
-          "draftkings",
-          "alternate",
-          null,
-          "Under",
-          100.5,
-          230
+          355
         ],
         [
           "draftkings",
@@ -187,7 +180,7 @@
           null,
           "Over",
           101.5,
-          -215
+          -417
         ],
         [
           "draftkings",
@@ -195,23 +188,7 @@
           null,
           "Under",
           101.5,
-          169
-        ],
-        [
-          "draftkings",
-          "alternate",
-          null,
-          "Over",
-          101.5,
-          -253
-        ],
-        [
-          "draftkings",
-          "alternate",
-          null,
-          "Under",
-          101.5,
-          197
+          306
         ],
         [
           "draftkings",
@@ -219,7 +196,7 @@
           null,
           "Over",
           102.5,
-          -185
+          -348
         ],
         [
           "draftkings",
@@ -227,23 +204,7 @@
           null,
           "Under",
           102.5,
-          147
-        ],
-        [
-          "draftkings",
-          "alternate",
-          null,
-          "Over",
-          102.5,
-          -219
-        ],
-        [
-          "draftkings",
-          "alternate",
-          null,
-          "Under",
-          102.5,
-          173
+          262
         ],
         [
           "draftkings",
@@ -251,7 +212,7 @@
           null,
           "Over",
           103.5,
-          -159
+          -292
         ],
         [
           "draftkings",
@@ -259,7 +220,39 @@
           null,
           "Under",
           103.5,
-          127
+          224
+        ],
+        [
+          "draftkings",
+          "alternate",
+          null,
+          "Over",
+          104.5,
+          -467
+        ],
+        [
+          "draftkings",
+          "alternate",
+          null,
+          "Under",
+          104.5,
+          336
+        ],
+        [
+          "draftkings",
+          "alternate",
+          null,
+          "Over",
+          104.5,
+          -249
+        ],
+        [
+          "draftkings",
+          "alternate",
+          null,
+          "Under",
+          104.5,
+          195
         ]
       ]
     }

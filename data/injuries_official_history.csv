@@ -7595,3 +7595,51 @@ report_et,report_utc,game_date_et,game_time_et,matchup,team,player_raw,player_no
 2026-12-12T17:45-05:00,2026-12-12T22:45+00:00,2026-12-12,20:00,GS@CLE,GS,"Bassey,Charles",charles bassey,Questionable,Management Injury/Illness-LeftQuadriceps,2026-12-12_05_45PM,2
 2026-12-12T18:00-05:00,2026-12-12T23:00+00:00,2026-12-12,19:00,CHA@WSH,WSH,"Ayton,Deandre",deandre ayton,Available,Injury/Illness-Illness,2026-12-12_06_00PM,2
 2026-12-12T18:00-05:00,2026-12-12T23:00+00:00,2026-12-12,19:30,ORL@PHI,ORL,"Morales,Alex",alex morales,Out,Injury/Illness-LeftThumbSprain,2026-12-12_06_00PM,2
+2026-12-12T18:15-05:00,2026-12-12T23:15+00:00,2026-12-13,18:00,HOU@CHI,CHI,"Wilson,Caleb",caleb wilson,Out,Injury/Illness-RightMetacarpal,2026-12-12_06_15PM,2
+2026-12-12T18:15-05:00,2026-12-12T23:15+00:00,2026-12-13,19:00,LAC@SA,LAC,"Beal,Bradley",bradley beal,Out,Fracture Injury/Illness-RightKneeInjury Management,2026-12-12_06_15PM,2
+2026-12-12T18:15-05:00,2026-12-12T23:15+00:00,2026-12-13,19:00,LAC@SA,LAC,"Christie,Cam",cam christie,Out,GLeague-Two-Way,2026-12-12_06_15PM,2
+2026-12-12T18:15-05:00,2026-12-12T23:15+00:00,2026-12-13,19:00,LAC@SA,LAC,"Martinelli,Nick",nick martinelli,Out,GLeague-Two-Way,2026-12-12_06_15PM,2
+2026-12-12T18:15-05:00,2026-12-12T23:15+00:00,2026-12-13,19:00,LAC@SA,LAC,"Miller,Jordan",jordan miller,Out,Injury/Illness-LeftRotatorCuff Surgery,2026-12-12_06_15PM,2
+2026-12-12T18:15-05:00,2026-12-12T23:15+00:00,2026-12-13,19:00,LAC@SA,LAC,"Niederhauser,YanicKonan",yanickonan niederhauser,Out,GLeague-OnAssignment,2026-12-12_06_15PM,2
+2026-12-12T18:15-05:00,2026-12-12T23:15+00:00,2026-12-13,19:00,LAC@SA,SA,"Fox,De'Aaron",deaaron fox,Out,Injury/Illness-RightHamstring Soreness,2026-12-12_06_15PM,2
+2026-12-12T18:15-05:00,2026-12-12T23:15+00:00,2026-12-13,19:00,LAC@SA,SA,"Harper,Dylan",dylan harper,Questionable,Injury/Illness-RightAnkleSoreness,2026-12-12_06_15PM,2
+2026-12-12T18:15-05:00,2026-12-12T23:15+00:00,2026-12-13,19:00,LAC@SA,SA,"Harris,Tobias",tobias harris,Questionable,Injury/Illness-LeftCalfStrain,2026-12-12_06_15PM,2
+2026-12-12T18:15-05:00,2026-12-12T23:15+00:00,2026-12-13,19:00,LAC@SA,SA,"Johnson,Keldon",keldon johnson,Out,Injury/Illness-RightHamstringStrain,2026-12-12_06_15PM,2
+2026-12-12T18:15-05:00,2026-12-12T23:15+00:00,2026-12-13,19:00,LAC@SA,SA,"Quaintance,Jayden",jayden quaintance,Out,Injury/Illness-RightKneeSurgery,2026-12-12_06_15PM,2
+2026-12-12T18:15-05:00,2026-12-12T23:15+00:00,2026-12-13,19:00,LAC@SA,SA,"Wembanyama,Victor",victor wembanyama,Questionable,Injury/Illness-LeftHipContusion,2026-12-12_06_15PM,2
+2026-12-12T18:30-05:00,2026-12-12T23:30+00:00,2026-12-12,20:00,GS@CLE,CLE,"PorterJr.,Craig",craig porter,Available,Injury/Illness-Illness,2026-12-12_06_30PM,2
+2026-12-12T18:30-05:00,2026-12-12T23:30+00:00,2026-12-12,20:00,GS@CLE,CLE,"Thomas,Meleek",meleek thomas,Available,Injury/Illness-Illness,2026-12-12_06_30PM,2
+2026-12-12T18:30-05:00,2026-12-12T23:30+00:00,2026-12-12,21:00,MIN@PHX,MIN,"ShannonJr,Terrence",terrence shannon,Out,Injury/Illness-LeftWristContusion,2026-12-12_06_30PM,2
+2026-12-12T18:30-05:00,2026-12-12T23:30+00:00,2026-12-13,15:30,TOR@OKC,OKC,"Holmgren,Chet",chet holmgren,Out,Injury/Illness-RightKnee/Injury Recovery,2026-12-12_06_30PM,2
+2026-12-12T18:30-05:00,2026-12-12T23:30+00:00,2026-12-13,15:30,TOR@OKC,OKC,"Sorber,Thomas",thomas sorber,Out,Injury/Illness-RightKneeSurgery,2026-12-12_06_30PM,2
+2026-12-12T18:30-05:00,2026-12-12T23:30+00:00,2026-12-13,15:30,TOR@OKC,OKC,"Wallace,Cason",cason wallace,Out,Injury/Illness-LeftShoulderSurgery,2026-12-12_06_30PM,2
+2026-12-12T18:30-05:00,2026-12-12T23:30+00:00,2026-12-13,15:30,TOR@OKC,OKC,"Williams,Jalen",jalen williams,Out,Injury/Illness-LeftAnkleSurgery,2026-12-12_06_30PM,2
+2026-12-12T18:45-05:00,2026-12-12T23:45+00:00,2026-12-13,15:30,TOR@OKC,OKC,"Dix,Josh",josh dix,Out,GLeague-Two-Way,2026-12-12_06_45PM,2
+2026-12-12T18:45-05:00,2026-12-12T23:45+00:00,2026-12-13,15:30,TOR@OKC,OKC,"Peavy,Micah",micah peavy,Out,GLeague-Two-Way,2026-12-12_06_45PM,2
+2026-12-12T19:00-05:00,2026-12-13T00:00+00:00,2026-12-12,20:00,GS@CLE,GS,"Melton,De'Anthony",deanthony melton,Available,Impingement Injury/Illness-RightLowBack,2026-12-12_07_00PM,2
+2026-12-12T19:00-05:00,2026-12-13T00:00+00:00,2026-12-12,20:30,NY@MIA,NY,"Anunoby,OG",og anunoby,Available,Injury/Illness-RightHamstringStrain,2026-12-12_07_00PM,2
+2026-12-12T19:00-05:00,2026-12-13T00:00+00:00,2026-12-12,21:00,MIN@PHX,MIN,"Clark,Jaylen",jaylen clark,Out,Injury/Illness-RightHamstringStrain,2026-12-12_07_00PM,2
+2026-12-12T19:15-05:00,2026-12-13T00:15+00:00,2026-12-12,20:00,GS@CLE,GS,"Bassey,Charles",charles bassey,Available,Management Injury/Illness-LeftQuadriceps,2026-12-12_07_15PM,2
+2026-12-12T19:15-05:00,2026-12-13T00:15+00:00,2026-12-13,21:00,NO@SAC,NO,"Dia,Malik",malik dia,Out,GLeague-Two-Way,2026-12-12_07_15PM,2
+2026-12-12T19:15-05:00,2026-12-13T00:15+00:00,2026-12-13,21:00,NO@SAC,NO,"Johnson,AJ",aj johnson,Out,GLeague-OnAssignment,2026-12-12_07_15PM,2
+2026-12-12T19:15-05:00,2026-12-13T00:15+00:00,2026-12-13,21:00,NO@SAC,NO,"Mathurin,Bennedict",bennedict mathurin,Questionable,Injury/Illness-LeftPlantarFasciitis,2026-12-12_07_15PM,2
+2026-12-12T19:15-05:00,2026-12-13T00:15+00:00,2026-12-13,21:00,NO@SAC,NO,"Matkovic,Karlo",karlo matkovic,Questionable,Injury/Illness-LeftAchillesTendinitis,2026-12-12_07_15PM,2
+2026-12-12T19:15-05:00,2026-12-13T00:15+00:00,2026-12-13,21:00,NO@SAC,NO,"PierreJr.,Jaron",jaron pierre,Out,GLeague-Two-Way,2026-12-12_07_15PM,2
+2026-12-12T19:15-05:00,2026-12-13T00:15+00:00,2026-12-13,21:00,NO@SAC,NO,"Reese,Julian",julian reese,Out,GLeague-Two-Way,2026-12-12_07_15PM,2
+2026-12-12T19:45-05:00,2026-12-13T00:45+00:00,2026-12-12,21:00,MIN@PHX,PHX,"Kennard,Luke",luke kennard,Out,Injury/Illness-CervicalThoracic Soreness,2026-12-12_07_45PM,2
+2026-12-12T19:45-05:00,2026-12-13T00:45+00:00,2026-12-12,21:00,MIN@PHX,PHX,"Reath,Duop",duop reath,Out,GLeague-Two-Way,2026-12-12_07_45PM,2
+2026-12-12T19:45-05:00,2026-12-13T00:45+00:00,2026-12-12,21:00,MIN@PHX,PHX,"Timme,Drew",drew timme,Out,GLeague-Two-Way,2026-12-12_07_45PM,2
+2026-12-12T19:45-05:00,2026-12-13T00:45+00:00,2026-12-12,22:00,ATL@POR,POR,"Lillard,Damian",damian lillard,Doubtful,Injury/Illness-RightCalfInjury Management,2026-12-12_07_45PM,2
+2026-12-12T19:45-05:00,2026-12-13T00:45+00:00,2026-12-12,22:00,ATL@POR,POR,"Sharpe,Shaedon",shaedon sharpe,Out,Injury/Illness-RightMeniscus Surgery,2026-12-12_07_45PM,2
+2026-12-12T20:00-05:00,2026-12-13T01:00+00:00,2026-12-12,21:00,MIN@PHX,MIN,"Beringer,Joan",joan beringer,Out,Injury/Illness-LeftKneeSoreness,2026-12-12_08_00PM,2
+2026-12-12T20:00-05:00,2026-12-13T01:00+00:00,2026-12-12,22:00,ATL@POR,ATL,"Castro,Rafael",rafael castro,Out,GLeague-Two-Way,2026-12-12_08_00PM,2
+2026-12-12T20:00-05:00,2026-12-13T01:00+00:00,2026-12-13,21:00,NO@SAC,SAC,"Mogbo,Jonathan",jonathan mogbo,Out,GLeague-Two-Way,2026-12-12_08_00PM,2
+2026-12-12T20:00-05:00,2026-12-13T01:00+00:00,2026-12-13,21:00,NO@SAC,SAC,"Murray,Keegan",keegan murray,Questionable,Injury/Illness-LeftAnkleInjury Management,2026-12-12_08_00PM,2
+2026-12-12T20:00-05:00,2026-12-13T01:00+00:00,2026-12-13,21:00,NO@SAC,SAC,"Pedulla,Sean",sean pedulla,Out,GLeague-Two-Way,2026-12-12_08_00PM,2
+2026-12-12T20:00-05:00,2026-12-13T01:00+00:00,2026-12-13,21:00,NO@SAC,SAC,"Simmons,Ben",ben simmons,Out,Injury/Illness-RightAchillesTendon Repair/Surgery,2026-12-12_08_00PM,2
+2026-12-12T20:30-05:00,2026-12-13T01:30+00:00,2026-12-12,21:30,DEN@UTAH,UTAH,"Mykhailiuk,Svi",svi mykhailiuk,Available,Injury/Illness-LeftCalfStrain,2026-12-12_08_30PM,2
+2026-12-12T20:30-05:00,2026-12-13T01:30+00:00,2026-12-12,21:30,DEN@UTAH,UTAH,"Nurkic,Jusuf",jusuf nurkic,Available,Injury/Illness-Illness,2026-12-12_08_30PM,2
+2026-12-12T20:30-05:00,2026-12-13T01:30+00:00,2026-12-12,22:00,ATL@POR,POR,"Lillard,Damian",damian lillard,Out,Injury/Illness-RightCalfInjury Management,2026-12-12_08_30PM,2
+2026-12-12T20:30-05:00,2026-12-13T01:30+00:00,2026-12-12,22:00,ATL@POR,POR,"Yang,Hansen",hansen yang,Available,Injury/Illness-LeftAnkleSprain,2026-12-12_08_30PM,2
+2026-12-12T21:45-05:00,2026-12-13T02:45+00:00,2026-12-13,15:00,BOS@BKN,BKN,"MurphyIII,Trey",trey murphy,Available,TradePending,2026-12-12_09_45PM,2
+2026-12-12T21:45-05:00,2026-12-13T02:45+00:00,2026-12-13,15:00,BOS@BKN,BKN,"Poole,Jordan",jordan poole,Available,TradePending,2026-12-12_09_45PM,2
