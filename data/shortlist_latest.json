@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-14T09:29Z",
- "generated": "14/12/2026 17:29 GMT+8",
+ "generated_utc": "2026-12-14T10:47Z",
+ "generated": "14/12/2026 18:47 GMT+8",
  "top_n": 5,
  "locked_by_manual_run": false,
  "days": [
@@ -13,36 +13,36 @@
      "opp": "NY",
      "player": "Marcus Smart",
      "athlete_id": "2990992",
-     "market": "pra",
-     "line": 16.5,
+     "market": "pr",
+     "line": 12.5,
      "side": "u",
      "book": "fanduel",
-     "price": -114,
-     "our_p": 0.5985,
-     "raw_p": 0.8502,
-     "market_p": 0.5146,
-     "dec": 1.877,
-     "edge": 0.1235,
-     "mean": 10.67,
+     "price": -106,
+     "our_p": 0.5749,
+     "raw_p": 0.803,
+     "market_p": 0.4989,
+     "dec": 1.943,
+     "edge": 0.1173,
+     "mean": 8.45,
      "p_play": 1.0,
      "p_appear": 0.901,
      "tipoff_utc": "2026-12-15T01:30Z",
      "event_id": "401910111",
-     "blend_p": 0.5985,
+     "blend_p": 0.5749,
      "all_lines": [
       [
-       16.5,
-       -114,
-       -101
+       12.5,
+       -106,
+       -107
       ]
      ],
      "list": "value",
      "frozen": "0",
      "locked": false,
-     "logged_utc": "2026-12-14T09:29Z",
+     "logged_utc": "2026-12-14T10:47Z",
      "calibration": "market blend only",
      "level": null,
-     "market_label": "PRA"
+     "market_label": "P+R"
     },
     {
      "game_date": "2026-12-14",
@@ -76,7 +76,7 @@
      "list": "value",
      "frozen": "0",
      "locked": false,
-     "logged_utc": "2026-12-14T09:29Z",
+     "logged_utc": "2026-12-14T10:47Z",
      "calibration": "market blend only",
      "level": null,
      "market_label": "PRA"
@@ -91,29 +91,66 @@
      "line": 23.5,
      "side": "u",
      "book": "draftkings",
-     "price": -106,
-     "our_p": 0.5537,
+     "price": -105,
+     "our_p": 0.5528,
      "raw_p": 0.7005,
-     "market_p": 0.5047,
-     "dec": 1.943,
-     "edge": 0.076,
+     "market_p": 0.5036,
+     "dec": 1.952,
+     "edge": 0.0793,
      "mean": 19.92,
      "p_play": 1.0,
      "p_appear": 0.901,
      "tipoff_utc": "2026-12-15T01:00Z",
      "event_id": "401910110",
-     "blend_p": 0.5537,
+     "blend_p": 0.5528,
      "all_lines": [
       [
        23.5,
-       -106,
+       -105,
        -102
       ]
      ],
      "list": "value",
      "frozen": "0",
      "locked": false,
-     "logged_utc": "2026-12-14T09:29Z",
+     "logged_utc": "2026-12-14T10:47Z",
+     "calibration": "market blend only",
+     "level": null,
+     "market_label": "P+A"
+    },
+    {
+     "game_date": "2026-12-14",
+     "team": "LAL",
+     "opp": "NO",
+     "player": "Austin Reaves",
+     "athlete_id": "4066457",
+     "market": "pa",
+     "line": 36.5,
+     "side": "u",
+     "book": "fanduel",
+     "price": -122,
+     "our_p": 0.5822,
+     "raw_p": 0.7793,
+     "market_p": 0.5164,
+     "dec": 1.82,
+     "edge": 0.0593,
+     "mean": 29.56,
+     "p_play": 1.0,
+     "p_appear": 0.901,
+     "tipoff_utc": "2026-12-15T03:00Z",
+     "event_id": "401910114",
+     "blend_p": 0.5822,
+     "all_lines": [
+      [
+       36.5,
+       -122,
+       -106
+      ]
+     ],
+     "list": "value",
+     "frozen": "0",
+     "locked": false,
+     "logged_utc": "2026-12-14T10:47Z",
      "calibration": "market blend only",
      "level": null,
      "market_label": "P+A"
@@ -150,47 +187,10 @@
      "list": "value",
      "frozen": "0",
      "locked": false,
-     "logged_utc": "2026-12-14T09:29Z",
+     "logged_utc": "2026-12-14T10:47Z",
      "calibration": "market blend only",
      "level": null,
      "market_label": "A+R"
-    },
-    {
-     "game_date": "2026-12-14",
-     "team": "ATL",
-     "opp": "PHX",
-     "player": "Kingston Flemings",
-     "athlete_id": "5149077",
-     "market": "pr",
-     "line": 14.5,
-     "side": "u",
-     "book": "fanduel",
-     "price": -114,
-     "our_p": 0.5623,
-     "raw_p": 0.7128,
-     "market_p": 0.5122,
-     "dec": 1.877,
-     "edge": 0.0556,
-     "mean": 11.88,
-     "p_play": 1.0,
-     "p_appear": 0.901,
-     "tipoff_utc": "2026-12-15T02:00Z",
-     "event_id": "401910112",
-     "blend_p": 0.5623,
-     "all_lines": [
-      [
-       14.5,
-       -114,
-       -103
-      ]
-     ],
-     "list": "value",
-     "frozen": "0",
-     "locked": false,
-     "logged_utc": "2026-12-14T09:29Z",
-     "calibration": "market blend only",
-     "level": null,
-     "market_label": "P+R"
     }
    ],
    "safe": []
@@ -199,7 +199,7 @@
  "calibration": {
   "mode": "market blend only",
   "rows": 12558,
-  "fitted_at": "14/12/2026 17:29 GMT+8"
+  "fitted_at": "14/12/2026 18:47 GMT+8"
  },
  "rules": {
   "min_edge": 0.03,
