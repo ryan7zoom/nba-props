@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-14T14:32Z",
- "generated": "14/12/2026 22:32 GMT+8",
+ "generated_utc": "2026-12-14T21:48Z",
+ "generated": "15/12/2026 05:48 GMT+8",
  "top_n": 5,
- "locked_by_manual_run": false,
+ "locked_by_manual_run": true,
  "days": [
   {
    "game_date": "2026-12-14",
@@ -18,17 +18,17 @@
      "side": "u",
      "book": "draftkings",
      "price": -103,
-     "our_p": 0.5614,
-     "raw_p": 0.7823,
+     "our_p": 0.554,
+     "raw_p": 0.7524,
      "market_p": 0.4878,
      "dec": 1.971,
-     "edge": 0.1065,
-     "mean": 8.8,
+     "edge": 0.0918,
+     "mean": 9.42,
      "p_play": 1.0,
      "p_appear": 0.901,
      "tipoff_utc": "2026-12-15T01:30Z",
      "event_id": "401910111",
-     "blend_p": 0.5614,
+     "blend_p": 0.554,
      "all_lines": [
       [
        12.5,
@@ -37,9 +37,9 @@
       ]
      ],
      "list": "value",
-     "frozen": "0",
-     "locked": false,
-     "logged_utc": "2026-12-14T14:32Z",
+     "frozen": "1",
+     "locked": true,
+     "logged_utc": "2026-12-14T21:48Z",
      "calibration": "market blend only",
      "level": null,
      "market_label": "P+A"
@@ -55,17 +55,17 @@
      "side": "u",
      "book": "fanduel",
      "price": -108,
-     "our_p": 0.563,
-     "raw_p": 0.7454,
+     "our_p": 0.5617,
+     "raw_p": 0.74,
      "market_p": 0.5023,
      "dec": 1.926,
-     "edge": 0.0844,
-     "mean": 14.84,
+     "edge": 0.0818,
+     "mean": 14.93,
      "p_play": 1.0,
      "p_appear": 0.901,
      "tipoff_utc": "2026-12-15T01:00Z",
      "event_id": "401910109",
-     "blend_p": 0.563,
+     "blend_p": 0.5617,
      "all_lines": [
       [
        19.5,
@@ -74,9 +74,9 @@
       ]
      ],
      "list": "value",
-     "frozen": "0",
-     "locked": false,
-     "logged_utc": "2026-12-14T14:32Z",
+     "frozen": "1",
+     "locked": true,
+     "logged_utc": "2026-12-14T21:48Z",
      "calibration": "market blend only",
      "level": null,
      "market_label": "PRA"
@@ -92,17 +92,17 @@
      "side": "u",
      "book": "draftkings",
      "price": -125,
-     "our_p": 0.5851,
-     "raw_p": 0.7796,
+     "our_p": 0.5866,
+     "raw_p": 0.7856,
      "market_p": 0.5203,
      "dec": 1.8,
-     "edge": 0.0532,
-     "mean": 29.49,
+     "edge": 0.0559,
+     "mean": 29.35,
      "p_play": 1.0,
      "p_appear": 0.901,
      "tipoff_utc": "2026-12-15T03:00Z",
      "event_id": "401910114",
-     "blend_p": 0.5851,
+     "blend_p": 0.5866,
      "all_lines": [
       [
        36.5,
@@ -111,12 +111,49 @@
       ]
      ],
      "list": "value",
-     "frozen": "0",
-     "locked": false,
-     "logged_utc": "2026-12-14T14:32Z",
+     "frozen": "1",
+     "locked": true,
+     "logged_utc": "2026-12-14T21:48Z",
      "calibration": "market blend only",
      "level": null,
      "market_label": "P+A"
+    },
+    {
+     "game_date": "2026-12-14",
+     "team": "ATL",
+     "opp": "PHX",
+     "player": "Kingston Flemings",
+     "athlete_id": "5149077",
+     "market": "pr",
+     "line": 14.5,
+     "side": "u",
+     "book": "fanduel",
+     "price": -110,
+     "our_p": 0.5508,
+     "raw_p": 0.7189,
+     "market_p": 0.4948,
+     "dec": 1.909,
+     "edge": 0.0515,
+     "mean": 11.8,
+     "p_play": 1.0,
+     "p_appear": 0.901,
+     "tipoff_utc": "2026-12-15T02:00Z",
+     "event_id": "401910112",
+     "blend_p": 0.5508,
+     "all_lines": [
+      [
+       14.5,
+       -110,
+       -115
+      ]
+     ],
+     "list": "value",
+     "frozen": "1",
+     "locked": true,
+     "logged_utc": "2026-12-14T21:48Z",
+     "calibration": "market blend only",
+     "level": null,
+     "market_label": "P+R"
     },
     {
      "game_date": "2026-12-14",
@@ -134,7 +171,7 @@
      "market_p": 0.5193,
      "dec": 1.87,
      "edge": 0.0473,
-     "mean": 14.84,
+     "mean": 14.87,
      "p_play": 1.0,
      "p_appear": 0.901,
      "tipoff_utc": "2026-12-15T00:00Z",
@@ -148,49 +185,12 @@
       ]
      ],
      "list": "value",
-     "frozen": "0",
-     "locked": false,
-     "logged_utc": "2026-12-14T14:32Z",
+     "frozen": "1",
+     "locked": true,
+     "logged_utc": "2026-12-14T21:48Z",
      "calibration": "market blend only",
      "level": null,
      "market_label": "points"
-    },
-    {
-     "game_date": "2026-12-14",
-     "team": "ATL",
-     "opp": "PHX",
-     "player": "Nickeil Alexander-Walker",
-     "athlete_id": "4278039",
-     "market": "pr",
-     "line": 26.5,
-     "side": "u",
-     "book": "fanduel",
-     "price": -114,
-     "our_p": 0.5558,
-     "raw_p": 0.6974,
-     "market_p": 0.5087,
-     "dec": 1.877,
-     "edge": 0.0434,
-     "mean": 22.79,
-     "p_play": 1.0,
-     "p_appear": 0.901,
-     "tipoff_utc": "2026-12-15T02:00Z",
-     "event_id": "401910112",
-     "blend_p": 0.5558,
-     "all_lines": [
-      [
-       26.5,
-       -114,
-       -106
-      ]
-     ],
-     "list": "value",
-     "frozen": "0",
-     "locked": false,
-     "logged_utc": "2026-12-14T14:32Z",
-     "calibration": "market blend only",
-     "level": null,
-     "market_label": "P+R"
     }
    ],
    "safe": []
@@ -199,7 +199,7 @@
  "calibration": {
   "mode": "market blend only",
   "rows": 12558,
-  "fitted_at": "14/12/2026 22:31 GMT+8"
+  "fitted_at": "15/12/2026 05:47 GMT+8"
  },
  "rules": {
   "min_edge": 0.03,

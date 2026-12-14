@@ -124,8 +124,8 @@ game_date,player,team,opp,market,line,book,price,our_p,market_p,blend_p,edge,tip
 2026-12-13,Hugo Gonzalez,BOS,BKN,pr,10.5,fanduel,-120,0.5681,0.5146,0.5681,0.0414,2026-12-13T20:00Z,1,2026-12-13T19:21Z,"[[10.5, -120, -106]]",7.47,1.0,u,value,,,market blend only,0.822
 2026-12-13,Luke Kornet,SA,LAC,pr,14.5,fanduel,-104,0.5577,0.4803,0.5577,0.0939,2026-12-14T00:00Z,1,2026-12-13T19:21Z,"[[14.5, -104, -123]]",9.2,1.0,u,value,,,market blend only,0.822
 2026-12-13,Zach LaVine,SAC,NO,pts,14.5,draftkings,-116,0.5586,0.5154,0.5586,0.0402,2026-12-14T02:00Z,1,2026-12-13T22:56Z,"[[14.5, -102, -116]]",19.25,1.0,o,value,,,market blend only,0.901
-2026-12-14,Austin Reaves,LAL,NO,pa,36.5,draftkings,-125,0.5851,0.5203,0.5851,0.0532,2026-12-15T03:00Z,0,2026-12-14T14:32Z,"[[36.5, -125, -105]]",29.49,1.0,u,value,,,market blend only,0.901
-2026-12-14,Isaiah Joe,DET,BKN,pts,17.5,draftkings,-115,0.5602,0.5193,0.5602,0.0473,2026-12-15T00:00Z,0,2026-12-14T14:32Z,"[[17.5, -115, 102]]",14.84,1.0,u,value,,,market blend only,0.901
-2026-12-14,Marcus Smart,HOU,NY,pa,12.5,draftkings,-103,0.5614,0.4878,0.5614,0.1065,2026-12-15T01:30Z,0,2026-12-14T14:32Z,"[[12.5, -103, -114]]",8.8,1.0,u,value,,,market blend only,0.901
-2026-12-14,Naji Marshall,DAL,MIL,pra,19.5,fanduel,-108,0.563,0.5023,0.563,0.0844,2026-12-15T01:00Z,0,2026-12-14T14:32Z,"[[19.5, -108, -106]]",14.84,1.0,u,value,,,market blend only,0.901
-2026-12-14,Nickeil Alexander-Walker,ATL,PHX,pr,26.5,fanduel,-114,0.5558,0.5087,0.5558,0.0434,2026-12-15T02:00Z,0,2026-12-14T14:32Z,"[[26.5, -114, -106]]",22.79,1.0,u,value,,,market blend only,0.901
+2026-12-14,Austin Reaves,LAL,NO,pa,36.5,draftkings,-125,0.5866,0.5203,0.5866,0.0559,2026-12-15T03:00Z,1,2026-12-14T21:48Z,"[[36.5, -125, -105]]",29.35,1.0,u,value,,,market blend only,0.901
+2026-12-14,Isaiah Joe,DET,BKN,pts,17.5,draftkings,-115,0.5602,0.5193,0.5602,0.0473,2026-12-15T00:00Z,1,2026-12-14T21:48Z,"[[17.5, -115, 102]]",14.87,1.0,u,value,,,market blend only,0.901
+2026-12-14,Kingston Flemings,ATL,PHX,pr,14.5,fanduel,-110,0.5508,0.4948,0.5508,0.0515,2026-12-15T02:00Z,1,2026-12-14T21:48Z,"[[14.5, -110, -115]]",11.8,1.0,u,value,,,market blend only,0.901
+2026-12-14,Marcus Smart,HOU,NY,pa,12.5,draftkings,-103,0.554,0.4878,0.554,0.0918,2026-12-15T01:30Z,1,2026-12-14T21:48Z,"[[12.5, -103, -114]]",9.42,1.0,u,value,,,market blend only,0.901
+2026-12-14,Naji Marshall,DAL,MIL,pra,19.5,fanduel,-108,0.5617,0.5023,0.5617,0.0818,2026-12-15T01:00Z,1,2026-12-14T21:48Z,"[[19.5, -108, -106]]",14.93,1.0,u,value,,,market blend only,0.901

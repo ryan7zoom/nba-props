@@ -1,5 +1,5 @@
 {
-  "run": "14/12/2026 22:31 GMT+8",
+  "run": "15/12/2026 05:46 GMT+8",
   "ok": true,
   "errors": [],
   "warnings": [
@@ -23,33 +23,26 @@
     "SA at TOR: no player lines posted yet (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])"
   ],
   "warning_count": 18,
-  "events_listed": 98,
+  "events_listed": 101,
   "events_upcoming": 20,
   "games_with_lines": 11,
-  "players_with_lines": 124,
-  "book_players_unmatched": 8,
+  "players_with_lines": 128,
+  "book_players_unmatched": 1,
   "unmatched_examples": [
-    "alexandre sarr",
-    "jaren jackson",
-    "michael porter",
-    "neemias queta",
-    "norman powell",
-    "paul george",
-    "payton pritchard",
-    "trey murphy"
+    "alexandre sarr"
   ],
-  "requests_this_run": 30,
-  "games_reused_from_cache": 0,
-  "requests_left_today": 846,
+  "requests_this_run": 20,
+  "games_reused_from_cache": 10,
+  "requests_left_today": 762,
   "daily_limit": 1000,
-  "history_rows_added": 1483,
+  "history_rows_added": 111,
   "markets_priced": {
-    "pts": 124,
-    "pra": 109,
-    "reb": 121,
-    "ast": 95,
-    "pr": 121,
-    "pa": 106,
+    "pts": 128,
+    "pra": 110,
+    "reb": 125,
+    "ast": 96,
+    "pr": 125,
+    "pa": 107,
     "ar": 107
   }
 }
