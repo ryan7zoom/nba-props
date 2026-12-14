@@ -7745,3 +7745,7 @@ report_et,report_utc,game_date_et,game_time_et,matchup,team,player_raw,player_no
 2026-12-13T21:45-05:00,2026-12-14T02:45+00:00,2026-12-14,20:30,NY@HOU,NY,"Brunson,Jalen",jalen brunson,Questionable,Injury/Illness-LeftWristSoreness,2026-12-13_09_45PM,2
 2026-12-13T21:45-05:00,2026-12-14T02:45+00:00,2026-12-14,21:00,MIN@UTAH,MIN,"DiVincenzo,Donte",donte divincenzo,Out,Injury/Illness-RightAchillesTendon Repair/Surgery,2026-12-13_09_45PM,2
 2026-12-13T21:45-05:00,2026-12-14T02:45+00:00,2026-12-14,21:00,MIN@UTAH,MIN,"Edwards,Anthony",anthony edwards,Out,Injury/Illness-RightKnee Arthroscopy,2026-12-13_09_45PM,2
+2026-12-14T00:00-05:00,2026-12-14T05:00+00:00,2026-12-14,19:00,PHI@ORL,PHI,"Brown,Jaylen",jaylen brown,Out,Injury/Illness-LeftHamstringInjury,2026-12-14_12_00AM,2
+2026-12-14T00:00-05:00,2026-12-14T05:00+00:00,2026-12-14,19:00,PHI@ORL,PHI,"Hukporti,Ariel",ariel hukporti,Out,Management Injury/Illness-RightAchillesTendon,2026-12-14_12_00AM,2
+2026-12-14T00:00-05:00,2026-12-14T05:00+00:00,2026-12-14,21:00,MIN@UTAH,MIN,"DiVincenzo,Donte",donte divincenzo,Out,Injury/Illness-RightAchillesTendon,2026-12-14_12_00AM,2
+2026-12-14T00:00-05:00,2026-12-14T05:00+00:00,2026-12-14,21:00,MIN@UTAH,MIN,"Edwards,Anthony",anthony edwards,Out,Repair/Surgery Injury/Illness-RightKnee Arthroscopy,2026-12-14_12_00AM,2
