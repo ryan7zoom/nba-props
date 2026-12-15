@@ -4,32 +4,32 @@
       "min_recent_minutes": 20.0,
       "label": "20+ minutes",
       "appearance_rate": 0.902,
-      "rows": 7343,
+      "rows": 7394,
       "measured": true
     },
     {
       "min_recent_minutes": 14.0,
       "label": "14-20 minutes",
       "appearance_rate": 0.824,
-      "rows": 2567,
+      "rows": 2578,
       "measured": true
     },
     {
       "min_recent_minutes": 8.0,
       "label": "8-14 minutes",
-      "appearance_rate": 0.631,
-      "rows": 2233,
+      "appearance_rate": 0.632,
+      "rows": 2250,
       "measured": true
     },
     {
       "min_recent_minutes": 0.0,
       "label": "under 8 minutes",
-      "appearance_rate": 0.409,
-      "rows": 2061,
+      "appearance_rate": 0.41,
+      "rows": 2073,
       "measured": true
     }
   ],
-  "team_games_measured": 1120,
+  "team_games_measured": 1128,
   "note": "Chance a player who is NOT on the official injury report still appears. Used by minutes_model.py when no status is on file; before this, 1.0 was assumed.",
-  "fitted_utc": "2026-12-15T11:46:25+08:00"
+  "fitted_utc": "2026-12-15T18:07:11+08:00"
 }
