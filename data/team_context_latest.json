@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T18:52Z",
+ "generated": "2026-12-15T18:59Z",
  "games": {
   "401910115": {
    "home": {
@@ -48,7 +48,7 @@
      "Defense: lets in 120.4 points per 100 possessions = 30th best of 30 (lower is better)",
      "Opponents faced: defenses averaged 16th, offenses 14th of 30. Scored 3.0 per 100 below what those defenses usually allow; allowed 7.5 per 100 more than those offenses usually score",
      "Home 7-7 (point margin +0.3 per 100 possessions) \u00b7 Road 3-8 (point margin -7.3 per 100 possessions) (this season) \u00b7 2 days rest",
-     "Injury list (official report): no rotation player listed"
+     "Injury list (official report): Questionable: Evan Mobley (15 pts, 31 min)"
     ]
    },
    "away": {
@@ -740,7 +740,7 @@
      "Defense: lets in 120.4 points per 100 possessions = 30th best of 30 (lower is better)",
      "Opponents faced: defenses averaged 16th, offenses 14th of 30. Scored 3.0 per 100 below what those defenses usually allow; allowed 7.5 per 100 more than those offenses usually score",
      "Home 7-7 (point margin +0.3 per 100 possessions) \u00b7 Road 3-8 (point margin -7.3 per 100 possessions) (this season) \u00b7 3 days rest",
-     "Injury list (ESPN list (no official report yet)): no rotation player listed"
+     "Injury list (ESPN list (no official report yet)): Questionable: Evan Mobley (15 pts, 31 min)"
     ]
    },
    "h2h": [
@@ -1070,7 +1070,7 @@
      "Defense: lets in 113.0 points per 100 possessions = 17th best of 30 (lower is better)",
      "Opponents faced: defenses averaged 15th, offenses 10th of 30. Scored 1.0 per 100 below what those defenses usually allow; allowed 0.3 per 100 less than those offenses usually score",
      "Home 3-12 (point margin -5.2 per 100 possessions) \u00b7 Road 4-8 (point margin -5.3 per 100 possessions) (this season) \u00b7 1 day rest",
-     "Injury list (ESPN list (no official report yet)): Out: Josh Green (5 pts, 20 min) \u00b7 Questionable: Darryn Peterson (14 pts, 31 min) \u00b7 about 5 points a night of rotation scoring is out"
+     "Injury list (ESPN list (no official report yet)): Out: Darryn Peterson (14 pts, 31 min), Josh Green (5 pts, 20 min) \u00b7 about 19 points a night of rotation scoring is out"
     ]
    },
    "h2h": [],
