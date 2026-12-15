@@ -1,25 +1,24 @@
 {
-  "run": "15/12/2026 05:46 GMT+8",
+  "run": "15/12/2026 11:45 GMT+8",
   "ok": true,
   "errors": [],
   "error_count": 0,
   "warnings": [],
   "warning_count": 0,
-  "player_games": 668,
-  "games": 26,
+  "player_games": 391,
+  "games": 15,
   "game_dates": [
-    "14/12/2026",
     "15/12/2026",
     "16/12/2026"
   ],
   "past_rows_skipped": 0,
-  "data_through": "13/12/2026",
-  "fit_rows": 35775,
+  "data_through": "14/12/2026",
+  "fit_rows": 35930,
   "defense_applied": true,
-  "seconds": 11,
+  "seconds": 9,
   "team_expected_minutes_total": {
-    "mean": 256.1,
-    "min": 217.6,
-    "max": 290.8
+    "mean": 261.4,
+    "min": 223.0,
+    "max": 290.1
   }
 }
