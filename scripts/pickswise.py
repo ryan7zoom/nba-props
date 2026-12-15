@@ -136,7 +136,7 @@ def run(argv):
         html = urllib.request.urlopen(req, timeout=30).read().decode("utf-8", "replace")
     cards = parse(html)
     if not cards:
-        print("WARNING: no pick cards found on the Pickswise page (page layout may have changed, or there are no picks yet). Old file kept.")
+        print(f"WARNING: no pick cards found on the Pickswise page ({len(html)} characters downloaded, {html.count(chr(60)+'a ')} links; the layout may have changed, the site may have blocked the request, or there are no picks yet). Old file kept.")
         return 0
     games, unmatched = match(cards, load_schedule())
     now = datetime.now(timezone.utc)
