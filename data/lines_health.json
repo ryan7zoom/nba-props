@@ -1,5 +1,5 @@
 {
-  "run": "16/12/2026 03:12 GMT+8",
+  "run": "16/12/2026 03:40 GMT+8",
   "ok": true,
   "errors": [],
   "warnings": [
@@ -41,18 +41,21 @@
   "events_upcoming": 18,
   "games_with_lines": 2,
   "players_with_lines": 25,
-  "book_players_unmatched": 0,
-  "unmatched_examples": [],
-  "requests_this_run": 33,
-  "games_reused_from_cache": 2,
-  "requests_left_today": 575,
+  "book_players_unmatched": 2,
+  "unmatched_examples": [
+    "cam johnson",
+    "tobias harris"
+  ],
+  "requests_this_run": 35,
+  "games_reused_from_cache": 0,
+  "requests_left_today": 503,
   "daily_limit": 1000,
-  "history_rows_added": 0,
+  "history_rows_added": 287,
   "markets_priced": {
     "pts": 25,
     "pra": 24,
     "reb": 23,
-    "ast": 17,
+    "ast": 18,
     "pr": 23,
     "pa": 21,
     "ar": 21
