@@ -179,3 +179,28 @@ def test_bottom_up_is_points_per_240_minutes():
     # points per expected minute: (24 + 0.5*12) / (24 + 0.5*24) = 30/36
     assert per240[("e", "BOS")] == pytest.approx(240 * 30 / 36)
     assert mins[("e", "BOS")] == pytest.approx(36.0)
+
+
+# ------------------------------------------------------------------ head to head and Pickswise
+def test_head_to_head_home_team_first_and_newest_first():
+    import team_context as tc
+    season = {
+        "POR": [{"date": "2026-11-02", "opp": "DEN", "home": False, "pts": 118.0, "opp_pts": 110.0},
+                {"date": "2026-12-01", "opp": "DEN", "home": True, "pts": 100.0, "opp_pts": 90.0},
+                {"date": "2026-12-03", "opp": "LAL", "home": True, "pts": 100.0, "opp_pts": 90.0}]}
+    h2h = tc.head_to_head(season, "POR", "DEN")
+    assert h2h == [["2026-12-01", "POR", 100, "DEN", 90], ["2026-11-02", "DEN", 110, "POR", 118]]
+    assert tc.head_to_head(season, "POR", "BOS") == []
+
+
+def test_pickswise_parse_keeps_every_pick_and_skips_offer_links():
+    import pickswise as pw
+    html = ('<a href="/nba/games/portland-trail-blazers-denver-nuggets-nba-2026-12-15-2300/">DEN POR</a>'
+            '<a href="/offer-redirect/?pick_id=1&bookmaker_id=32">Moneyline - Denver Nuggets -129 DraftKings</a>'
+            '<a href="/nba/games/portland-trail-blazers-denver-nuggets-nba-2026-12-15-2300/picks/">' + "Denver should win. " * 5 + '</a>'
+            '<a href="/offer-redirect/?pick_id=1&bookmaker_id=12">BetMGM -130</a>'
+            '<a href="/nba/games/portland-trail-blazers-denver-nuggets-nba-2026-12-15-2300/">DEN POR</a>'
+            '<a href="/offer-redirect/?pick_id=2&bookmaker_id=32">Nikola Jokic Over 25.5 Points DraftKings</a>')
+    cards = pw.parse(html)
+    assert [c["pick"] for c in cards] == ["Moneyline - Denver Nuggets -129", "Nikola Jokic Over 25.5 Points"]
+    assert cards[0]["teams"] == ["POR", "DEN"] and cards[0]["date"] == "2026-12-15" and cards[0]["blurb"].startswith("Denver should win")

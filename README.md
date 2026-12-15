@@ -336,6 +336,7 @@ Only one job is allowed to save changes to the project at a time, so two jobs ca
 | `form.py` | Lists each player's last five games for the page. |
 | `team_context.py` | Collects team form, ratings, schedule strength, rest, and who is out. |
 | `player_context.py` | Marks whether a player is a starter, and shows how he did in his last meetings with tonight's opponent. |
+| `pickswise.py` | Reads the free picks on pickswise.com/nba/picks, matches each to its game, and saves the pick plus Pickswise's short summary for the page. |
 | `shot_zones.py` | Counts the shots each player takes and makes from each area of the court. |
 | `zones_probe.py` | A quick test of the shot-position data. |
 | `smoke_test.py` | Checks that the outside websites still work. |

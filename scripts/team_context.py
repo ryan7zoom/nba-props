@@ -74,6 +74,21 @@ def injuries(date, team, plays):
     return out, src
 
 
+def head_to_head(season, h, a):
+    """Games these two teams already played THIS season (never last season), newest first.
+    Each entry: [iso date, home team, home points, away team, away points]; the home team of that game is listed first."""
+    out = []
+    for g in season.get(h, []):
+        if g["opp"] != a:
+            continue
+        if g["home"]:
+            out.append([g["date"], h, round(g["pts"]), a, round(g["opp_pts"])])
+        else:
+            out.append([g["date"], a, round(g["opp_pts"]), h, round(g["pts"])])
+    out.sort(key=lambda x: x[0], reverse=True)
+    return out
+
+
 def main():
     by, plays = load()
     cur = max(g["sy"] for v in by.values() for g in v)
@@ -113,7 +128,8 @@ def main():
             fmt = lambda xs: ", ".join(f"{n} ({p:.0f} pts, {m:.0f} min)" for n, p, m in sorted(xs, key=lambda x: -x[1]))
             parts = [f"{k}: {fmt(v)}" for k, v in inj.items() if v]
             gone = sum(p for n, p, m in inj["Out"] + inj["Doubtful"] if m >= 15)
-            l5 = [[g["date"][5:].replace("-", "/"), g["opp"], 1 if g["home"] else 0, round(g["pts"]), round(g["opp_pts"])] for g in season[team][-5:]]
+            # newest game first (the page shows the most recent game at the top, the oldest of the five at the bottom)
+            l5 = [[g["date"][5:].replace("-", "/"), g["opp"], 1 if g["home"] else 0, round(g["pts"]), round(g["opp_pts"])] for g in reversed(season[team][-5:])]
             card[("home" if home else "away")] = {"team": team, "l5": l5, "lines": [
                 f"Last {L['n']} games: {L['w']}-{L['l']} · scored {L['ppg']:.1f} points a game, allowed {L['opp_ppg']:.1f}"
                 + (f" (only {L['n']} games played so far)" if L["n"] < N else ""),
@@ -127,6 +143,7 @@ def main():
                 else f"Injury list ({src or 'none yet'}): no rotation player listed"]}
         if len(card) == 2:
             h, a = s["home"], s["away"]
+            card["h2h"] = head_to_head(season, h, a)
             card["matchup"] = (f"{a} offense {ordn(l_off[a])} vs {h} defense {ordn(l_def[h])} · {h} offense {ordn(l_off[h])} vs {a} defense {ordn(l_def[a])} (last {N} games, of 30)")
             games[s["event_id"]] = card
     out = {"generated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), "games": games}

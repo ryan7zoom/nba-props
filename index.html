@@ -78,6 +78,12 @@ input[type=search]{font:inherit;font-size:16px;width:100%;padding:10px 12px;bord
 .l5c>b{color:var(--ink);font-size:13.5px}
 .g5{font-size:clamp(11.5px,3.2vw,14px);font-variant-numeric:tabular-nums;white-space:nowrap;margin:1px 0}
 .g5 b{color:var(--ink)}
+.h2h{margin-top:10px}
+.h2ht{font-size:13.5px;font-weight:700;color:var(--ink);text-transform:uppercase;letter-spacing:.03em;margin-bottom:2px}
+.ps{background:var(--card);border:2px solid var(--blue);border-radius:12px;padding:9px 12px;margin:0 0 8px}
+.pst{font-size:13.5px;font-weight:700;color:var(--blue);text-transform:uppercase;letter-spacing:.03em}
+.psp{font-size:17px;font-weight:700;margin-top:5px}
+.psb{font-size:15px;color:var(--mute);margin:2px 0 6px;line-height:1.45}
 .lc{flex-basis:100%;margin-top:4px}
 .lr{display:grid;grid-template-columns:78px 1fr;gap:2px 8px;align-items:baseline;margin:3px 0}
 .lk{font-size:12.5px;font-weight:700;color:var(--mute);text-transform:uppercase;letter-spacing:.03em}
@@ -125,7 +131,7 @@ input[type=search]{font:inherit;font-size:16px;width:100%;padding:10px 12px;bord
 <div id="list"></div>
 </main>
 <script>
-var D={players:[],gen:"",epoch:0,thru:""};var LN=null,LNMETA=null,TC=null,PC=null,FM=null,GM=null,GMETA=null,HASALT=false,TT=null;var S={fmt:"odds",stat:"pts",conf:0.85,day:null,play:0.9,ord:"game",q:"",open:{}};
+var D={players:[],gen:"",epoch:0,thru:""};var LN=null,LNMETA=null,TC=null,PC=null,FM=null,GM=null,GMETA=null,HASALT=false,TT=null,PS=null;var S={fmt:"odds",stat:"pts",conf:0.85,day:null,play:0.9,ord:"game",q:"",open:{}};
 var CONFS=[0.7,0.75,0.8,0.85,0.9,0.95],PLAYS=[0.5,0.8,0.9,0.97];
 var MW=0.35,BET_MIN=0.03,BIG_GAP=0.12;
 var SU={pts:"pts",reb:"reb",ast:"ast",pr:"P+R",pa:"P+A",ar:"A+R",pra:"PRA"};
@@ -192,17 +198,27 @@ function legCtx(l,k){if(!l.id)return"";var st=l.stat||"pts",u=SU[st]||"pts",v=fu
 function bookPx(l,G){if(!LN||(l.stat!=="pts"&&l.stat!=="pra"))return"";var m=l.label.match(/^(.*) (\d+)\+ /);if(!m)return"";var nm=m[1],pt=+m[2]-0.5,best=null;
  [G.home,G.away].forEach(function(t){var e=LN[G.game_date+"|"+t+"|"+nm];if(!e||!e[l.stat])return;e[l.stat].m.concat(e[l.stat].a).forEach(function(r){if(r[1]===pt&&r[2]!=null&&(!best||dec(r[2])>best.d))best={d:dec(r[2]),b:r[0]}})});
  return best?'<span class="pw">'+bk(best.b)+' pays '+best.d.toFixed(2)+'</span>':""}
+function esc(x){return String(x).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")}
+var MONTHS=["January","February","March","April","May","June","July","August","September","October","November","December"];
+function ordDay(iso){var p=iso.split("-"),d=+p[2],m=MONTHS[+p[1]-1],s=(d%100>=11&&d%100<=13)?"th":({1:"st",2:"nd",3:"rd"}[d%10]||"th");return d+s+" "+m}
+function scoreLine(home,hp,away,ap){return home+' <b>'+hp+' \u2013 '+ap+'</b> '+away}
 function teamL5(G,k){var c=TC&&TC[k];if(!c)return"";var cols=[];
  [["away",G.away],["home",G.home]].forEach(function(s){var t=c[s[0]];if(!t||!t.l5||!t.l5.length)return;
-  cols.push('<div class="l5c"><b>'+t.team+' last '+t.l5.length+' games</b>'+t.l5.map(function(x){var H=x[2]?"H":"A",O=x[2]?"A":"H";
-   return '<div class="g5">'+t.team+' ['+H+'] <b>'+x[3]+' \u2013 '+x[4]+'</b> '+x[1]+' ['+O+']</div>'}).join("")+'</div>')});
+  cols.push('<div class="l5c"><b>'+t.team+' last '+t.l5.length+' games</b>'+t.l5.map(function(x){
+   return '<div class="g5">'+(x[2]?scoreLine(t.team,x[3],x[1],x[4]):scoreLine(x[1],x[4],t.team,x[3]))+'</div>'}).join("")+'</div>')});
  return cols.length?'<div class="gp l5t">'+cols.join("")+'</div>':""}
+function h2hBlock(k){var c=TC&&TC[k];if(!c||!c.h2h||!c.h2h.length)return"";
+ return '<div class="gp h2h"><div class="h2ht">Head to head</div>'+c.h2h.map(function(x){return '<div class="g5">On '+ordDay(x[0])+': '+scoreLine(x[1],x[2],x[3],x[4])+'</div>'}).join("")+'</div>'}
+function psBlock(k){var g=PS&&PS[k];if(!g||!g.picks||!g.picks.length)return"";
+ return '<div class="ps"><div class="pst">Pickswise prediction today</div>'+g.picks.map(function(x){
+  return (x.pick?'<div class="psp">'+esc(x.pick)+'</div>':'')+(x.blurb?'<div class="psb">'+esc(x.blurb)+'</div>':'')}).join("")+'</div>'}
 function gameBlock(k){if(!GM)return"";var G=GM[k];if(!G)return"";var b=G.builder,p=G.proj,h='<div class="bd">';
  if(b.legs.length){var O=S.fmt==="odds";h+='<div class="bdh">Safest builder, all '+b.legs.length+' legs: <b>'+(O?'model odds '+od(b.all_hit):pct(b.all_hit)+' to hit')+'</b></div>';
   b.legs.forEach(function(l,i){var nt=l.note?(l.note.indexOf("line est")===0?'<span class="est">line est.</span>':l.note):"";h+='<div class="bl"><span>'+l.label+'</span><span class="lg"><span class="mo">'+(O?'<span class="ml">model odds</span>'+od(l.p):pct(l.p))+'</span>'+bookPx(l,G)+'<span class="pw">parlay without this leg '+od(b.without_leg[i])+'</span></span>'+(nt?'<small>'+nt+'</small>':'')+legCtx(l,k)+'</div>'});}
  else h+='<div class="bdh neg">No safe builder for this game yet</div>';
  h+='<div class="gp">Projected <b>'+G.away+' '+p.away_pts.toFixed(0)+' \u2013 '+G.home+' '+p.home_pts.toFixed(0)+'</b> \u00b7 total <b>'+p.total.toFixed(0)+'</b> \u00b7 '+(p.home_win>=0.5?G.home+' win '+od(p.home_win):G.away+' win '+od(1-p.home_win))+'</div>';
  h+=teamL5(G,k);
+ h+=h2hBlock(k);
  h+=ttBlock(k);
  if(G.unders&&G.unders.length){h+='<div class="gp">Player Unders (main line only, singles): '+G.unders.map(function(u){return u.label+' '+od(u.p)}).join(' \u00b7 ')+'</div>'}
  return h+'</div>'}
@@ -235,7 +251,7 @@ function render(){
  var q=S.q.toLowerCase(),out="",n=0;
  Object.keys(GM).forEach(function(k){var G=GM[k];if(G.game_date!==S.day)return;
   if(q&&G.home.toLowerCase().indexOf(q)<0&&G.away.toLowerCase().indexOf(q)<0)return;n++;
-  out+='<details class="gm" data-k="'+k+'"'+(S.open[k]?" open":"")+'><summary>'+G.away+' at '+G.home+'</summary>'+ctxBlock(k)+gameBlock(k)+'</details>'});
+  out+='<details class="gm" data-k="'+k+'"'+(S.open[k]?" open":"")+'><summary>'+G.away+' at '+G.home+'</summary>'+psBlock(k)+ctxBlock(k)+gameBlock(k)+'</details>'});
  el("list").innerHTML=out||'<p class="none">No games match.</p>';
  Array.prototype.forEach.call(el("list").querySelectorAll("details.gm"),function(d){d.addEventListener("toggle",function(){S.open[d.getAttribute("data-k")]=d.open})})}
 function fmt8(e){var d=new Date((e+8*3600)*1000);function z(n){return (n<10?"0":"")+n}return z(d.getUTCDate())+"/"+z(d.getUTCMonth()+1)+"/"+d.getUTCFullYear()+" "+z(d.getUTCHours())+":"+z(d.getUTCMinutes())}
@@ -254,6 +270,7 @@ function loadTT(){load(BASE+"team_totals_latest.json").then(function(j){TT={};j.
 function loadGames(){load(BASE+"games_latest.json").then(function(j){GM={};j.games.forEach(function(g){GM[g.event_id]=g});GMETA=j;render()}).catch(function(){GM=null})}
 function loadCtx(){load(BASE+"team_context_latest.json").then(function(j){TC=j.games;render()}).catch(function(){TC=null})}
 function loadPC(){load(BASE+"player_context_latest.json").then(function(j){PC=j.players;render()}).catch(function(){PC=null})}
+function loadPS(){load(BASE+"pickswise_latest.json").then(function(j){PS=j.games;render()}).catch(function(){PS=null})}
 function loadForm(){load(BASE+"form_latest.json").then(function(j){FM=j.players;render()}).catch(function(){FM=null})}
 function loadLines(){var n=el("lnote");
  load(BASE+"lines_latest.json").then(function(j){LN={};HASALT=false;j.players.forEach(function(p){LN[p.d+"|"+p.t+"|"+p.n]=p;if((p.pts&&p.pts.a&&p.pts.a.length)||(p.pra&&p.pra.a&&p.pra.a.length))HASALT=true});LNMETA=j;
@@ -266,7 +283,7 @@ function fail(msg){var b=el("fresh");b.className="banner bad";b.textContent="Cou
 function conv(j){return {gen:j.generated,epoch:j.generated_epoch,thru:j.data_through,players:j.players.map(function(p){return {id:p.id,n:p.name,t:p.team,o:p.opp,h:p.home,d:p.game_date,e:p.event_id,pp:p.p_play,st:p.status,mn:p.minutes.mean,pm:p.pts.mean,pc:p.pts.cdf,rm:p.pra.mean,rc:p.pra.cdf,p10:p.pts.p10,p90:p.pts.p90,r10:p.pra.p10,r90:p.pra.p90,lh:p.flags.low_history,dr:p.defense_rank||null,dp:p.defense_pct||null,dpra:p.defense_pra_pct,de:!!p.defense_early}})}}
 load(BASE+"projections_latest.json").catch(function(){return load("data/projections_latest.json")}).then(function(j){
  D=conv(j);fresh();render();
- loadLines();loadForm();loadGames();loadCtx();loadPC();loadTT();
+ loadLines();loadForm();loadGames();loadCtx();loadPC();loadTT();loadPS();
  load(BASE+"sim_health.json").then(function(h){if(!h.ok||h.warning_count){var b=el("fresh");b.className="banner bad";b.textContent+=" Health check: "+(h.errors.concat(h.warnings).join("; ")||"see data/sim_health.json")}}).catch(function(){})
 }).catch(function(e){fail(e.message)});
 </script>
