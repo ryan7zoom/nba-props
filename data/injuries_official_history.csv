@@ -7997,3 +7997,19 @@ report_et,report_utc,game_date_et,game_time_et,matchup,team,player_raw,player_no
 2026-12-16T13:00-05:00,2026-12-16T18:00+00:00,2026-12-16,19:00,WSH@BOS,BOS,"White,Derrick",derrick white,Out,Rest,2026-12-16_01_00PM,2
 2026-12-16T13:00-05:00,2026-12-16T18:00+00:00,2026-12-16,19:30,SA@TOR,TOR,"Battle,Jamison",jamison battle,Questionable,Injury/Illness-LowBackTightness,2026-12-16_01_00PM,2
 2026-12-16T13:00-05:00,2026-12-16T18:00+00:00,2026-12-16,19:30,SA@TOR,TOR,"Smith,Malachi",malachi smith,Questionable,GLeague-Two-Way,2026-12-16_01_00PM,2
+2026-12-16T13:15-05:00,2026-12-16T18:15+00:00,2026-12-16,19:30,DAL@BKN,BKN,"Sharpe,Day'Ron",dayron sharpe,Available,Injury/Illness-LeftKneeSoreness,2026-12-16_01_15PM,2
+2026-12-16T13:15-05:00,2026-12-16T18:15+00:00,2026-12-16,20:30,MIL@HOU,MIL,"Ament,Nate",nate ament,Out,Injury/Illness-LumbarSpineSpasm,2026-12-16_01_15PM,2
+2026-12-16T13:15-05:00,2026-12-16T18:15+00:00,2026-12-16,20:30,MIL@HOU,MIL,"Kuzma,Kyle",kyle kuzma,Questionable,Injury/Illness-RightAdductorInjury Management,2026-12-16_01_15PM,2
+2026-12-16T13:30-05:00,2026-12-16T18:30+00:00,2026-12-16,19:30,DAL@BKN,DAL,"Lawal,Tobi",tobi lawal,Out,Injury/Illness-LeftAnkleSprain,2026-12-16_01_30PM,2
+2026-12-16T13:30-05:00,2026-12-16T18:30+00:00,2026-12-16,19:30,SA@TOR,SA,"Fox,De'Aaron",deaaron fox,Out,Injury/Illness-RightHamstringStrain,2026-12-16_01_30PM,2
+2026-12-16T13:30-05:00,2026-12-16T18:30+00:00,2026-12-16,19:30,SA@TOR,SA,"Harper,Dylan",dylan harper,Questionable,Injury/Illness-RightAnkleSprain,2026-12-16_01_30PM,2
+2026-12-16T13:30-05:00,2026-12-16T18:30+00:00,2026-12-16,19:30,SA@TOR,SA,"Harris,Tobias",tobias harris,Out,Injury/Illness-LeftCalfInjury Management,2026-12-16_01_30PM,2
+2026-12-16T13:30-05:00,2026-12-16T18:30+00:00,2026-12-16,19:30,SA@TOR,SA,"Johnson,Keldon",keldon johnson,Out,Injury/Illness-RightHamstringStrain,2026-12-16_01_30PM,2
+2026-12-16T13:30-05:00,2026-12-16T18:30+00:00,2026-12-16,19:30,SA@TOR,SA,"Kornet,Luke",luke kornet,Out,PersonalReasons,2026-12-16_01_30PM,2
+2026-12-16T13:30-05:00,2026-12-16T18:30+00:00,2026-12-16,19:30,SA@TOR,SA,"Quaintance,Jayden",jayden quaintance,Out,Injury/Illness-RightKneeSurgery,2026-12-16_01_30PM,2
+2026-12-16T13:30-05:00,2026-12-16T18:30+00:00,2026-12-16,19:30,SA@TOR,SA,"Wembanyama,Victor",victor wembanyama,Questionable,Injury/Illness-RightGluteContusion,2026-12-16_01_30PM,2
+2026-12-16T13:30-05:00,2026-12-16T18:30+00:00,2026-12-16,20:00,SAC@OKC,SAC,"Murray,Keegan",keegan murray,Available,-,2026-12-16_01_30PM,2
+2026-12-16T14:15-05:00,2026-12-16T19:15+00:00,2026-12-16,21:30,LAL@MIN,MIN,"Edwards,Anthony",anthony edwards,Out,Repair/Surgery Injury/Illness-RightKnee,2026-12-16_02_15PM,2
+2026-12-16T14:15-05:00,2026-12-16T19:15+00:00,2026-12-16,21:30,LAL@MIN,MIN,"Hyland,Bones",bones hyland,Questionable,Arthroscopy Injury/Illness-RightShin/Tibia Contusion,2026-12-16_02_15PM,2
+2026-12-16T14:15-05:00,2026-12-16T19:15+00:00,2026-12-16,21:30,LAL@MIN,MIN,"ShannonJr,Terrence",terrence shannon,Out,Injury/Illness-LeftWristContusion,2026-12-16_02_15PM,2
+2026-12-16T14:15-05:00,2026-12-16T19:15+00:00,2026-12-16,21:30,LAL@MIN,MIN,"Zikarsky,Rocco",rocco zikarsky,Available,GLeague-Two-Way,2026-12-16_02_15PM,2
