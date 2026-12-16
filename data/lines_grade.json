@@ -1,12 +1,12 @@
 {
-  "graded_at": "16/12/2026 03:40 GMT+8",
+  "graded_at": "16/12/2026 10:59 GMT+8",
   "rows_in_history": null,
   "player_market_days": 13350,
   "lines_graded": 13350,
   "game_days": 43,
   "enough_data": true,
   "skipped_integer_lines": 0,
-  "skipped_no_result": 819,
+  "skipped_no_result": 1019,
   "over_win_rate": 0.484,
   "accuracy": {
     "brier_ours": 0.2525,

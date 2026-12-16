@@ -1,13 +1,57 @@
 {
- "generated_utc": "2026-12-15T19:40Z",
- "generated": "16/12/2026 03:40 GMT+8",
+ "generated_utc": "2026-12-16T02:59Z",
+ "generated": "16/12/2026 10:59 GMT+8",
  "top_n": 5,
  "locked_by_manual_run": false,
- "days": [],
+ "days": [
+  {
+   "game_date": "2026-12-16",
+   "value": [
+    {
+     "game_date": "2026-12-16",
+     "team": "PHX",
+     "opp": "DET",
+     "player": "Dejounte Murray",
+     "athlete_id": "3907497",
+     "market": "pa",
+     "line": 18.5,
+     "side": "u",
+     "book": "fanduel",
+     "price": -114,
+     "our_p": 0.5571,
+     "raw_p": 0.7854,
+     "market_p": 0.5,
+     "dec": 1.877,
+     "edge": 0.0457,
+     "mean": 13.57,
+     "p_play": 1.0,
+     "p_appear": 0.824,
+     "tipoff_utc": "2026-12-17T00:00Z",
+     "event_id": "401910119",
+     "blend_p": 0.5571,
+     "all_lines": [
+      [
+       18.5,
+       -114,
+       -114
+      ]
+     ],
+     "list": "value",
+     "frozen": "0",
+     "locked": false,
+     "logged_utc": "2026-12-16T02:59Z",
+     "calibration": "market blend only",
+     "level": null,
+     "market_label": "P+A"
+    }
+   ],
+   "safe": []
+  }
+ ],
  "calibration": {
   "mode": "market blend only",
   "rows": 13350,
-  "fitted_at": "16/12/2026 03:40 GMT+8"
+  "fitted_at": "16/12/2026 10:59 GMT+8"
  },
  "rules": {
   "min_edge": 0.03,

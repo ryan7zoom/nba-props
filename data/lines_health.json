@@ -1,16 +1,12 @@
 {
-  "run": "16/12/2026 03:40 GMT+8",
+  "run": "16/12/2026 10:59 GMT+8",
   "ok": true,
   "errors": [],
   "warnings": [
     "WSH at BOS: nothing for the full market list, retrying points + PRA only",
     "WSH at BOS: no player lines posted yet (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])",
-    "PHX at DET: nothing for the full market list, retrying points + PRA only",
-    "PHX at DET: no player lines posted yet (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])",
     "GS at IND: nothing for the full market list, retrying points + PRA only",
     "GS at IND: no player lines posted yet (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])",
-    "LAC at CHA: nothing for the full market list, retrying points + PRA only",
-    "LAC at CHA: no player lines posted yet (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])",
     "CLE at ORL: nothing for the full market list, retrying points + PRA only",
     "CLE at ORL: no player lines posted yet (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])",
     "DAL at BKN: nothing for the full market list, retrying points + PRA only",
@@ -23,8 +19,6 @@
     "NY at NO: no player lines posted yet (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])",
     "UTAH at CHI: nothing for the full market list, retrying points + PRA only",
     "UTAH at CHI: no player lines posted yet (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])",
-    "MIA at MEM: nothing for the full market list, retrying points + PRA only",
-    "MIA at MEM: no player lines posted yet (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])",
     "MIL at HOU: nothing for the full market list, retrying points + PRA only",
     "MIL at HOU: no player lines posted yet (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])",
     "LAL at MIN: nothing for the full market list, retrying points + PRA only",
@@ -36,28 +30,27 @@
     "ATL at DEN: nothing for the full market list, retrying points + PRA only",
     "ATL at DEN: no player lines posted yet (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])"
   ],
-  "warning_count": 32,
-  "events_listed": 109,
-  "events_upcoming": 18,
-  "games_with_lines": 2,
-  "players_with_lines": 25,
-  "book_players_unmatched": 2,
+  "warning_count": 26,
+  "events_listed": 99,
+  "events_upcoming": 17,
+  "games_with_lines": 4,
+  "players_with_lines": 45,
+  "book_players_unmatched": 1,
   "unmatched_examples": [
-    "cam johnson",
-    "tobias harris"
+    "jalen duren"
   ],
-  "requests_this_run": 35,
-  "games_reused_from_cache": 0,
-  "requests_left_today": 503,
+  "requests_this_run": 30,
+  "games_reused_from_cache": 1,
+  "requests_left_today": 970,
   "daily_limit": 1000,
-  "history_rows_added": 287,
+  "history_rows_added": 284,
   "markets_priced": {
-    "pts": 25,
-    "pra": 24,
-    "reb": 23,
-    "ast": 18,
-    "pr": 23,
-    "pa": 21,
-    "ar": 21
+    "pts": 45,
+    "pra": 39,
+    "reb": 44,
+    "ast": 36,
+    "pr": 44,
+    "pa": 36,
+    "ar": 36
   }
 }
