@@ -129,6 +129,3 @@ game_date,player,team,opp,market,line,book,price,our_p,market_p,blend_p,edge,tip
 2026-12-14,Kingston Flemings,ATL,PHX,pr,14.5,fanduel,-110,0.5508,0.4948,0.5508,0.0515,2026-12-15T02:00Z,1,2026-12-14T21:48Z,"[[14.5, -110, -115]]",11.8,1.0,u,value,,,market blend only,0.901
 2026-12-14,Marcus Smart,HOU,NY,pa,12.5,draftkings,-103,0.554,0.4878,0.554,0.0918,2026-12-15T01:30Z,1,2026-12-14T21:48Z,"[[12.5, -103, -114]]",9.42,1.0,u,value,,,market blend only,0.901
 2026-12-14,Naji Marshall,DAL,MIL,pra,19.5,fanduel,-108,0.5617,0.5023,0.5617,0.0818,2026-12-15T01:00Z,1,2026-12-14T21:48Z,"[[19.5, -108, -106]]",14.93,1.0,u,value,,,market blend only,0.901
-2026-12-16,Dejounte Murray,PHX,DET,ar,9.5,draftkings,-126,0.5765,0.5224,0.5765,0.034,2026-12-17T00:00Z,0,2026-12-16T10:14Z,"[[8.5, 108, -144], [9.5, -126, -104]]",6.93,1.0,u,value,,,market blend only,0.824
-2026-12-16,Jordan Goodwin,PHX,DET,ast,2.5,fanduel,-114,0.5519,0.5268,0.5519,0.036,2026-12-17T00:00Z,0,2026-12-16T10:14Z,"[[2.5, -114, 109]]",2.1,1.0,u,value,,,market blend only,0.903
-2026-12-16,Scottie Barnes,TOR,SA,pts,27.5,fanduel,-114,0.5556,0.5064,0.5556,0.0429,2026-12-17T00:30Z,0,2026-12-16T10:14Z,"[[27.5, -114, -108]]",22.28,1.0,u,value,,,market blend only,0.903

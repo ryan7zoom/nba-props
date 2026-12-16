@@ -1,136 +1,19 @@
 {
- "generated_utc": "2026-12-16T10:14Z",
- "generated": "16/12/2026 18:14 GMT+8",
+ "generated_utc": "2026-12-16T11:49Z",
+ "generated": "16/12/2026 19:49 GMT+8",
  "top_n": 5,
  "locked_by_manual_run": false,
  "days": [
   {
    "game_date": "2026-12-16",
-   "value": [
-    {
-     "game_date": "2026-12-16",
-     "team": "TOR",
-     "opp": "SA",
-     "player": "Scottie Barnes",
-     "athlete_id": "4433134",
-     "market": "pts",
-     "line": 27.5,
-     "side": "u",
-     "book": "fanduel",
-     "price": -114,
-     "our_p": 0.5556,
-     "raw_p": 0.7522,
-     "market_p": 0.5064,
-     "dec": 1.877,
-     "edge": 0.0429,
-     "mean": 22.28,
-     "p_play": 1.0,
-     "p_appear": 0.903,
-     "tipoff_utc": "2026-12-17T00:30Z",
-     "event_id": "401910123",
-     "blend_p": 0.5556,
-     "all_lines": [
-      [
-       27.5,
-       -114,
-       -108
-      ]
-     ],
-     "list": "value",
-     "frozen": "0",
-     "locked": false,
-     "logged_utc": "2026-12-16T10:14Z",
-     "calibration": "market blend only",
-     "level": null,
-     "market_label": "points"
-    },
-    {
-     "game_date": "2026-12-16",
-     "team": "PHX",
-     "opp": "DET",
-     "player": "Jordan Goodwin",
-     "athlete_id": "4278402",
-     "market": "ast",
-     "line": 2.5,
-     "side": "u",
-     "book": "fanduel",
-     "price": -114,
-     "our_p": 0.5519,
-     "raw_p": 0.6521,
-     "market_p": 0.5268,
-     "dec": 1.877,
-     "edge": 0.036,
-     "mean": 2.1,
-     "p_play": 1.0,
-     "p_appear": 0.903,
-     "tipoff_utc": "2026-12-17T00:00Z",
-     "event_id": "401910119",
-     "blend_p": 0.5519,
-     "all_lines": [
-      [
-       2.5,
-       -114,
-       109
-      ]
-     ],
-     "list": "value",
-     "frozen": "0",
-     "locked": false,
-     "logged_utc": "2026-12-16T10:14Z",
-     "calibration": "market blend only",
-     "level": null,
-     "market_label": "assists"
-    },
-    {
-     "game_date": "2026-12-16",
-     "team": "PHX",
-     "opp": "DET",
-     "player": "Dejounte Murray",
-     "athlete_id": "3907497",
-     "market": "ar",
-     "line": 9.5,
-     "side": "u",
-     "book": "draftkings",
-     "price": -126,
-     "our_p": 0.5765,
-     "raw_p": 0.793,
-     "market_p": 0.5224,
-     "dec": 1.794,
-     "edge": 0.034,
-     "mean": 6.93,
-     "p_play": 1.0,
-     "p_appear": 0.824,
-     "tipoff_utc": "2026-12-17T00:00Z",
-     "event_id": "401910119",
-     "blend_p": 0.5765,
-     "all_lines": [
-      [
-       8.5,
-       108,
-       -144
-      ],
-      [
-       9.5,
-       -126,
-       -104
-      ]
-     ],
-     "list": "value",
-     "frozen": "0",
-     "locked": false,
-     "logged_utc": "2026-12-16T10:14Z",
-     "calibration": "market blend only",
-     "level": null,
-     "market_label": "A+R"
-    }
-   ],
+   "value": [],
    "safe": []
   }
  ],
  "calibration": {
   "mode": "market blend only",
   "rows": 13505,
-  "fitted_at": "16/12/2026 18:13 GMT+8"
+  "fitted_at": "16/12/2026 19:49 GMT+8"
  },
  "rules": {
   "min_edge": 0.03,
