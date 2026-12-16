@@ -1,19 +1,13 @@
 {
- "generated_utc": "2026-12-16T11:49Z",
- "generated": "16/12/2026 19:49 GMT+8",
+ "generated_utc": "2026-12-16T18:03Z",
+ "generated": "17/12/2026 02:03 GMT+8",
  "top_n": 5,
  "locked_by_manual_run": false,
- "days": [
-  {
-   "game_date": "2026-12-16",
-   "value": [],
-   "safe": []
-  }
- ],
+ "days": [],
  "calibration": {
   "mode": "market blend only",
   "rows": 13505,
-  "fitted_at": "16/12/2026 19:49 GMT+8"
+  "fitted_at": "17/12/2026 02:03 GMT+8"
  },
  "rules": {
   "min_edge": 0.03,
