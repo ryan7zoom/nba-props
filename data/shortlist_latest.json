@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-16T05:59Z",
- "generated": "16/12/2026 13:59 GMT+8",
+ "generated_utc": "2026-12-16T09:30Z",
+ "generated": "16/12/2026 17:30 GMT+8",
  "top_n": 5,
  "locked_by_manual_run": false,
  "days": [
@@ -11,38 +11,80 @@
      "game_date": "2026-12-16",
      "team": "PHX",
      "opp": "DET",
-     "player": "Dejounte Murray",
-     "athlete_id": "3907497",
-     "market": "pa",
-     "line": 18.5,
+     "player": "Jordan Goodwin",
+     "athlete_id": "4278402",
+     "market": "ast",
+     "line": 2.5,
      "side": "u",
      "book": "fanduel",
      "price": -114,
-     "our_p": 0.5572,
-     "raw_p": 0.7859,
-     "market_p": 0.5,
+     "our_p": 0.5519,
+     "raw_p": 0.6521,
+     "market_p": 0.5268,
      "dec": 1.877,
-     "edge": 0.0459,
-     "mean": 13.52,
+     "edge": 0.036,
+     "mean": 2.1,
      "p_play": 1.0,
-     "p_appear": 0.824,
+     "p_appear": 0.903,
      "tipoff_utc": "2026-12-17T00:00Z",
      "event_id": "401910119",
-     "blend_p": 0.5572,
+     "blend_p": 0.5519,
      "all_lines": [
       [
-       18.5,
+       2.5,
        -114,
-       -114
+       109
       ]
      ],
      "list": "value",
      "frozen": "0",
      "locked": false,
-     "logged_utc": "2026-12-16T05:59Z",
+     "logged_utc": "2026-12-16T09:30Z",
      "calibration": "market blend only",
      "level": null,
-     "market_label": "P+A"
+     "market_label": "assists"
+    },
+    {
+     "game_date": "2026-12-16",
+     "team": "PHX",
+     "opp": "DET",
+     "player": "Dejounte Murray",
+     "athlete_id": "3907497",
+     "market": "ar",
+     "line": 9.5,
+     "side": "u",
+     "book": "draftkings",
+     "price": -126,
+     "our_p": 0.5765,
+     "raw_p": 0.793,
+     "market_p": 0.5224,
+     "dec": 1.794,
+     "edge": 0.034,
+     "mean": 6.93,
+     "p_play": 1.0,
+     "p_appear": 0.824,
+     "tipoff_utc": "2026-12-17T00:00Z",
+     "event_id": "401910119",
+     "blend_p": 0.5765,
+     "all_lines": [
+      [
+       8.5,
+       108,
+       -144
+      ],
+      [
+       9.5,
+       -126,
+       -104
+      ]
+     ],
+     "list": "value",
+     "frozen": "0",
+     "locked": false,
+     "logged_utc": "2026-12-16T09:30Z",
+     "calibration": "market blend only",
+     "level": null,
+     "market_label": "A+R"
     }
    ],
    "safe": []
@@ -50,8 +92,8 @@
  ],
  "calibration": {
   "mode": "market blend only",
-  "rows": 13425,
-  "fitted_at": "16/12/2026 13:59 GMT+8"
+  "rows": 13505,
+  "fitted_at": "16/12/2026 17:29 GMT+8"
  },
  "rules": {
   "min_edge": 0.03,
