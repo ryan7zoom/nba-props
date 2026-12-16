@@ -1,12 +1,49 @@
 {
- "generated_utc": "2026-12-16T09:30Z",
- "generated": "16/12/2026 17:30 GMT+8",
+ "generated_utc": "2026-12-16T10:14Z",
+ "generated": "16/12/2026 18:14 GMT+8",
  "top_n": 5,
  "locked_by_manual_run": false,
  "days": [
   {
    "game_date": "2026-12-16",
    "value": [
+    {
+     "game_date": "2026-12-16",
+     "team": "TOR",
+     "opp": "SA",
+     "player": "Scottie Barnes",
+     "athlete_id": "4433134",
+     "market": "pts",
+     "line": 27.5,
+     "side": "u",
+     "book": "fanduel",
+     "price": -114,
+     "our_p": 0.5556,
+     "raw_p": 0.7522,
+     "market_p": 0.5064,
+     "dec": 1.877,
+     "edge": 0.0429,
+     "mean": 22.28,
+     "p_play": 1.0,
+     "p_appear": 0.903,
+     "tipoff_utc": "2026-12-17T00:30Z",
+     "event_id": "401910123",
+     "blend_p": 0.5556,
+     "all_lines": [
+      [
+       27.5,
+       -114,
+       -108
+      ]
+     ],
+     "list": "value",
+     "frozen": "0",
+     "locked": false,
+     "logged_utc": "2026-12-16T10:14Z",
+     "calibration": "market blend only",
+     "level": null,
+     "market_label": "points"
+    },
     {
      "game_date": "2026-12-16",
      "team": "PHX",
@@ -39,7 +76,7 @@
      "list": "value",
      "frozen": "0",
      "locked": false,
-     "logged_utc": "2026-12-16T09:30Z",
+     "logged_utc": "2026-12-16T10:14Z",
      "calibration": "market blend only",
      "level": null,
      "market_label": "assists"
@@ -81,7 +118,7 @@
      "list": "value",
      "frozen": "0",
      "locked": false,
-     "logged_utc": "2026-12-16T09:30Z",
+     "logged_utc": "2026-12-16T10:14Z",
      "calibration": "market blend only",
      "level": null,
      "market_label": "A+R"
@@ -93,7 +130,7 @@
  "calibration": {
   "mode": "market blend only",
   "rows": 13505,
-  "fitted_at": "16/12/2026 17:29 GMT+8"
+  "fitted_at": "16/12/2026 18:13 GMT+8"
  },
  "rules": {
   "min_edge": 0.03,

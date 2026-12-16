@@ -1,5 +1,5 @@
 {
-  "run": "16/12/2026 17:29 GMT+8",
+  "run": "16/12/2026 18:13 GMT+8",
   "games_with_lines": 13,
   "warnings": [
     "WSH at BOS: no team total lines (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys []); using game total and spread",
@@ -30,7 +30,7 @@
           null,
           "Over",
           100.5,
-          -156
+          -155
         ],
         [
           "draftkings",
@@ -62,7 +62,7 @@
           null,
           "Over",
           104.5,
-          117
+          116
         ],
         [
           "draftkings",
@@ -86,7 +86,7 @@
           null,
           "Under",
           105.5,
-          -168
+          -167
         ],
         [
           "draftkings",
@@ -110,7 +110,7 @@
           null,
           "Over",
           106.5,
-          155
+          154
         ],
         [
           "draftkings",
@@ -118,7 +118,7 @@
           null,
           "Under",
           106.5,
-          -195
+          -194
         ],
         [
           "draftkings",
