@@ -1,5 +1,5 @@
 {
-  "run": "18/12/2026 00:09 GMT+8",
+  "run": "18/12/2026 01:56 GMT+8",
   "ok": true,
   "errors": [],
   "warnings": [
@@ -45,7 +45,7 @@
   "unmatched_examples": [],
   "requests_this_run": 33,
   "games_reused_from_cache": 3,
-  "requests_left_today": 637,
+  "requests_left_today": 565,
   "daily_limit": 1000,
   "history_rows_added": 0,
   "markets_priced": {
