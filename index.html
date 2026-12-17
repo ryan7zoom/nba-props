@@ -200,6 +200,7 @@ function bookPx(l,G){if(!LN||(l.stat!=="pts"&&l.stat!=="pra"))return"";var m=l.l
  return best?'<span class="pw">'+bk(best.b)+' pays '+best.d.toFixed(2)+'</span>':""}
 function esc(x){return String(x).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")}
 var MONTHS=["January","February","March","April","May","June","July","August","September","October","November","December"];
+function shiftIso(iso,n){var p=iso.split("-"),d=new Date(Date.UTC(+p[0],+p[1]-1,+p[2]+n));return d.getUTCFullYear()+"-"+z2(d.getUTCMonth()+1)+"-"+z2(d.getUTCDate())}
 function ordDay(iso){var p=iso.split("-"),d=+p[2],m=MONTHS[+p[1]-1],s=(d%100>=11&&d%100<=13)?"th":({1:"st",2:"nd",3:"rd"}[d%10]||"th");return d+s+" "+m}
 function scoreLine(home,hp,away,ap){return home+' <b>'+hp+' \u2013 '+ap+'</b> '+away}
 function teamL5(G,k){var c=TC&&TC[k];if(!c)return"";var cols=[];
@@ -208,7 +209,7 @@ function teamL5(G,k){var c=TC&&TC[k];if(!c)return"";var cols=[];
    return '<div class="g5">'+(x[2]?scoreLine(t.team,x[3],x[1],x[4]):scoreLine(x[1],x[4],t.team,x[3]))+'</div>'}).join("")+'</div>')});
  return cols.length?'<div class="gp l5t">'+cols.join("")+'</div>':""}
 function h2hBlock(k){var c=TC&&TC[k];if(!c||!c.h2h||!c.h2h.length)return"";
- return '<div class="gp h2h"><div class="h2ht">Head to head</div>'+c.h2h.map(function(x){return '<div class="g5">On '+ordDay(x[0])+': '+scoreLine(x[1],x[2],x[3],x[4])+'</div>'}).join("")+'</div>'}
+ return '<div class="gp h2h"><div class="h2ht">Head to head</div>'+c.h2h.map(function(x){return '<div class="g5">On '+ordDay(shiftIso(x[0],1))+': '+scoreLine(x[1],x[2],x[3],x[4])+'</div>'}).join("")+'</div>'}
 function psBlock(k){var g=PS&&PS[k];if(!g||!g.picks||!g.picks.length)return"";
  return '<div class="ps"><div class="pst">Pickswise prediction today</div>'+g.picks.map(function(x){
   return (x.pick?'<div class="psp">'+esc(x.pick)+'</div>':'')+(x.blurb?'<div class="psb">'+esc(x.blurb)+'</div>':'')}).join("")+'</div>'}
@@ -241,7 +242,11 @@ function matchupHtml(s){var m=String(s).match(/^(.+?) \u00b7 (.+?)(?: \((last \d
  return'<div class="t m">Matchup'+(m[3]?' <span class="src">'+m[3]+'</span>':"")+'</div><div class="mm">'+rk(m[1])+'</div><div class="mm">'+rk(m[2])+'</div>'}
 function injHtml(t){return t.split(" \u00b7 ").map(function(x){var q=x.match(/^([A-Za-z][A-Za-z\- ]{1,18}): (.+)$/);return q?'<div class="ij"><b class="is'+(/^Out$/i.test(q[1])?"":" q")+'">'+q[1]+'</b> '+q[2]+'</div>':'<div class="ij2">'+x+'</div>'}).join("")}
 function sbarUpdate(){var cs=el("ctls");if(cs)cs.textContent="Filters \u00b7 "+(S.day||"");var b=el("sbar");if(b)b.textContent="\u25B2 Filters \u00b7 "+(S.day||"")}
-function days(){var s=[];if(GM)Object.keys(GM).forEach(function(k){var d=GM[k].game_date;if(s.indexOf(d)<0)s.push(d)});return s}
+function z2(n){return (n<10?"0":"")+n}
+function tip8(G){var t=G.tipoff_utc?Date.parse(G.tipoff_utc):NaN;if(isNaN(t))return null;var d=new Date(t+8*3600000);return {day:z2(d.getUTCDate())+"/"+z2(d.getUTCMonth()+1)+"/"+d.getUTCFullYear(),time:z2(d.getUTCHours())+":"+z2(d.getUTCMinutes()),ms:t}}
+function day8(G){var t=tip8(G);return t?t.day:G.game_date}
+function addDay(dmy,n){var p=dmy.split("/"),d=new Date(Date.UTC(+p[2],+p[1]-1,+p[0]+n));return z2(d.getUTCDate())+"/"+z2(d.getUTCMonth()+1)+"/"+d.getUTCFullYear()}
+function days(){var s=[];if(GM)Object.keys(GM).forEach(function(k){var d=day8(GM[k]);if(s.indexOf(d)<0)s.push(d)});return s}
 function render(){
  var DY=days();if(!S.day||DY.indexOf(S.day)<0)S.day=DY[0];
  sbarUpdate();
@@ -249,14 +254,14 @@ function render(){
  chips("days",DY,S.day,function(v){return v},function(v){S.day=v;render()});
  if(!GM){el("list").innerHTML='<p class="none">Loading games\u2026</p>';return}
  var q=S.q.toLowerCase(),out="",n=0;
- Object.keys(GM).forEach(function(k){var G=GM[k];if(G.game_date!==S.day)return;
+ Object.keys(GM).sort(function(a,b){var x=tip8(GM[a]),y=tip8(GM[b]);return (x?x.ms:0)-(y?y.ms:0)}).forEach(function(k){var G=GM[k];if(day8(G)!==S.day)return;
   if(q&&G.home.toLowerCase().indexOf(q)<0&&G.away.toLowerCase().indexOf(q)<0)return;n++;
-  out+='<details class="gm" data-k="'+k+'"'+(S.open[k]?" open":"")+'><summary>'+G.away+' at '+G.home+'</summary>'+psBlock(k)+ctxBlock(k)+gameBlock(k)+'</details>'});
+  out+='<details class="gm" data-k="'+k+'"'+(S.open[k]?" open":"")+'><summary>'+G.away+' at '+G.home+(tip8(G)?' <span class="src">'+tip8(G).time+' GMT+8</span>':'')+'</summary>'+psBlock(k)+ctxBlock(k)+gameBlock(k)+'</details>'});
  el("list").innerHTML=out||'<p class="none">No games match.</p>';
  Array.prototype.forEach.call(el("list").querySelectorAll("details.gm"),function(d){d.addEventListener("toggle",function(){S.open[d.getAttribute("data-k")]=d.open})})}
 function fmt8(e){var d=new Date((e+8*3600)*1000);function z(n){return (n<10?"0":"")+n}return z(d.getUTCDate())+"/"+z(d.getUTCMonth()+1)+"/"+d.getUTCFullYear()+" "+z(d.getUTCHours())+":"+z(d.getUTCMinutes())}
 function fresh(){var age=(Date.now()/1000-D.epoch)/3600,b=el("fresh");
- var t="Predictions made "+fmt8(D.epoch)+" (GMT+8) · games played up to "+D.thru+" (US Eastern). ";
+ var t="Predictions made "+fmt8(D.epoch)+" (GMT+8) · games played up to "+(D.thru?addDay(D.thru,1):"")+" (GMT+8). ";
  if(age>30){b.className="banner bad";t+="This is "+Math.round(age)+" hours old. Do not rely on it."}
  else if(age>14){b.className="banner warn";t+="This is "+Math.round(age)+" hours old; injury news may have changed."}
  else{b.className="banner";t+="Updated "+(age<1?Math.round(age*60)+" minutes":Math.round(age)+" hours")+" ago."}
