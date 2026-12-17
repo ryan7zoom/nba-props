@@ -3,7 +3,7 @@ name: Smoke test (data sources)
 on:
   workflow_dispatch:
   schedule:
-    - cron: "0 14 * * *"
+    - cron: "0 14 * * *"   # 14:00 UTC = 22:00 GMT+8
 
 jobs:
   smoke:

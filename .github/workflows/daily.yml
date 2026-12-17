@@ -97,6 +97,9 @@ jobs:
       - name: Team totals and the total ladder
         if: always()
         run: python scripts/team_totals.py
+      - name: Pickswise predictions for today's games
+        if: always()
+        run: python scripts/pickswise.py
       - name: Build Under shortlist and freeze started games
         if: always()
         run: python scripts/shortlist.py ${{ github.event_name == 'workflow_dispatch' && '--lock' || '' }}

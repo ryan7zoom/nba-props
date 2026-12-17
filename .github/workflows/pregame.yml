@@ -5,10 +5,10 @@ name: Pre-game refresh
 # games (lines.py --refresh ignores the morning cache), rebuilds the projections and the safety ladder, and leaves
 # the picks ready to read with a coffee rather than at 7pm.
 #
-# Tip-offs are 19:00-22:30 US Eastern = 23:00-02:30 UTC, so:
-#   21:05 UTC = 17:05 ET  -> about 2 hours before the 7pm games
-#   23:20 UTC = 19:20 ET  -> about 2 hours before the 9pm games
-#   00:20 UTC = 20:20 ET  -> about 2 hours before the late west-coast games
+# Tip-offs are about 08:00-11:30 GMT+8 (the evening US games), so (GitHub schedules in UTC, GMT+8 = UTC + 8h):
+#   21:05 UTC = 05:05 GMT+8  -> roughly 3 hours before the first games
+#   23:20 UTC = 07:20 GMT+8  -> roughly 3 hours before the middle games
+#   00:20 UTC = 08:20 GMT+8  -> roughly 3 hours before the late west-coast games
 # A manual run also locks the next slate into data/picks_log.csv, exactly like the daily workflow.
 on:
   workflow_dispatch:
