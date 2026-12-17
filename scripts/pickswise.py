@@ -77,13 +77,17 @@ def is_pick_text(t):
 
 
 def clean_pick(text):
-    """Drops the sportsbook name the page appends to the pick."""
-    t = text.strip()
-    for b in sorted(BOOKS, key=len, reverse=True):
-        if t.endswith(" " + b):
-            t = t[: -len(b) - 1].strip()
-            break
-    return t
+    """The page's pick link is the pick plus the best price and the book, e.g. 'Under 236.5 +100 Novig' or
+    'Over 233.5 o233.5 -105 DraftKings' (a totals price is written 'o233.5 -105', which repeated the line).
+    Keep only the pick itself: 'Under 236.5', 'Over 233.5', 'Spread - Phoenix Suns +4.5', 'Moneyline - Denver Nuggets'."""
+    t = re.sub(r"\s+", " ", text).strip()
+    book_re = re.compile(r"\s*(?:%s)$" % "|".join(re.escape(b) for b in sorted(BOOKS, key=len, reverse=True)), re.I)
+    odds_re = re.compile(r"\s+(?:[ou]\d+(?:\.\d+)?|[+-]\d{3,4}|even|ev)$", re.I)   # 'o233.5', 'u233.5', '-105', '+100'
+    while True:
+        n = odds_re.sub("", book_re.sub("", t)).strip()
+        if n == t or not n:
+            return t
+        t = n
 
 
 def parse(html):
