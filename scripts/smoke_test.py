@@ -156,8 +156,8 @@ def check_injury_pdf(now_et):
 
 def main():
     now_et = datetime.now(ZoneInfo("America/New_York"))
-    print(f"Smoke test at {datetime.now(timezone.utc).isoformat()}")
-    print(f"US Eastern now: {now_et.isoformat()}\n")
+    print(f"Smoke test at {datetime.now(timezone(timedelta(hours=8))).strftime('%d/%m/%Y %H:%M')} GMT+8")
+    print(f"(US Eastern now, used to pick the NBA report days: {now_et.strftime('%d/%m/%Y %H:%M')})\n")
 
     # cdn.nba.com: informational now. ESPN is the required fallback.
     sb = check(

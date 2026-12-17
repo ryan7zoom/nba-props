@@ -1,7 +1,7 @@
 """Pickswise predictions for today's games, matched to the games on the page.
 
 Reads https://www.pickswise.com/nba/picks/ (plain server-rendered page: each pick card has the game link, the pick,
-and a 3-4 line summary), matches every card to a game in data/schedule.csv (same two teams, same US Eastern date),
+and a 3-4 line summary), matches every card to a game in data/schedule.csv (same two teams; Pickswise dates its games in US Eastern, the schedule keeps that date too),
 and writes data/pickswise_latest.json for index.html.
 
 A game can have several picks (spread, money line, total, player props): all of them are kept.
@@ -28,7 +28,7 @@ OUT = DATA / "pickswise_latest.json"
 URL = "https://www.pickswise.com/nba/picks/"
 GMT8 = timezone(timedelta(hours=8))
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
-BOOKS = ["BetMGM", "Fanatics", "Bet365", "DraftKings", "FanDuel", "Caesars", "ESPN BET", "BetRivers", "Novig", "ProphetX"]
+BOOKS = ["EDGE Boost", "BetMGM", "Fanatics", "Bet365", "DraftKings", "FanDuel", "Caesars", "ESPN BET", "BetRivers", "Novig", "ProphetX", "Betr", "Dabble", "Sleeper", "ParlayPlay", "Polymarket", "Onyx Odds", "FanDuel Predicts"]
 GAME_RE = re.compile(r"/nba/games/([a-z0-9\-]+?)-nba-(\d{4}-\d{2}-\d{2})-(\d{4})/?$")
 
 
@@ -68,16 +68,18 @@ def slug_teams(slug):
 
 
 def is_pick_text(t):
-    """The pick link reads like 'Moneyline - Cleveland Cavaliers +188 FanDuel' or 'Nikola Jokic Over 25.5 Points DraftKings';
-    the other offer links are just 'BetMGM +180', 'Bet Now' or 'EDGE Boost'."""
-    if len(t) < 12 or re.search(r"bet now|edge boost|claim", t, re.I):
+    """The pick link reads like 'Spread - Phoenix Suns +4.5 EDGE Boost', 'Over 225.5 EDGE Boost' or
+    'Nikola Jokic Over 25.5 Points DraftKings'; the other offer links are just 'BetMGM +180', 'Bet Now' or 'EDGE Boost'."""
+    t = t.strip()
+    if len(t) < 6 or re.fullmatch(r"(bet now|claim.*|edge boost|read more)", t, re.I):
         return False
-    return not re.match(r"^(%s) [+-]?\d+$" % "|".join(BOOKS), t)
+    return not re.match(r"^(%s) [+-]?\d+$" % "|".join(re.escape(b) for b in BOOKS), t)
 
 
 def clean_pick(text):
+    """Drops the sportsbook name the page appends to the pick."""
     t = text.strip()
-    for b in BOOKS:
+    for b in sorted(BOOKS, key=len, reverse=True):
         if t.endswith(" " + b):
             t = t[: -len(b) - 1].strip()
             break

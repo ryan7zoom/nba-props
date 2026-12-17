@@ -25,7 +25,7 @@ import json
 import math
 import sys
 from collections import Counter, defaultdict, deque
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import numpy as np
@@ -471,7 +471,7 @@ def run_project(rows, names):
         "intercept": round(float(model["b"]), 4), "bin_edges": BIN_EDGES, "quantile_levels": QLEVELS,
         "residual_quantiles": [[round(float(v), 3) for v in row] for row in q],
         "trained_rows": len(usable), "trained_through": dmy(rows[-1]["date"]),
-        "fit_at": dmy_time(datetime.now(timezone.utc)) + " UTC",
+        "fit_at": dmy_time(datetime.now(timezone.utc).astimezone(timezone(timedelta(hours=8)))) + " GMT+8",
     }, indent=2), encoding="utf-8")
 
     if not SCHEDULE.exists():
@@ -643,7 +643,7 @@ def run_project(rows, names):
                 f"min {np.min(vals):.0f}, max {np.max(vals):.0f}"
                 + ("  <-- roster still too optimistic" if np.max(vals) > 255 else ""))
     log(f"\nProjected {len(out)} player-games across {len(games)} upcoming games "
-        f"(as of {dmy(today_et)} ET); {stats['low_history']} flagged low-history. "
+        f"(as of US game date {dmy(today_et)}); {stats['low_history']} flagged low-history. "
         f"Status source: official={stats['src_official']}, official-but-not-listed={stats['src_official_not_listed']}, "
         f"espn={stats['src_espn']}, none={stats['src_none']}. Play probabilities: {probs_source}. "
         f"Wrote {PROJECTION}")

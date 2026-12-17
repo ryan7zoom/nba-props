@@ -47,7 +47,8 @@ HEALTH = DATA / "injury_report_health.json"
 PLAY_PROBS = DATA / "play_probs.json"
 PLAYER_GAMES = DATA / "player_games.csv"
 
-ET = ZoneInfo("America/New_York")
+ET = ZoneInfo("America/New_York")   # the NBA publishes its injury reports in US Eastern: used for matching only
+GMT8 = timezone(timedelta(hours=8))   # every time stamp people read is shown in GMT+8
 BASE = "https://ak-static.cms.nba.com/referee/injury/Injury-Report_"
 STATUSES = ("Out", "Doubtful", "Questionable", "Probable", "Available")
 DEFAULT_NON_INJURY = 0.10  # "Questionable"/"Probable" next to a G League or two-way reason
@@ -466,14 +467,14 @@ def run_fetch(start_day, end_day, mode):
 
     # latest file for backfill runs: newest report seen overall is rebuilt from history is not needed
     health = {
-        "run_at": dmy_time(datetime.now(timezone.utc)) + " UTC", "mode": mode,
+        "run_at": dmy_time(datetime.now(timezone.utc).astimezone(GMT8)) + " GMT+8", "mode": mode,
         "ok": not ERRORS, "days": f"{dmy(start_day.isoformat())} to {dmy(end_day.isoformat())}", "slots_probed": total_probed,
         "reports_found": total_found, "probe_errors": total_err,
         "warnings": WARNINGS[:50], "errors": ERRORS[:20],
     }
     if mode == "fetch":
         latest_rows = read_csv(LATEST)
-        health["latest_report_et"] = (dmy_time(datetime.fromisoformat(latest_rows[0]["report_et"])) + " ET") if latest_rows else None
+        health["latest_report_et"] = (dmy_time(datetime.fromisoformat(latest_rows[0]["report_et"]).astimezone(GMT8)) + " GMT+8") if latest_rows else None
         health["latest_rows"] = len(latest_rows)
         if not latest_rows:
             warn("no official report saved yet")
@@ -524,7 +525,7 @@ def status_at_lead(hist_rows, lead_minutes=LEAD_MINUTES):
 
 def run_calibrate():
     hist = read_csv(HISTORY)
-    now_txt = dmy_time(datetime.now(timezone.utc)) + " UTC"
+    now_txt = dmy_time(datetime.now(timezone.utc).astimezone(GMT8)) + " GMT+8"
     if not hist:
         log("No official injury history yet; keeping default play probabilities.")
         PLAY_PROBS.write_text(json.dumps({"source": "defaults", "probs": DEFAULT_PLAY,
