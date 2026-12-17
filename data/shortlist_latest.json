@@ -1,13 +1,13 @@
 {
- "generated_utc": "2026-12-16T21:07Z",
- "generated": "17/12/2026 05:07 GMT+8",
+ "generated_utc": "2026-12-17T00:27Z",
+ "generated": "17/12/2026 08:27 GMT+8",
  "top_n": 5,
- "locked_by_manual_run": false,
+ "locked_by_manual_run": true,
  "days": [],
  "calibration": {
   "mode": "market blend only",
   "rows": 13505,
-  "fitted_at": "17/12/2026 05:07 GMT+8"
+  "fitted_at": "17/12/2026 08:27 GMT+8"
  },
  "rules": {
   "min_edge": 0.03,
