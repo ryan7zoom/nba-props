@@ -8065,3 +8065,9 @@ report_et,report_utc,game_date_et,game_time_et,matchup,team,player_raw,player_no
 2026-12-16T19:15-05:00,2026-12-17T00:15+00:00,2026-12-16,19:30,SA@TOR,TOR,"Smith,Malachi",malachi smith,Available,GLeague-Two-Way,2026-12-16_07_15PM,2
 2026-12-16T19:15-05:00,2026-12-17T00:15+00:00,2026-12-16,20:00,SAC@OKC,OKC,"Hartenstein,Isaiah",isaiah hartenstein,Out,Injury/Illness-LowBackSpasms,2026-12-16_07_15PM,2
 2026-12-16T19:15-05:00,2026-12-17T00:15+00:00,2026-12-16,21:30,LAL@MIN,LAL,"Carr,Cameron",cameron carr,Questionable,Injury/Illness-Illness,2026-12-16_07_15PM,2
+2026-12-16T19:30-05:00,2026-12-17T00:30+00:00,2026-12-16,20:30,MIL@HOU,MIL,"Kuzma,Kyle",kyle kuzma,Out,Injury/Illness-RightAdductorInjury Management,2026-12-16_07_30PM,2
+2026-12-16T19:30-05:00,2026-12-17T00:30+00:00,2026-12-16,20:30,MIL@HOU,HOU,"Sengun,Alperen",alperen sengun,Available,Injury/Illness-Illness,2026-12-16_07_30PM,2
+2026-12-16T19:45-05:00,2026-12-17T00:45+00:00,2026-12-16,21:30,LAL@MIN,LAL,"Carr,Cameron",cameron carr,Out,Injury/Illness-Illness,2026-12-16_07_45PM,2
+2026-12-16T19:45-05:00,2026-12-17T00:45+00:00,2026-12-16,21:30,LAL@MIN,LAL,"Doncic,Luka",luka doncic,Available,Injury/Illness-RightCalfContusion,2026-12-16_07_45PM,2
+2026-12-16T19:45-05:00,2026-12-17T00:45+00:00,2026-12-16,21:30,LAL@MIN,MIN,"Clark,Jaylen",jaylen clark,Available,Injury/Illness-RightHamstringStrain,2026-12-16_07_45PM,2
+2026-12-16T20:45-05:00,2026-12-17T01:45+00:00,2026-12-16,21:30,LAL@MIN,MIN,"Hyland,Bones",bones hyland,Out,Arthroscopy Injury/Illness-RightShin/Tibia Contusion,2026-12-16_08_45PM,2
