@@ -8,14 +8,14 @@
     "c": [
       0.99,
       0.9902,
-      1.0101
+      1.0102
     ],
     "phi": [
-      2.5,
-      1.091,
-      1.126
+      2.4,
+      1.092,
+      1.127
     ],
-    "pi_pts": 0.01
+    "pi_pts": 0.015
   },
   "notes": {
     "pts_coupling": {
@@ -30,16 +30,16 @@
     },
     "ast_coupling": {
       "best_exponent": 0.04,
-      "deviance_gain": 0.0003,
+      "deviance_gain": 0.00029,
       "kept": false
     },
     "pts_zero_share": {
-      "best_share": 0.01,
-      "loglik_gain": 189.8,
+      "best_share": 0.015,
+      "loglik_gain": 191.0,
       "kept": true
     }
   },
-  "fit_rows": 36216,
+  "fit_rows": 36354,
   "fitted_through": "16/12/2026",
-  "fitted_at": "17/12/2026 11:17 GMT+8"
+  "fitted_at": "17/12/2026 14:07 GMT+8"
 }

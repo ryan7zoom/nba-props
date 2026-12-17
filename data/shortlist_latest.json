@@ -1,13 +1,168 @@
 {
- "generated_utc": "2026-12-17T03:17Z",
- "generated": "17/12/2026 11:17 GMT+8",
+ "generated_utc": "2026-12-17T06:08Z",
+ "generated": "17/12/2026 14:08 GMT+8",
  "top_n": 5,
  "locked_by_manual_run": false,
- "days": [],
+ "days": [
+  {
+   "game_date": "2026-12-17",
+   "value": [
+    {
+     "game_date": "2026-12-17",
+     "team": "ATL",
+     "opp": "DEN",
+     "player": "Dyson Daniels",
+     "athlete_id": "4869342",
+     "market": "ar",
+     "line": 16.5,
+     "side": "u",
+     "book": "draftkings",
+     "price": -126,
+     "our_p": 0.5927,
+     "raw_p": 0.8073,
+     "market_p": 0.5212,
+     "dec": 1.794,
+     "edge": 0.0631,
+     "mean": 12.85,
+     "p_play": 1.0,
+     "p_appear": 0.904,
+     "tipoff_utc": "2026-12-18T02:00Z",
+     "event_id": "401910132",
+     "blend_p": 0.5927,
+     "all_lines": [
+      [
+       16.5,
+       -126,
+       -105
+      ]
+     ],
+     "list": "value",
+     "frozen": "0",
+     "locked": false,
+     "logged_utc": "2026-12-17T06:08Z",
+     "calibration": "market blend only",
+     "level": null,
+     "market_label": "A+R"
+    },
+    {
+     "game_date": "2026-12-17",
+     "team": "IND",
+     "opp": "POR",
+     "player": "Pascal Siakam",
+     "athlete_id": "3149673",
+     "market": "pts",
+     "line": 22.5,
+     "side": "u",
+     "book": "draftkings",
+     "price": -113,
+     "our_p": 0.5635,
+     "raw_p": 0.7095,
+     "market_p": 0.5148,
+     "dec": 1.885,
+     "edge": 0.0621,
+     "mean": 18.6,
+     "p_play": 1.0,
+     "p_appear": 0.904,
+     "tipoff_utc": "2026-12-18T00:00Z",
+     "event_id": "401910130",
+     "blend_p": 0.5635,
+     "all_lines": [
+      [
+       22.5,
+       -113,
+       100
+      ]
+     ],
+     "list": "value",
+     "frozen": "0",
+     "locked": false,
+     "logged_utc": "2026-12-17T06:08Z",
+     "calibration": "market blend only",
+     "level": null,
+     "market_label": "points"
+    },
+    {
+     "game_date": "2026-12-17",
+     "team": "ATL",
+     "opp": "DEN",
+     "player": "Kingston Flemings",
+     "athlete_id": "5149077",
+     "market": "pr",
+     "line": 16.5,
+     "side": "u",
+     "book": "draftkings",
+     "price": -120,
+     "our_p": 0.5793,
+     "raw_p": 0.7867,
+     "market_p": 0.5101,
+     "dec": 1.833,
+     "edge": 0.062,
+     "mean": 12.4,
+     "p_play": 1.0,
+     "p_appear": 0.904,
+     "tipoff_utc": "2026-12-18T02:00Z",
+     "event_id": "401910132",
+     "blend_p": 0.5793,
+     "all_lines": [
+      [
+       16.5,
+       -120,
+       -110
+      ]
+     ],
+     "list": "value",
+     "frozen": "0",
+     "locked": false,
+     "logged_utc": "2026-12-17T06:08Z",
+     "calibration": "market blend only",
+     "level": null,
+     "market_label": "P+R"
+    },
+    {
+     "game_date": "2026-12-17",
+     "team": "DAL",
+     "opp": "PHI",
+     "player": "Naji Marshall",
+     "athlete_id": "4278594",
+     "market": "ast",
+     "line": 3.5,
+     "side": "u",
+     "book": "fanduel",
+     "price": -118,
+     "our_p": 0.5701,
+     "raw_p": 0.7098,
+     "market_p": 0.5235,
+     "dec": 1.847,
+     "edge": 0.0532,
+     "mean": 2.67,
+     "p_play": 1.0,
+     "p_appear": 0.904,
+     "tipoff_utc": "2026-12-18T00:00Z",
+     "event_id": "401910131",
+     "blend_p": 0.5701,
+     "all_lines": [
+      [
+       3.5,
+       -118,
+       103
+      ]
+     ],
+     "list": "value",
+     "frozen": "0",
+     "locked": false,
+     "logged_utc": "2026-12-17T06:08Z",
+     "calibration": "market blend only",
+     "level": null,
+     "market_label": "assists"
+    }
+   ],
+   "safe": []
+  }
+ ],
  "calibration": {
   "mode": "market blend only",
-  "rows": 14009,
-  "fitted_at": "17/12/2026 11:17 GMT+8"
+  "rows": 14443,
+  "fitted_at": "17/12/2026 14:08 GMT+8"
  },
  "rules": {
   "min_edge": 0.03,
