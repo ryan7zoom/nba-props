@@ -1,20 +1,20 @@
 report_et,report_utc,game_date_et,game_time_et,matchup,team,player_raw,player_norm,status,reason,file,norm_v
-2026-12-17T01:00-05:00,2026-12-17T06:00+00:00,2026-12-17,19:00,DAL@PHI,PHI,"Brown,Jaylen",jaylen brown,Questionable,Injury/Illness-LeftHamstringInjury,2026-12-17_01_00AM,2
-2026-12-17T01:00-05:00,2026-12-17T06:00+00:00,2026-12-17,19:00,DAL@PHI,PHI,"Hukporti,Ariel",ariel hukporti,Out,Management Injury/Illness-RightAchillesTendon Rupture/Tear,2026-12-17_01_00AM,2
-2026-12-17T01:00-05:00,2026-12-17T06:00+00:00,2026-12-17,19:00,DAL@PHI,PHI,"PhilonJr.,Labaron",labaron philon,Questionable,Injury/Illness-Illness,2026-12-17_01_00AM,2
-2026-12-17T01:00-05:00,2026-12-17T06:00+00:00,2026-12-17,19:00,DAL@PHI,PHI,"Wade,Dean",dean wade,Questionable,Injury/Illness-LeftHamstringInjury Management,2026-12-17_01_00AM,2
-2026-12-17T01:00-05:00,2026-12-17T06:00+00:00,2026-12-17,19:00,POR@IND,POR,"Holiday,Jrue",jrue holiday,Doubtful,Injury/Illness-LeftShoulderStrain,2026-12-17_01_00AM,2
-2026-12-17T01:00-05:00,2026-12-17T06:00+00:00,2026-12-17,19:00,POR@IND,POR,"Krejci,Vit",vit krejci,Out,Injury/Illness-LeftAnkleFracture,2026-12-17_01_00AM,2
-2026-12-17T01:00-05:00,2026-12-17T06:00+00:00,2026-12-17,19:00,POR@IND,POR,"Lillard,Damian",damian lillard,Out,Injury/Illness-RightCalfInjury,2026-12-17_01_00AM,2
-2026-12-17T01:00-05:00,2026-12-17T06:00+00:00,2026-12-17,19:00,POR@IND,POR,"Sharpe,Shaedon",shaedon sharpe,Out,Management Injury/Illness-RightMeniscus Surgery,2026-12-17_01_00AM,2
-2026-12-17T01:00-05:00,2026-12-17T06:00+00:00,2026-12-17,19:00,POR@IND,POR,"Yang,Hansen",hansen yang,Out,Injury/Illness-LeftAnkleSprain,2026-12-17_01_00AM,2
-2026-12-17T01:00-05:00,2026-12-17T06:00+00:00,2026-12-17,21:00,ATL@DEN,ATL,"Castro,Rafael",rafael castro,Doubtful,GLeague-Two-Way,2026-12-17_01_00AM,2
-2026-12-17T01:00-05:00,2026-12-17T06:00+00:00,2026-12-17,21:00,ATL@DEN,ATL,"Gueye,Mouhamed",mouhamed gueye,Out,Injury/Illness-LeftFootFracture,2026-12-17_01_00AM,2
-2026-12-17T01:00-05:00,2026-12-17T06:00+00:00,2026-12-17,21:00,ATL@DEN,ATL,"Johnson,Jalen",jalen johnson,Out,Injury/Illness-LeftAnkleSprain,2026-12-17_01_00AM,2
-2026-12-17T01:00-05:00,2026-12-17T06:00+00:00,2026-12-17,21:00,ATL@DEN,ATL,"McCollum,CJ",cj mccollum,Out,Injury/Illness-LeftCalfStrain,2026-12-17_01_00AM,2
-2026-12-17T01:00-05:00,2026-12-17T06:00+00:00,2026-12-17,21:00,ATL@DEN,ATL,"Newell,Asa",asa newell,Out,Injury/Illness-LeftGreattoesurgery,2026-12-17_01_00AM,2
-2026-12-17T01:00-05:00,2026-12-17T06:00+00:00,2026-12-17,21:00,ATL@DEN,ATL,"Veesaar,Henri",henri veesaar,Out,Injury/Illness-RightACLRepair/ Surgery,2026-12-17_01_00AM,2
-2026-12-17T01:00-05:00,2026-12-17T06:00+00:00,2026-12-17,21:00,ATL@DEN,DEN,"HolmesII,DaRon",daron holmes,Out,GLeague-OnAssignment,2026-12-17_01_00AM,2
-2026-12-17T01:00-05:00,2026-12-17T06:00+00:00,2026-12-17,21:00,ATL@DEN,DEN,"Hopkins,Bryce",bryce hopkins,Out,GLeague-Two-Way,2026-12-17_01_00AM,2
-2026-12-17T01:00-05:00,2026-12-17T06:00+00:00,2026-12-17,21:00,ATL@DEN,DEN,"Jones,Spencer",spencer jones,Out,Injury/Illness-LeftThumbSprain,2026-12-17_01_00AM,2
-2026-12-17T01:00-05:00,2026-12-17T06:00+00:00,2026-12-17,21:00,ATL@DEN,DEN,"Whitmore,Cam",cam whitmore,Out,GLeague-Two-Way,2026-12-17_01_00AM,2
+2026-12-17T09:15-05:00,2026-12-17T14:15+00:00,2026-12-17,19:00,DAL@PHI,PHI,"Brown,Jaylen",jaylen brown,Questionable,Injury/Illness-LeftHamstringInjury,2026-12-17_09_15AM,2
+2026-12-17T09:15-05:00,2026-12-17T14:15+00:00,2026-12-17,19:00,DAL@PHI,PHI,"Hukporti,Ariel",ariel hukporti,Out,Management Injury/Illness-RightAchillesTendon Rupture/Tear,2026-12-17_09_15AM,2
+2026-12-17T09:15-05:00,2026-12-17T14:15+00:00,2026-12-17,19:00,DAL@PHI,PHI,"PhilonJr.,Labaron",labaron philon,Questionable,Injury/Illness-Illness,2026-12-17_09_15AM,2
+2026-12-17T09:15-05:00,2026-12-17T14:15+00:00,2026-12-17,19:00,DAL@PHI,PHI,"Wade,Dean",dean wade,Questionable,Injury/Illness-LeftHamstringInjury Management,2026-12-17_09_15AM,2
+2026-12-17T09:15-05:00,2026-12-17T14:15+00:00,2026-12-17,19:00,POR@IND,POR,"Holiday,Jrue",jrue holiday,Doubtful,Injury/Illness-LeftShoulderStrain,2026-12-17_09_15AM,2
+2026-12-17T09:15-05:00,2026-12-17T14:15+00:00,2026-12-17,19:00,POR@IND,POR,"Krejci,Vit",vit krejci,Out,Injury/Illness-LeftAnkleFracture,2026-12-17_09_15AM,2
+2026-12-17T09:15-05:00,2026-12-17T14:15+00:00,2026-12-17,19:00,POR@IND,POR,"Lillard,Damian",damian lillard,Out,Injury/Illness-RightCalfInjury,2026-12-17_09_15AM,2
+2026-12-17T09:15-05:00,2026-12-17T14:15+00:00,2026-12-17,19:00,POR@IND,POR,"Sharpe,Shaedon",shaedon sharpe,Out,Management Injury/Illness-RightMeniscus Surgery,2026-12-17_09_15AM,2
+2026-12-17T09:15-05:00,2026-12-17T14:15+00:00,2026-12-17,19:00,POR@IND,POR,"Yang,Hansen",hansen yang,Out,Injury/Illness-LeftAnkleSprain,2026-12-17_09_15AM,2
+2026-12-17T09:15-05:00,2026-12-17T14:15+00:00,2026-12-17,21:00,ATL@DEN,ATL,"Castro,Rafael",rafael castro,Doubtful,GLeague-Two-Way,2026-12-17_09_15AM,2
+2026-12-17T09:15-05:00,2026-12-17T14:15+00:00,2026-12-17,21:00,ATL@DEN,ATL,"Gueye,Mouhamed",mouhamed gueye,Out,Injury/Illness-LeftFootFracture,2026-12-17_09_15AM,2
+2026-12-17T09:15-05:00,2026-12-17T14:15+00:00,2026-12-17,21:00,ATL@DEN,ATL,"Johnson,Jalen",jalen johnson,Out,Injury/Illness-LeftAnkleSprain,2026-12-17_09_15AM,2
+2026-12-17T09:15-05:00,2026-12-17T14:15+00:00,2026-12-17,21:00,ATL@DEN,ATL,"McCollum,CJ",cj mccollum,Out,Injury/Illness-LeftCalfStrain,2026-12-17_09_15AM,2
+2026-12-17T09:15-05:00,2026-12-17T14:15+00:00,2026-12-17,21:00,ATL@DEN,ATL,"Newell,Asa",asa newell,Out,Injury/Illness-LeftGreattoesurgery,2026-12-17_09_15AM,2
+2026-12-17T09:15-05:00,2026-12-17T14:15+00:00,2026-12-17,21:00,ATL@DEN,ATL,"Veesaar,Henri",henri veesaar,Out,Injury/Illness-RightACLRepair/ Surgery,2026-12-17_09_15AM,2
+2026-12-17T09:15-05:00,2026-12-17T14:15+00:00,2026-12-17,21:00,ATL@DEN,DEN,"HolmesII,DaRon",daron holmes,Out,GLeague-OnAssignment,2026-12-17_09_15AM,2
+2026-12-17T09:15-05:00,2026-12-17T14:15+00:00,2026-12-17,21:00,ATL@DEN,DEN,"Hopkins,Bryce",bryce hopkins,Out,GLeague-Two-Way,2026-12-17_09_15AM,2
+2026-12-17T09:15-05:00,2026-12-17T14:15+00:00,2026-12-17,21:00,ATL@DEN,DEN,"Jones,Spencer",spencer jones,Out,Injury/Illness-LeftThumbSprain,2026-12-17_09_15AM,2
+2026-12-17T09:15-05:00,2026-12-17T14:15+00:00,2026-12-17,21:00,ATL@DEN,DEN,"Whitmore,Cam",cam whitmore,Out,GLeague-Two-Way,2026-12-17_09_15AM,2
