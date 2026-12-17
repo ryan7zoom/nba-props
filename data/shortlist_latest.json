@@ -1,57 +1,13 @@
 {
- "generated_utc": "2026-12-17T01:46Z",
- "generated": "17/12/2026 09:46 GMT+8",
+ "generated_utc": "2026-12-17T03:17Z",
+ "generated": "17/12/2026 11:17 GMT+8",
  "top_n": 5,
  "locked_by_manual_run": false,
- "days": [
-  {
-   "game_date": "2026-12-16",
-   "value": [
-    {
-     "game_date": "2026-12-16",
-     "team": "LAL",
-     "opp": "MIN",
-     "player": "Quentin Grimes",
-     "athlete_id": "4397014",
-     "market": "pa",
-     "line": 11.5,
-     "side": "o",
-     "book": "draftkings",
-     "price": -115,
-     "our_p": 0.5567,
-     "raw_p": 0.7792,
-     "market_p": 0.501,
-     "dec": 1.87,
-     "edge": 0.0407,
-     "mean": 17.14,
-     "p_play": 0.77,
-     "p_appear": 0.77,
-     "tipoff_utc": "2026-12-17T02:30Z",
-     "event_id": "401910129",
-     "blend_p": 0.5567,
-     "all_lines": [
-      [
-       11.5,
-       -114,
-       -115
-      ]
-     ],
-     "list": "value",
-     "frozen": "0",
-     "locked": false,
-     "logged_utc": "2026-12-17T01:46Z",
-     "calibration": "market blend only",
-     "level": null,
-     "market_label": "P+A"
-    }
-   ],
-   "safe": []
-  }
- ],
+ "days": [],
  "calibration": {
   "mode": "market blend only",
-  "rows": 13505,
-  "fitted_at": "17/12/2026 09:46 GMT+8"
+  "rows": 14009,
+  "fitted_at": "17/12/2026 11:17 GMT+8"
  },
  "rules": {
   "min_edge": 0.03,

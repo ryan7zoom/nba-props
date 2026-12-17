@@ -1,7 +1,9 @@
 {
-  "run": "17/12/2026 09:45 GMT+8",
-  "ok": true,
-  "errors": [],
+  "run": "17/12/2026 11:17 GMT+8",
+  "ok": false,
+  "errors": [
+    "no game had readable player lines (see warnings)"
+  ],
   "warnings": [
     "POR at IND: nothing for the full market list, retrying points + PRA only",
     "POR at IND: no player lines posted yet (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])",
@@ -35,24 +37,24 @@
     "SAC at NO: no player lines posted yet (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])"
   ],
   "warning_count": 30,
-  "events_listed": 114,
-  "events_upcoming": 16,
-  "games_with_lines": 1,
-  "players_with_lines": 13,
+  "events_listed": 107,
+  "events_upcoming": 15,
+  "games_with_lines": 0,
+  "players_with_lines": 0,
   "book_players_unmatched": 0,
   "unmatched_examples": [],
-  "requests_this_run": 32,
+  "requests_this_run": 31,
   "games_reused_from_cache": 0,
-  "requests_left_today": 896,
+  "requests_left_today": 832,
   "daily_limit": 1000,
-  "history_rows_added": 152,
+  "history_rows_added": 0,
   "markets_priced": {
-    "pts": 13,
-    "pra": 12,
-    "reb": 13,
-    "ast": 10,
-    "pr": 13,
-    "pa": 12,
-    "ar": 12
+    "pts": 0,
+    "pra": 0,
+    "reb": 0,
+    "ast": 0,
+    "pr": 0,
+    "pa": 0,
+    "ar": 0
   }
 }

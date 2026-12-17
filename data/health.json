@@ -1,5 +1,5 @@
 {
-  "run_utc": "2026-12-17T01:45:37+00:00",
+  "run_utc": "2026-12-17T03:16:53+00:00",
   "mode": "daily",
   "ok": true,
   "errors": [],
@@ -7,14 +7,14 @@
   "warnings": [],
   "warning_count": 0,
   "this_run": {
-    "injury_rows": 100,
+    "injury_rows": 101,
     "schedule_rows": 28,
-    "new_games": 0,
-    "new_rows": 0
+    "new_games": 7,
+    "new_rows": 182
   },
   "data": {
-    "games": 3240,
-    "player_rows": 87907,
-    "latest_game_date": "2026-12-15"
+    "games": 3247,
+    "player_rows": 88089,
+    "latest_game_date": "2026-12-16"
   }
 }
