@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-17T14:27Z",
- "generated": "17/12/2026 22:27 GMT+8",
+ "generated_utc": "2026-12-17T16:10Z",
+ "generated": "18/12/2026 00:10 GMT+8",
  "top_n": 5,
- "locked_by_manual_run": false,
+ "locked_by_manual_run": true,
  "days": [
   {
    "game_date": "2026-12-17",
@@ -18,17 +18,17 @@
      "side": "u",
      "book": "draftkings",
      "price": -126,
-     "our_p": 0.5922,
-     "raw_p": 0.8054,
+     "our_p": 0.5927,
+     "raw_p": 0.8074,
      "market_p": 0.5212,
      "dec": 1.794,
-     "edge": 0.0623,
-     "mean": 12.86,
+     "edge": 0.0632,
+     "mean": 12.89,
      "p_play": 1.0,
      "p_appear": 0.904,
      "tipoff_utc": "2026-12-18T02:00Z",
      "event_id": "401910132",
-     "blend_p": 0.5922,
+     "blend_p": 0.5927,
      "all_lines": [
       [
        16.5,
@@ -37,9 +37,9 @@
       ]
      ],
      "list": "value",
-     "frozen": "0",
-     "locked": false,
-     "logged_utc": "2026-12-17T14:27Z",
+     "frozen": "1",
+     "locked": true,
+     "logged_utc": "2026-12-17T16:10Z",
      "calibration": "market blend only",
      "level": null,
      "market_label": "A+R"
@@ -74,9 +74,9 @@
       ]
      ],
      "list": "value",
-     "frozen": "0",
-     "locked": false,
-     "logged_utc": "2026-12-17T14:27Z",
+     "frozen": "1",
+     "locked": true,
+     "logged_utc": "2026-12-17T16:10Z",
      "calibration": "market blend only",
      "level": null,
      "market_label": "points"
@@ -97,7 +97,7 @@
      "market_p": 0.5101,
      "dec": 1.833,
      "edge": 0.0615,
-     "mean": 12.34,
+     "mean": 12.33,
      "p_play": 1.0,
      "p_appear": 0.904,
      "tipoff_utc": "2026-12-18T02:00Z",
@@ -111,9 +111,9 @@
       ]
      ],
      "list": "value",
-     "frozen": "0",
-     "locked": false,
-     "logged_utc": "2026-12-17T14:27Z",
+     "frozen": "1",
+     "locked": true,
+     "logged_utc": "2026-12-17T16:10Z",
      "calibration": "market blend only",
      "level": null,
      "market_label": "P+R"
@@ -148,9 +148,9 @@
       ]
      ],
      "list": "value",
-     "frozen": "0",
-     "locked": false,
-     "logged_utc": "2026-12-17T14:27Z",
+     "frozen": "1",
+     "locked": true,
+     "logged_utc": "2026-12-17T16:10Z",
      "calibration": "market blend only",
      "level": null,
      "market_label": "assists"
@@ -162,7 +162,7 @@
  "calibration": {
   "mode": "market blend only",
   "rows": 14443,
-  "fitted_at": "17/12/2026 22:27 GMT+8"
+  "fitted_at": "18/12/2026 00:09 GMT+8"
  },
  "rules": {
   "min_edge": 0.03,

@@ -1,11 +1,11 @@
 {
-  "run": "17/12/2026 22:27 GMT+8",
+  "run": "18/12/2026 00:09 GMT+8",
   "ok": true,
   "errors": [],
   "error_count": 0,
   "warnings": [],
   "warning_count": 0,
-  "player_games": 478,
+  "player_games": 497,
   "games": 19,
   "game_dates": [
     "17/12/2026",
@@ -16,10 +16,10 @@
   "data_through": "16/12/2026",
   "fit_rows": 36354,
   "defense_applied": true,
-  "seconds": 10,
+  "seconds": 8,
   "team_expected_minutes_total": {
-    "mean": 260.8,
-    "min": 226.3,
+    "mean": 263.1,
+    "min": 236.3,
     "max": 296.3
   }
 }

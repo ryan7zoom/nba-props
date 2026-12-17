@@ -1,8 +1,8 @@
 {
- "generated": "17/12/2026 22:27 GMT+8",
- "epoch": 1797517649,
+ "generated": "18/12/2026 00:10 GMT+8",
+ "epoch": 1797523802,
  "source": "https://www.pickswise.com/nba/picks/",
- "cards_found": 2,
+ "cards_found": 3,
  "unmatched": [],
  "games": {
   "401910130": {
@@ -10,9 +10,20 @@
    "away": "POR",
    "picks": [
     {
-     "pick": "Spread - Indiana Pacers +1.5 +1.5 -102",
+     "pick": "Spread - Indiana Pacers +1.5 +1.5 -108",
      "blurb": "It is a quick turnaround for the Indiana Pacers, who host the Portland Trail Blazers less than 24 hours after their impressive win over Golden State. The win did come at a price, as Tyrese Haliburton left the game early due to an injury, but Indy has won five of six games and looks very sharp offensively. Portland has dropped four in a row; I am not ready to back them against one of the hotter teams at the moment. Indy to cover at home.",
      "url": "https://www.pickswise.com/nba/games/indiana-pacers-portland-trail-blazers-nba-2026-12-17-1900/"
+    }
+   ]
+  },
+  "401910131": {
+   "home": "PHI",
+   "away": "DAL",
+   "picks": [
+    {
+     "pick": "Under 225.5 u225.5 -106",
+     "blurb": "The Sixers' offense has come crashing back to Earth after its hot start, and until they prove they can consistently score again, it's difficult to trust them in a game with a total this high.",
+     "url": "https://www.pickswise.com/nba/games/philadelphia-76ers-dallas-mavericks-nba-2026-12-17-1900/"
     }
    ]
   },
