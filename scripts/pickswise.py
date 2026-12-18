@@ -83,8 +83,9 @@ def clean_pick(text):
     t = re.sub(r"\s+", " ", text).strip()
     book_re = re.compile(r"\s*(?:%s)$" % "|".join(re.escape(b) for b in sorted(BOOKS, key=len, reverse=True)), re.I)
     odds_re = re.compile(r"\s+(?:[ou]\d+(?:\.\d+)?|[+-]\d{3,4}|even|ev)$", re.I)   # 'o233.5', 'u233.5', '-105', '+100'
+    dup_re = re.compile(r"(\s[+-]?\d+(?:\.\d+)?)\1$")   # 'Phoenix Suns -6.5 -6.5' -> the spread written twice
     while True:
-        n = odds_re.sub("", book_re.sub("", t)).strip()
+        n = dup_re.sub(r"\1", odds_re.sub("", book_re.sub("", t))).strip()
         if n == t or not n:
             return t
         t = n
