@@ -8230,3 +8230,12 @@ report_et,report_utc,game_date_et,game_time_et,matchup,team,player_raw,player_no
 2026-12-17T18:30-05:00,2026-12-17T23:30+00:00,2026-12-17,19:00,DAL@PHI,PHI,"Wade,Dean",dean wade,Available,Injury/Illness-LeftHamstringInjury Management,2026-12-17_06_30PM,2
 2026-12-17T19:00-05:00,2026-12-18T00:00+00:00,2026-12-17,21:00,ATL@DEN,ATL,"Castro,Rafael",rafael castro,Out,GLeague-Two-Way,2026-12-17_07_00PM,2
 2026-12-17T19:00-05:00,2026-12-18T00:00+00:00,2026-12-18,20:00,PHX@MIL,MIL,"Herro,Tyler",tyler herro,Questionable,Injury/Illness-RightFootSoreness,2026-12-17_07_00PM,2
+2026-12-18T10:30-05:00,2026-12-18T15:30+00:00,2026-12-18,19:30,ORL@BKN,BKN,"Demin,Egor",egor demin,Questionable,Injury/Illness-Illness,2026-12-18_10_30AM,2
+2026-12-18T10:30-05:00,2026-12-18T15:30+00:00,2026-12-18,19:30,ORL@BKN,BKN,"Wagner,Moritz",moritz wagner,Available,Injury/Illness-LeftKneeInjury Management,2026-12-18_10_30AM,2
+2026-12-18T10:30-05:00,2026-12-18T15:30+00:00,2026-12-18,20:00,HOU@MEM,MEM,"Boozer,Cameron",cameron boozer,Out,Injury/Illness-RightMedialAnkle Sprain,2026-12-18_10_30AM,2
+2026-12-18T10:30-05:00,2026-12-18T15:30+00:00,2026-12-18,20:00,HOU@MEM,MEM,"Jackson,GG",gg jackson,Out,Injury/Illness-Left5thMetatarsal Fracture,2026-12-18_10_30AM,2
+2026-12-18T12:30-05:00,2026-12-18T17:30+00:00,2026-12-18,19:30,ORL@BKN,ORL,"CarterJr.,Wendell",wendell carter,Questionable,Injury/Illness-LeftAnkleSprain,2026-12-18_12_30PM,2
+2026-12-18T12:30-05:00,2026-12-18T17:30+00:00,2026-12-18,19:30,ORL@BKN,ORL,"Isaac,Jonathan",jonathan isaac,Out,Injury/Illness-LeftKneeInjury Management,2026-12-18_12_30PM,2
+2026-12-18T12:30-05:00,2026-12-18T17:30+00:00,2026-12-18,19:30,ORL@BKN,ORL,"Nelson,Izaiyah",izaiyah nelson,Out,Injury/Illness-LeftAnkleinjury,2026-12-18_12_30PM,2
+2026-12-18T12:30-05:00,2026-12-18T17:30+00:00,2026-12-18,20:00,HOU@MEM,MEM,"Boozer,Cameron",cameron boozer,Out,Injury/Illness-RightMedialAnkle,2026-12-18_12_30PM,2
+2026-12-18T12:30-05:00,2026-12-18T17:30+00:00,2026-12-18,20:00,HOU@MEM,MEM,"Jackson,GG",gg jackson,Out,Sprain Injury/Illness-Left5thMetatarsal Fracture,2026-12-18_12_30PM,2
