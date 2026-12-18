@@ -108,6 +108,14 @@ input[type=search]{font:inherit;font-size:16px;width:100%;padding:10px 12px;bord
 .ctx div.t.a{color:var(--blue);border-color:var(--blue)}
 .ctx div.t.h{color:var(--accent);border-color:var(--accent)}
 .ctx div.t.m{color:var(--ink)}
+.ctx details.tm{margin:8px 0}
+.ctx details.tm>summary{cursor:pointer;font-size:18px;font-weight:700;padding-bottom:3px;border-bottom:2px solid var(--line);list-style:none}
+.ctx details.tm>summary::-webkit-details-marker{display:none}
+.ctx details.tm>summary::before{content:"\25B8";display:inline-block;width:1em;color:var(--mute)}
+.ctx details.tm[open]>summary::before{content:"\25BE"}
+.ctx details.tm.a>summary{color:var(--blue);border-color:var(--blue)}
+.ctx details.tm.h>summary{color:var(--accent);border-color:var(--accent)}
+.ctx .pace{font-size:14px;font-weight:600;color:var(--mute);margin-left:4px}
 .rk{font-weight:700;padding:0 6px;border-radius:5px;white-space:nowrap}
 .rk.g{color:var(--green);background:var(--green-bg)}
 .rk.rr{color:var(--bad);background:var(--bad-bg)}
@@ -178,16 +186,18 @@ function tidy(l){return l.replace(/ \(a possession = one trip down the court\)/,
 function ctxRow(lab,rest,cls){return '<div class="r'+(cls?" "+cls:"")+'"><span class="l">'+lab+'</span><span class="v">'+rest+'</span></div>'}
 function ctxRest(r){var sn=r.split(". ");var o=sn[0];for(var i=1;i<sn.length;i++)o+='<span class="s2">'+sn[i]+'</span>';return o}
 function ctxBlock(k){if(!TC||!TC[k])return"";var c=TC[k],h='<div class="ctx">';
- ["away","home"].forEach(function(s){var t=c[s];if(!t)return;h+='<div class="t '+(s==="home"?"h":"a")+'">'+t.team+" ("+s+")</div>";
+ ["away","home"].forEach(function(s){var t=c[s];if(!t)return;var pace="",body="",tk=k+"|"+s;
   t.lines.forEach(function(l){
    var m=l.match(/^Injury list(?: \(([^)]*)\))?: (.*)$/);
-   if(m){h+=ctxRow("Injuries",injHtml(m[2])+(m[1]?'<div class="ij2">('+m[1]+')</div>':""),"w");return}
+   if(m){body+=ctxRow("Injuries",injHtml(m[2])+(m[1]?'<div class="ij2">('+m[1]+')</div>':""),"w");return}
    l=tidy(l);
    if(/^Home /.test(l)){var ps=l.split(" \u00b7 "),rs=ps.length>2?ps.pop():"";
-    h+=ctxRow("Home / road",ps.join(" \u00b7 ").replace(" (this season)",""));if(rs)h+=ctxRow("Rest",rs);return}
+    body+=ctxRow("Home / road",ps.join(" \u00b7 ").replace(" (this season)",""));if(rs)body+=ctxRow("Rest",rs);return}
    var i=l.indexOf(": "),lab="",rest=l;if(i>0&&i<26&&l.charAt(0)!=="("){lab=l.slice(0,i);rest=l.slice(i+2)}
+   if(lab==="Speed"){var pm=rest.match(/= (very slow|very fast|slow|fast|average)/);if(pm)pace=pm[1]}
    rest=rk(rest).replace(/= (very slow|very fast|slow|fast|average)/,"= <b>$1</b>");
-   h+=ctxRow(lab,ctxRest(rest),l.indexOf("Out:")>-1?"w":"")})});
+   body+=ctxRow(lab,ctxRest(rest),l.indexOf("Out:")>-1?"w":"")});
+  h+='<details class="tm '+(s==="home"?"h":"a")+'" data-tk="'+tk+'"'+(S.open[tk]?" open":"")+'><summary>'+t.team+" ("+s+")"+(pace?' <span class="pace">'+pace+'</span>':"")+'</summary>'+body+'</details>'});
  return h+matchupHtml(c.matchup)+"</div>"}
 function legCtx(l,k){if(!l.id)return"";var st=l.stat||"pts",u=SU[st]||"pts",v=function(x){return sv(st,x)},h="",g=FM&&FM[l.id],c=PC&&PC[l.id+"|"+k];
  if(g&&g.length)h+=lastChips(g,v,u,true);
@@ -258,7 +268,8 @@ function render(){
   if(q&&G.home.toLowerCase().indexOf(q)<0&&G.away.toLowerCase().indexOf(q)<0)return;n++;
   out+='<details class="gm" data-k="'+k+'"'+(S.open[k]?" open":"")+'><summary>'+G.away+' at '+G.home+(tip8(G)?' <span class="src">'+tip8(G).time+' GMT+8</span>':'')+'</summary>'+psBlock(k)+ctxBlock(k)+gameBlock(k)+'</details>'});
  el("list").innerHTML=out||'<p class="none">No games match.</p>';
- Array.prototype.forEach.call(el("list").querySelectorAll("details.gm"),function(d){d.addEventListener("toggle",function(){S.open[d.getAttribute("data-k")]=d.open})})}
+ Array.prototype.forEach.call(el("list").querySelectorAll("details.gm"),function(d){d.addEventListener("toggle",function(){S.open[d.getAttribute("data-k")]=d.open})});
+ Array.prototype.forEach.call(el("list").querySelectorAll("details.tm"),function(d){d.addEventListener("toggle",function(){S.open[d.getAttribute("data-tk")]=d.open})})}
 function fmt8(e){var d=new Date((e+8*3600)*1000);function z(n){return (n<10?"0":"")+n}return z(d.getUTCDate())+"/"+z(d.getUTCMonth()+1)+"/"+d.getUTCFullYear()+" "+z(d.getUTCHours())+":"+z(d.getUTCMinutes())}
 function fresh(){var age=(Date.now()/1000-D.epoch)/3600,b=el("fresh");
  var t="Predictions made "+fmt8(D.epoch)+" (GMT+8) · games played up to "+(D.thru?addDay(D.thru,1):"")+" (GMT+8). ";
