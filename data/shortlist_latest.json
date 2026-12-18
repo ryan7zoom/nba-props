@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-18T05:38Z",
- "generated": "18/12/2026 13:38 GMT+8",
+ "generated_utc": "2026-12-18T07:00Z",
+ "generated": "18/12/2026 15:00 GMT+8",
  "top_n": 5,
- "locked_by_manual_run": false,
+ "locked_by_manual_run": true,
  "days": [
   {
    "game_date": "2026-12-18",
@@ -37,9 +37,9 @@
       ]
      ],
      "list": "value",
-     "frozen": "0",
-     "locked": false,
-     "logged_utc": "2026-12-18T05:38Z",
+     "frozen": "1",
+     "locked": true,
+     "logged_utc": "2026-12-18T07:00Z",
      "calibration": "market blend only",
      "level": null,
      "market_label": "A+R"
@@ -74,9 +74,9 @@
       ]
      ],
      "list": "value",
-     "frozen": "0",
-     "locked": false,
-     "logged_utc": "2026-12-18T05:38Z",
+     "frozen": "1",
+     "locked": true,
+     "logged_utc": "2026-12-18T07:00Z",
      "calibration": "market blend only",
      "level": null,
      "market_label": "P+R"
@@ -92,17 +92,17 @@
      "side": "u",
      "book": "draftkings",
      "price": -107,
-     "our_p": 0.5572,
-     "raw_p": 0.7776,
+     "our_p": 0.5564,
+     "raw_p": 0.7744,
      "market_p": 0.4838,
      "dec": 1.935,
-     "edge": 0.078,
-     "mean": 8.12,
+     "edge": 0.0765,
+     "mean": 8.11,
      "p_play": 1.0,
      "p_appear": 0.904,
      "tipoff_utc": "2026-12-19T00:00Z",
      "event_id": "401910139",
-     "blend_p": 0.5572,
+     "blend_p": 0.5564,
      "all_lines": [
       [
        11.5,
@@ -111,9 +111,9 @@
       ]
      ],
      "list": "value",
-     "frozen": "0",
-     "locked": false,
-     "logged_utc": "2026-12-18T05:38Z",
+     "frozen": "1",
+     "locked": true,
+     "logged_utc": "2026-12-18T07:00Z",
      "calibration": "market blend only",
      "level": null,
      "market_label": "P+A"
@@ -129,17 +129,17 @@
      "side": "o",
      "book": "draftkings",
      "price": -123,
-     "our_p": 0.5877,
-     "raw_p": 0.802,
+     "our_p": 0.5878,
+     "raw_p": 0.8025,
      "market_p": 0.5162,
      "dec": 1.813,
-     "edge": 0.0654,
-     "mean": 15.62,
+     "edge": 0.0657,
+     "mean": 15.63,
      "p_play": 1.0,
      "p_appear": 0.904,
      "tipoff_utc": "2026-12-19T00:30Z",
      "event_id": "401910136",
-     "blend_p": 0.5877,
+     "blend_p": 0.5878,
      "all_lines": [
       [
        9.5,
@@ -148,9 +148,9 @@
       ]
      ],
      "list": "value",
-     "frozen": "0",
-     "locked": false,
-     "logged_utc": "2026-12-18T05:38Z",
+     "frozen": "1",
+     "locked": true,
+     "logged_utc": "2026-12-18T07:00Z",
      "calibration": "market blend only",
      "level": null,
      "market_label": "PRA"
@@ -166,17 +166,17 @@
      "side": "u",
      "book": "draftkings",
      "price": -112,
-     "our_p": 0.5552,
-     "raw_p": 0.687,
+     "our_p": 0.5546,
+     "raw_p": 0.6846,
      "market_p": 0.5113,
      "dec": 1.893,
-     "edge": 0.051,
+     "edge": 0.0498,
      "mean": 14.82,
      "p_play": 1.0,
      "p_appear": 0.904,
      "tipoff_utc": "2026-12-19T00:00Z",
      "event_id": "401910135",
-     "blend_p": 0.5552,
+     "blend_p": 0.5546,
      "all_lines": [
       [
        17.5,
@@ -185,9 +185,9 @@
       ]
      ],
      "list": "value",
-     "frozen": "0",
-     "locked": false,
-     "logged_utc": "2026-12-18T05:38Z",
+     "frozen": "1",
+     "locked": true,
+     "logged_utc": "2026-12-18T07:00Z",
      "calibration": "market blend only",
      "level": null,
      "market_label": "points"
@@ -199,7 +199,7 @@
  "calibration": {
   "mode": "market blend only",
   "rows": 14689,
-  "fitted_at": "18/12/2026 13:38 GMT+8"
+  "fitted_at": "18/12/2026 15:00 GMT+8"
  },
  "rules": {
   "min_edge": 0.03,

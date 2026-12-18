@@ -1,40 +1,29 @@
 {
- "generated": "18/12/2026 01:57 GMT+8",
- "epoch": 1797530228,
+ "generated": "18/12/2026 15:00 GMT+8",
+ "epoch": 1797577252,
  "source": "https://www.pickswise.com/nba/picks/",
- "cards_found": 3,
+ "cards_found": 2,
  "unmatched": [],
  "games": {
-  "401910130": {
-   "home": "IND",
-   "away": "POR",
+  "401910141": {
+   "home": "MIL",
+   "away": "PHX",
    "picks": [
     {
-     "pick": "Spread - Indiana Pacers +1.5",
-     "blurb": "It is a quick turnaround for the Indiana Pacers, who host the Portland Trail Blazers less than 24 hours after their impressive win over Golden State. The win did come at a price, as Tyrese Haliburton left the game early due to an injury, but Indy has won five of six games and looks very sharp offensively. Portland has dropped four in a row; I am not ready to back them against one of the hotter teams at the moment. Indy to cover at home.",
-     "url": "https://www.pickswise.com/nba/games/indiana-pacers-portland-trail-blazers-nba-2026-12-17-1900/"
+     "pick": "Spread - Phoenix Suns -6.5",
+     "blurb": "Phoenix has back-to-back wins where they scored 120 or more points against top five rated defenses. They will have the chance to continue their momentum against the worst rated defense in the NBA.",
+     "url": "https://www.pickswise.com/nba/games/milwaukee-bucks-phoenix-suns-nba-2026-12-18-2000/"
     }
    ]
   },
-  "401910131": {
-   "home": "PHI",
-   "away": "DAL",
+  "401910143": {
+   "home": "NO",
+   "away": "SAC",
    "picks": [
     {
-     "pick": "Under 225.5",
-     "blurb": "The Sixers' offense has come crashing back to Earth after its hot start, and until they prove they can consistently score again, it's difficult to trust them in a game with a total this high.",
-     "url": "https://www.pickswise.com/nba/games/philadelphia-76ers-dallas-mavericks-nba-2026-12-17-1900/"
-    }
-   ]
-  },
-  "401910132": {
-   "home": "DEN",
-   "away": "ATL",
-   "picks": [
-    {
-     "pick": "Over 233.5",
-     "blurb": "Denver traded away Aaron Gordon Wednesday night and will likely be without their new players for Thursday's game. This leaves the Nuggets with a thin rotation for the fast-paced Hawks team that is coming to town. Atlanta and Denver should be efficient enough on the offensive end to surpass this posted total.",
-     "url": "https://www.pickswise.com/nba/games/denver-nuggets-atlanta-hawks-nba-2026-12-17-2100/"
+     "pick": "Under 233.5",
+     "blurb": "The Kings rank as the NBA worst offense. The Pelicans have beaten Sacramento three times and have been strong defensively in all three meetings.",
+     "url": "https://www.pickswise.com/nba/games/new-orleans-pelicans-sacramento-kings-nba-2026-12-18-2000/"
     }
    ]
   }
