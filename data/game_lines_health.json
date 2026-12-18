@@ -1,9 +1,8 @@
 {
-  "run": "18/12/2026 08:27 GMT+8",
+  "run": "18/12/2026 10:22 GMT+8",
   "games_with_lines": 12,
   "warnings": [
-    "ATL at DEN: no team total lines (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys []); using game total and spread",
-    "GS at TOR: no game lines (spread/total/moneyline) in the answer (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])",
+    "GS at TOR: no team total lines (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys []); using game total and spread",
     "NY at WSH: no team total lines (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys []); using game total and spread",
     "OKC at CHA: no team total lines (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys []); using game total and spread",
     "CLE at DET: no team total lines (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys []); using game total and spread",
@@ -20,128 +19,241 @@
     "CHI at DAL: no game lines (spread/total/moneyline) in the answer (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])",
     "LAL at DEN: no game lines (spread/total/moneyline) in the answer (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])"
   ],
-  "requests": 35,
+  "requests": 33,
   "raw_totals_sample": [
     {
-      "game": "ATL at DEN",
+      "game": "GS at TOR",
+      "totals_rows [book, market line_type, outcome line_type, name, point, price]": [
+        [
+          "draftkings",
+          "main",
+          null,
+          "Over",
+          222.5,
+          -111
+        ],
+        [
+          "draftkings",
+          "main",
+          null,
+          "Under",
+          222.5,
+          -109
+        ],
+        [
+          "draftkings",
+          "alternate",
+          null,
+          "Over",
+          101.5,
+          -481
+        ],
+        [
+          "draftkings",
+          "alternate",
+          null,
+          "Under",
+          101.5,
+          344
+        ],
+        [
+          "draftkings",
+          "alternate",
+          null,
+          "Over",
+          101.5,
+          -536
+        ],
+        [
+          "draftkings",
+          "alternate",
+          null,
+          "Under",
+          101.5,
+          376
+        ],
+        [
+          "draftkings",
+          "alternate",
+          null,
+          "Over",
+          102.5,
+          -408
+        ],
+        [
+          "draftkings",
+          "alternate",
+          null,
+          "Under",
+          102.5,
+          301
+        ],
+        [
+          "draftkings",
+          "alternate",
+          null,
+          "Over",
+          102.5,
+          -448
+        ],
+        [
+          "draftkings",
+          "alternate",
+          null,
+          "Under",
+          102.5,
+          325
+        ],
+        [
+          "draftkings",
+          "alternate",
+          null,
+          "Over",
+          103.5,
+          -344
+        ],
+        [
+          "draftkings",
+          "alternate",
+          null,
+          "Under",
+          103.5,
+          259
+        ],
+        [
+          "draftkings",
+          "alternate",
+          null,
+          "Over",
+          103.5,
+          -371
+        ],
+        [
+          "draftkings",
+          "alternate",
+          null,
+          "Under",
+          103.5,
+          277
+        ]
+      ]
+    },
+    {
+      "game": "NY at WSH",
       "totals_rows [book, market line_type, outcome line_type, name, point, price]": [
         [
           "draftkings",
           "alternate",
           null,
           "Over",
-          105.5,
-          -472
+          100.5,
+          -267
         ],
         [
           "draftkings",
           "alternate",
           null,
           "Under",
-          105.5,
-          339
+          100.5,
+          207
         ],
         [
           "draftkings",
           "alternate",
           null,
           "Over",
-          106.5,
-          -399
+          101.5,
+          -227
         ],
         [
           "draftkings",
           "alternate",
           null,
           "Under",
-          106.5,
-          295
+          101.5,
+          179
         ],
         [
           "draftkings",
           "alternate",
           null,
           "Over",
-          107.5,
-          -339
+          102.5,
+          -193
         ],
         [
           "draftkings",
           "alternate",
           null,
           "Under",
-          107.5,
-          256
+          102.5,
+          154
         ],
         [
           "draftkings",
           "alternate",
           null,
           "Over",
-          108.5,
-          -289
+          103.5,
+          -542
         ],
         [
           "draftkings",
           "alternate",
           null,
           "Under",
-          108.5,
-          222
+          103.5,
+          379
         ],
         [
           "draftkings",
           "alternate",
           null,
           "Over",
-          109.5,
-          -249
+          103.5,
+          -167
         ],
         [
           "draftkings",
           "alternate",
           null,
           "Under",
-          109.5,
-          194
+          103.5,
+          134
         ],
         [
           "draftkings",
           "alternate",
           null,
           "Over",
-          109.5,
-          -487
+          104.5,
+          -458
         ],
         [
           "draftkings",
           "alternate",
           null,
           "Under",
-          109.5,
-          348
+          104.5,
+          331
         ],
         [
           "draftkings",
           "alternate",
           null,
           "Over",
-          110.5,
-          -215
+          104.5,
+          -144
         ],
         [
           "draftkings",
           "alternate",
           null,
           "Under",
-          110.5,
-          170
+          104.5,
+          116
         ]
       ]
-    },
-    {
-      "game": "GS at TOR",
-      "totals_rows [book, market line_type, outcome line_type, name, point, price]": []
     }
   ]
 }

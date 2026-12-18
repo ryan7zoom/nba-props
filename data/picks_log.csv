@@ -134,3 +134,6 @@ game_date,player,team,opp,market,line,book,price,our_p,market_p,blend_p,edge,tip
 2026-12-17,Kingston Flemings,ATL,DEN,pr,16.5,draftkings,-120,0.579,0.5101,0.579,0.0615,2026-12-18T02:00Z,1,2026-12-17T16:10Z,"[[16.5, -120, -110]]",12.33,1.0,u,value,,,market blend only,0.904
 2026-12-17,Naji Marshall,DAL,PHI,ast,3.5,fanduel,-118,0.5687,0.5235,0.5687,0.0506,2026-12-18T00:00Z,1,2026-12-17T16:10Z,"[[3.5, -118, 103]]",2.69,1.0,u,value,,,market blend only,0.904
 2026-12-17,Pascal Siakam,IND,POR,pts,22.5,draftkings,-113,0.5632,0.5148,0.5632,0.0616,2026-12-18T00:00Z,1,2026-12-17T16:10Z,"[[22.5, -113, 100]]",18.62,1.0,u,value,,,market blend only,0.904
+2026-12-18,Cedric Coward,MEM,HOU,pra,32.5,fanduel,-118,0.5579,0.5061,0.5579,0.0307,2026-12-19T01:00Z,0,2026-12-18T02:22Z,"[[32.5, -118, -112]]",27.89,1.0,u,value,,,market blend only,0.904
+2026-12-18,Dennis Schroder,CHA,OKC,pa,16.5,fanduel,-108,0.5668,0.4858,0.5668,0.0916,2026-12-19T00:00Z,0,2026-12-18T02:22Z,"[[16.5, -108, -122]]",11.22,1.0,u,value,,,market blend only,0.827
+2026-12-18,Kobe Sanders,LAC,MIA,pa,12.5,fanduel,-114,0.5688,0.5,0.5688,0.0677,2026-12-19T01:00Z,0,2026-12-18T02:22Z,"[[12.5, -114, -114]]",8.81,1.0,u,value,,,market blend only,0.637
