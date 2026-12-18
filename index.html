@@ -222,7 +222,7 @@ function h2hBlock(k){var c=TC&&TC[k];if(!c||!c.h2h||!c.h2h.length)return"";
  return '<div class="gp h2h"><div class="h2ht">Head to head</div>'+c.h2h.map(function(x){return '<div class="g5">On '+ordDay(shiftIso(x[0],1))+': '+scoreLine(x[1],x[2],x[3],x[4])+'</div>'}).join("")+'</div>'}
 function psBlock(k){var g=PS&&PS[k];if(!g||!g.picks||!g.picks.length)return"";
  return '<div class="ps"><div class="pst">Pickswise prediction today</div>'+g.picks.map(function(x){
-  return (x.pick?'<div class="psp">'+esc(x.pick)+'</div>':'')+(x.blurb?'<div class="psb">'+esc(x.blurb)+'</div>':'')}).join("")+'</div>'}
+  return (x.pick?'<div class="psp">'+esc(x.pick.replace(/(\s[+-]?\d+(?:\.\d+)?)\1$/,"$1"))+'</div>':'')+(x.blurb?'<div class="psb">'+esc(x.blurb)+'</div>':'')}).join("")+'</div>'}
 function gameBlock(k){if(!GM)return"";var G=GM[k];if(!G)return"";var b=G.builder,p=G.proj,h='<div class="bd">';
  if(b.legs.length){var O=S.fmt==="odds";h+='<div class="bdh">Safest builder, all '+b.legs.length+' legs: <b>'+(O?'model odds '+od(b.all_hit):pct(b.all_hit)+' to hit')+'</b></div>';
   b.legs.forEach(function(l,i){var nt=l.note?(l.note.indexOf("line est")===0?'<span class="est">line est.</span>':l.note):"";h+='<div class="bl"><span>'+l.label+'</span><span class="lg"><span class="mo">'+(O?'<span class="ml">model odds</span>'+od(l.p):pct(l.p))+'</span>'+bookPx(l,G)+'<span class="pw">parlay without this leg '+od(b.without_leg[i])+'</span></span>'+(nt?'<small>'+nt+'</small>':'')+legCtx(l,k)+'</div>'});}
