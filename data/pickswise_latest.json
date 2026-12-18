@@ -1,17 +1,50 @@
 {
- "generated": "18/12/2026 18:36 GMT+8",
- "epoch": 1797590216,
+ "generated": "18/12/2026 21:59 GMT+8",
+ "epoch": 1797602351,
  "source": "https://www.pickswise.com/nba/picks/",
- "cards_found": 4,
+ "cards_found": 8,
  "unmatched": [],
  "games": {
+  "401910133": {
+   "home": "CHA",
+   "away": "OKC",
+   "picks": [
+    {
+     "pick": "Moneyline - Charlotte Hornets",
+     "blurb": "Charlotte's three consecutive victories have been predicated on its defensive credentials, which present an interesting stylistic matchup against Oklahoma City. The Hornets excel at limiting opposition field goals, defending the perimeter and securing defensive rebounds. With Oklahoma City just 6-8 SU on the road, Charlotte presents a compelling upset proposition at a delectable price.",
+     "url": "https://www.pickswise.com/nba/games/charlotte-hornets-oklahoma-city-thunder-nba-2026-12-18-1900/"
+    }
+   ]
+  },
+  "401910139": {
+   "home": "TOR",
+   "away": "GS",
+   "picks": [
+    {
+     "pick": "Spread - Golden State Warriors +1.5 +1",
+     "blurb": "The injury-riddled Raptors hope to end a three-game slide when they host Stephen Curry and his Warriors. Curry missed the game in Indiana the other day, but he is expected back in the lineup as he tries to get his team back on track. Golden State has not impressed on the road this year, but the Raptors are missing their two best players. I think the value is in backing the road squad here.",
+     "url": "https://www.pickswise.com/nba/games/toronto-raptors-golden-state-warriors-nba-2026-12-18-1930/"
+    }
+   ]
+  },
+  "401910138": {
+   "home": "DET",
+   "away": "CLE",
+   "picks": [
+    {
+     "pick": "Moneyline - Detroit Pistons",
+     "blurb": "Detroit has the rougher-looking injury report for this game, but Cleveland is an inconsistent team with shaky defensive standards and an offense that becomes stagnant at times. In the last 10 games, Detroit sits 12th in NETRTG off the strength of their defense. Cleveland sits 29th in that same metric in that same span of time. Look for Detroit to defend their home court Friday evening.",
+     "url": "https://www.pickswise.com/nba/games/detroit-pistons-cleveland-cavaliers-nba-2026-12-18-1930/"
+    }
+   ]
+  },
   "401910141": {
    "home": "MIL",
    "away": "PHX",
    "picks": [
     {
-     "pick": "Spread - Phoenix Suns -6.5 -6.5",
-     "blurb": "Phoenix has back-to-back wins where they scored 120 or more points against top five rated defenses. They will have the chance to continue their momentum against the worst rated defense in the NBA.",
+     "pick": "Spread - Phoenix Suns -6.5",
+     "blurb": "Phoenix has back-to-back wins where they scored 120 or more points against top-five defenses. They will have the chance to continue their momentum against the worst-rated defense in the NBA on Friday night.",
      "url": "https://www.pickswise.com/nba/games/milwaukee-bucks-phoenix-suns-nba-2026-12-18-2000/"
     }
    ]
@@ -22,7 +55,7 @@
    "picks": [
     {
      "pick": "Under 233.5",
-     "blurb": "The Kings rank as the NBA worst offense. The Pelicans have beaten Sacramento three times and have been strong defensively in all three meetings.",
+     "blurb": "The Kings rank as the NBA worst offense. Meanwhile, the Pelicans have beaten Sacramento three times and have been strong defensively in all three meetings.",
      "url": "https://www.pickswise.com/nba/games/new-orleans-pelicans-sacramento-kings-nba-2026-12-18-2000/"
     }
    ]
@@ -44,8 +77,19 @@
    "picks": [
     {
      "pick": "Over 225.5",
-     "blurb": "Chicago's defensive shortcomings present a favorable offensive matchup for an elite San Antonio outfit. With the Spurs laying 12.5 points at home, they could generate enough offense to threaten this relatively modest total without Chicago even reaching 100 points. A more competitive encounter would also work to the Over's benefit. At plus money, the Over is the play.",
+     "blurb": "Chicago's defensive shortcomings present a favorable offensive matchup for an elite San Antonio outfit. With the Spurs laying 12.5 points at home, they could generate enough offense to threaten this relatively modest total without Chicago even reaching 100 points. A more competitive encounter would also work to the over's benefit. At plus money, the over is the play.",
      "url": "https://www.pickswise.com/nba/games/san-antonio-spurs-chicago-bulls-nba-2026-12-18-2000/"
+    }
+   ]
+  },
+  "401910142": {
+   "home": "MIN",
+   "away": "LAL",
+   "picks": [
+    {
+     "pick": "Spread - Los Angeles Lakers +2.5",
+     "blurb": "LA managed to squeeze out a win by three points against Minnesota on Wednesday thanks to an out-of-body experience by Luka Doncic, who had a 31-point first quarter. They are the healthier team right now, and at 11-3 SU on the road, they inspire confidence. The last four meetings went the Lakers' way; I'm backing them to cover on Friday as well.",
+     "url": "https://www.pickswise.com/nba/games/minnesota-timberwolves-los-angeles-lakers-nba-2026-12-18-2000/"
     }
    ]
   }
