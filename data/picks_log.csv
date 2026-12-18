@@ -134,6 +134,8 @@ game_date,player,team,opp,market,line,book,price,our_p,market_p,blend_p,edge,tip
 2026-12-17,Kingston Flemings,ATL,DEN,pr,16.5,draftkings,-120,0.579,0.5101,0.579,0.0615,2026-12-18T02:00Z,1,2026-12-17T16:10Z,"[[16.5, -120, -110]]",12.33,1.0,u,value,,,market blend only,0.904
 2026-12-17,Naji Marshall,DAL,PHI,ast,3.5,fanduel,-118,0.5687,0.5235,0.5687,0.0506,2026-12-18T00:00Z,1,2026-12-17T16:10Z,"[[3.5, -118, 103]]",2.69,1.0,u,value,,,market blend only,0.904
 2026-12-17,Pascal Siakam,IND,POR,pts,22.5,draftkings,-113,0.5632,0.5148,0.5632,0.0616,2026-12-18T00:00Z,1,2026-12-17T16:10Z,"[[22.5, -113, 100]]",18.62,1.0,u,value,,,market blend only,0.904
-2026-12-18,Cedric Coward,MEM,HOU,pra,32.5,fanduel,-118,0.5579,0.5061,0.5579,0.0307,2026-12-19T01:00Z,0,2026-12-18T02:22Z,"[[32.5, -118, -112]]",27.89,1.0,u,value,,,market blend only,0.904
-2026-12-18,Dennis Schroder,CHA,OKC,pa,16.5,fanduel,-108,0.5668,0.4858,0.5668,0.0916,2026-12-19T00:00Z,0,2026-12-18T02:22Z,"[[16.5, -108, -122]]",11.22,1.0,u,value,,,market blend only,0.827
-2026-12-18,Kobe Sanders,LAC,MIA,pa,12.5,fanduel,-114,0.5688,0.5,0.5688,0.0677,2026-12-19T01:00Z,0,2026-12-18T02:22Z,"[[12.5, -114, -114]]",8.81,1.0,u,value,,,market blend only,0.637
+2026-12-18,AJ Dybantsa,WSH,NY,pts,17.5,draftkings,-112,0.5552,0.5113,0.5552,0.051,2026-12-19T00:00Z,0,2026-12-18T05:38Z,"[[17.5, -112, -102]]",14.82,1.0,u,value,,,market blend only,0.904
+2026-12-18,Allen Graves,TOR,GS,pa,11.5,draftkings,-107,0.5572,0.4838,0.5572,0.078,2026-12-19T00:00Z,0,2026-12-18T05:38Z,"[[11.5, -107, -123]]",8.12,1.0,u,value,,,market blend only,0.904
+2026-12-18,Dennis Schroder,CHA,OKC,pr,14.5,fanduel,-114,0.5818,0.5098,0.5818,0.0922,2026-12-19T00:00Z,0,2026-12-18T05:38Z,"[[14.5, -114, -105]]",9.91,1.0,u,value,,,market blend only,0.828
+2026-12-18,Kobe Sanders,LAC,MIA,ar,5.5,draftkings,-107,0.5898,0.5133,0.5898,0.141,2026-12-19T01:00Z,0,2026-12-18T05:38Z,"[[5.5, -107, 104]]",3.43,1.0,u,value,,,market blend only,0.636
+2026-12-18,Sam Hauser,BOS,UTAH,pra,9.5,draftkings,-123,0.5877,0.5162,0.5877,0.0654,2026-12-19T00:30Z,0,2026-12-18T05:38Z,"[[9.5, -107, -123]]",15.62,1.0,o,value,,,market blend only,0.904
