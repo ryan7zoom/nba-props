@@ -1,149 +1,40 @@
 {
- "generated": "19/12/2026 01:44 GMT+8",
- "epoch": 1797615899,
+ "generated": "19/12/2026 21:20 GMT+8",
+ "epoch": 1797686443,
  "source": "https://www.pickswise.com/nba/picks/",
- "cards_found": 14,
+ "cards_found": 3,
  "unmatched": [],
  "games": {
-  "401910133": {
+  "401910145": {
    "home": "CHA",
-   "away": "OKC",
+   "away": "POR",
    "picks": [
     {
-     "pick": "Moneyline - Charlotte Hornets",
-     "blurb": "Charlotte's three consecutive victories have been predicated on its defensive credentials, which present an interesting stylistic matchup against Oklahoma City. The Hornets excel at limiting opposition field goals, defending the perimeter and securing defensive rebounds. With Oklahoma City just 6-8 SU on the road, Charlotte presents a compelling upset proposition at a delectable price.",
-     "url": "https://www.pickswise.com/nba/games/charlotte-hornets-oklahoma-city-thunder-nba-2026-12-18-1900/"
+     "pick": "Spread - Portland Trail Blazers -4.5",
+     "blurb": "Charlotte is tasked with a tough back-to-back scheduling spot while also potentially missing Brandon Miller to injury. Portland saw excellent production from Ja Morant against the Pacers in their last game, and Charlotte has no answer for stopping Morant and Deni Avdija from getting to the rim. Look for Portland to control the game and cover this small spread on the road.",
+     "url": "https://www.pickswise.com/nba/games/charlotte-hornets-portland-trail-blazers-nba-2026-12-19-1800/"
     }
    ]
   },
-  "401910135": {
-   "home": "WSH",
-   "away": "NY",
-   "picks": [
-    {
-     "pick": "Spread - New York Knicks -6.5",
-     "blurb": "Lightning rarely strikes the same spot twice, and the Wizards may need some serious magic to beat the Knicks for a second time in a month. The Knicks are trending upward while the Wizards head in the opposite direction.",
-     "url": "https://www.pickswise.com/nba/games/washington-wizards-new-york-knicks-nba-2026-12-18-1900/"
-    }
-   ]
-  },
-  "401910139": {
-   "home": "TOR",
-   "away": "GS",
-   "picks": [
-    {
-     "pick": "Spread - Golden State Warriors +1.5",
-     "blurb": "The injury-riddled Raptors hope to end a three-game slide when they host Stephen Curry and his Warriors. Curry missed the game in Indiana the other day, but he is expected back in the lineup as he tries to get his team back on track. Golden State has not impressed on the road this year, but the Raptors are missing their two best players. I think the value is in backing the road squad here.",
-     "url": "https://www.pickswise.com/nba/games/toronto-raptors-golden-state-warriors-nba-2026-12-18-1930/"
-    }
-   ]
-  },
-  "401910138": {
-   "home": "DET",
-   "away": "CLE",
-   "picks": [
-    {
-     "pick": "Moneyline - Detroit Pistons",
-     "blurb": "Detroit has the rougher-looking injury report for this game, but Cleveland is an inconsistent team with shaky defensive standards and an offense that becomes stagnant at times. In the last 10 games, Detroit sits 12th in NETRTG off the strength of their defense. Cleveland sits 29th in that same metric in that same span of time. Look for Detroit to defend their home court Friday evening.",
-     "url": "https://www.pickswise.com/nba/games/detroit-pistons-cleveland-cavaliers-nba-2026-12-18-1930/"
-    },
-    {
-     "pick": "Daniss Jenkins - Rebounds + Assists Over 8.5",
-     "blurb": "In the absence of Cade Cunningham, who will be out again tonight against the Cavs, Jenkins has shown he is capable of being a starting guard in the NBA. In the last 10 games, which Cunningham has missed, Jenkins averages a 22% usage rate, along with 16 points, 3.0 rebounds and 4.4 assists per game. During that span, he's played over 30 minutes in eight of 10 games, which likely continues tonight.",
-     "url": "https://www.pickswise.com/nba/games/detroit-pistons-cleveland-cavaliers-nba-2026-12-18-1930/"
-    }
-   ]
-  },
-  "401910136": {
-   "home": "BOS",
-   "away": "UTAH",
-   "picks": [
-    {
-     "pick": "Utah Jazz Under 104.5",
-     "blurb": "With the Jazz already struggling offensively, missing a key playmaker and facing the NBA's best defensive unit, it's difficult to see them finding enough offense to reach this number.",
-     "url": "https://www.pickswise.com/nba/games/boston-celtics-utah-jazz-nba-2026-12-18-1930/"
-    }
-   ]
-  },
-  "401910137": {
-   "home": "BKN",
-   "away": "ORL",
-   "picks": [
-    {
-     "pick": "Spread - Brooklyn Nets +4.5",
-     "blurb": "With Orlando continuing to struggle as a favorite and Brooklyn showing signs of improvement despite its recent losses, grabbing the points with the home underdog is the value side.",
-     "url": "https://www.pickswise.com/nba/games/brooklyn-nets-orlando-magic-nba-2026-12-18-1930/"
-    }
-   ]
-  },
-  "401910141": {
-   "home": "MIL",
-   "away": "PHX",
-   "picks": [
-    {
-     "pick": "Spread - Phoenix Suns -6.5",
-     "blurb": "Phoenix has back-to-back wins where they scored 120 or more points against top-five defenses. They will have the chance to continue their momentum against the worst-rated defense in the NBA on Friday night.",
-     "url": "https://www.pickswise.com/nba/games/milwaukee-bucks-phoenix-suns-nba-2026-12-18-2000/"
-    }
-   ]
-  },
-  "401910143": {
-   "home": "NO",
-   "away": "SAC",
-   "picks": [
-    {
-     "pick": "Under 233.5",
-     "blurb": "The Kings rank as the NBA worst offense. Meanwhile, the Pelicans have beaten Sacramento three times and have been strong defensively in all three meetings.",
-     "url": "https://www.pickswise.com/nba/games/new-orleans-pelicans-sacramento-kings-nba-2026-12-18-2000/"
-    },
-    {
-     "pick": "Zion Williamson - Rebounds Over 5.5",
-     "blurb": "Zion has eclipsed this number just once in this last five tries, but he's averaging over 10 rebounding chances a game during that stretch. A matchup versus the Kings on Friday night calls for a ton of pace, which means a ton of shot attempts and rebounding opportunities. Look for Williamson to clean up on the glass.",
-     "url": "https://www.pickswise.com/nba/games/new-orleans-pelicans-sacramento-kings-nba-2026-12-18-2000/"
-    }
-   ]
-  },
-  "401910134": {
-   "home": "MIA",
-   "away": "LAC",
-   "picks": [
-    {
-     "pick": "Over 228.5",
-     "blurb": "Miami's offensive efficiency and preference for playing with pace lend themselves to a high-scoring encounter against the Clippers. With the Heat laying 10.5 points at home, they're expected to dictate proceedings and could do most of the heavy lifting offensively without Los Angeles necessarily having to produce an exceptional scoring performance.",
-     "url": "https://www.pickswise.com/nba/games/miami-heat-los-angeles-clippers-nba-2026-12-18-1900/"
-    }
-   ]
-  },
-  "401910140": {
-   "home": "MEM",
-   "away": "HOU",
-   "picks": [
-    {
-     "pick": "Under 222.5",
-     "blurb": "This projects as a physical, half-court battle where every possession is contested. Unless one team catches fire from beyond the arc, this total feels a bit too high.",
-     "url": "https://www.pickswise.com/nba/games/memphis-grizzlies-houston-rockets-nba-2026-12-18-2000/"
-    }
-   ]
-  },
-  "401910144": {
-   "home": "SA",
+  "401910147": {
+   "home": "DAL",
    "away": "CHI",
    "picks": [
     {
-     "pick": "Over 225.5",
-     "blurb": "Chicago's defensive shortcomings present a favorable offensive matchup for an elite San Antonio outfit. With the Spurs laying 12.5 points at home, they could generate enough offense to threaten this relatively modest total without Chicago even reaching 100 points. A more competitive encounter would also work to the over's benefit. At plus money, the over is the play.",
-     "url": "https://www.pickswise.com/nba/games/san-antonio-spurs-chicago-bulls-nba-2026-12-18-2000/"
+     "pick": "Spread - Chicago Bulls +6.5 +5.5",
+     "blurb": "Wait a minute, the Bulls have won 4 of their last 5 games, held 4 opponents to 107 points or fewer, and are currently sitting a playoff position? Chicago's surprising resurgence could continue tonight against a Mavericks team missing Kyrie Irving, even on the second night of a back-to-back.",
+     "url": "https://www.pickswise.com/nba/games/dallas-mavericks-chicago-bulls-nba-2026-12-19-2000/"
     }
    ]
   },
-  "401910142": {
-   "home": "MIN",
+  "401910148": {
+   "home": "DEN",
    "away": "LAL",
    "picks": [
     {
-     "pick": "Spread - Los Angeles Lakers +2.5",
-     "blurb": "LA managed to squeeze out a win by three points against Minnesota on Wednesday thanks to an out-of-body experience by Luka Doncic, who had a 31-point first quarter. They are the healthier team right now, and at 11-3 SU on the road, they inspire confidence. The last four meetings went the Lakers' way; I'm backing them to cover on Friday as well.",
-     "url": "https://www.pickswise.com/nba/games/minnesota-timberwolves-los-angeles-lakers-nba-2026-12-18-2000/"
+     "pick": "Spread - Denver Nuggets -4.5 -5.5",
+     "blurb": "Less than 24 hours after their heroic win in Minnesota, the Lakers hit the road and find themselves in the Mile High City facing the Denver Nuggets. Nikola Jokic and co. aren't the most reliable of teams to bet on this season, however they have the rest advantage here and could face a Lakers team without Luka Doncic who has sat out games in this scenario. I'm leaning slightly towards the home side here.",
+     "url": "https://www.pickswise.com/nba/games/denver-nuggets-los-angeles-lakers-nba-2026-12-19-2100/"
     }
    ]
   }

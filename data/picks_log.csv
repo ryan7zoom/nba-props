@@ -139,5 +139,5 @@ game_date,player,team,opp,market,line,book,price,our_p,market_p,blend_p,edge,tip
 2026-12-18,Dennis Schroder,CHA,OKC,pr,14.5,fanduel,-114,0.5818,0.5098,0.5818,0.0922,2026-12-19T00:00Z,1,2026-12-18T07:00Z,"[[14.5, -114, -105]]",9.91,1.0,u,value,,,market blend only,0.828
 2026-12-18,Kobe Sanders,LAC,MIA,ar,5.5,draftkings,-107,0.5898,0.5133,0.5898,0.141,2026-12-19T01:00Z,1,2026-12-18T07:00Z,"[[5.5, -107, 104]]",3.43,1.0,u,value,,,market blend only,0.636
 2026-12-18,Sam Hauser,BOS,UTAH,pra,9.5,draftkings,-123,0.5878,0.5162,0.5878,0.0657,2026-12-19T00:30Z,1,2026-12-18T07:00Z,"[[9.5, -107, -123]]",15.63,1.0,o,value,,,market blend only,0.904
-2026-12-19,Dyson Daniels,ATL,ORL,reb,8.5,draftkings,-111,0.5554,0.5127,0.5554,0.0558,2026-12-20T00:00Z,0,2026-12-19T05:28Z,"[[8.5, -111, 100]]",7.1,1.0,u,value,,,market blend only,0.904
-2026-12-19,Kingston Flemings,ATL,ORL,pa,20.5,draftkings,-121,0.5739,0.5133,0.5739,0.0483,2026-12-20T00:00Z,0,2026-12-19T05:28Z,"[[19.5, -104, -128], [20.5, -121, -108]]",15.85,1.0,u,value,,,market blend only,0.904
+2026-12-19,Dyson Daniels,ATL,ORL,reb,8.5,draftkings,-111,0.5547,0.5127,0.5547,0.0544,2026-12-20T00:00Z,0,2026-12-19T13:20Z,"[[8.5, -111, 100]]",7.14,1.0,u,value,,,market blend only,0.904
+2026-12-19,Kingston Flemings,ATL,ORL,pa,20.5,draftkings,-121,0.574,0.5133,0.574,0.0484,2026-12-20T00:00Z,0,2026-12-19T13:20Z,"[[19.5, -104, -128], [20.5, -121, -108]]",15.84,1.0,u,value,,,market blend only,0.904
