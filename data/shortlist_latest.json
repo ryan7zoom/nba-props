@@ -1,13 +1,99 @@
 {
- "generated_utc": "2026-12-19T02:16Z",
- "generated": "19/12/2026 10:16 GMT+8",
+ "generated_utc": "2026-12-19T05:28Z",
+ "generated": "19/12/2026 13:28 GMT+8",
  "top_n": 5,
  "locked_by_manual_run": false,
- "days": [],
+ "days": [
+  {
+   "game_date": "2026-12-19",
+   "value": [
+    {
+     "game_date": "2026-12-19",
+     "team": "ATL",
+     "opp": "ORL",
+     "player": "Dyson Daniels",
+     "athlete_id": "4869342",
+     "market": "reb",
+     "line": 8.5,
+     "side": "u",
+     "book": "draftkings",
+     "price": -111,
+     "our_p": 0.5554,
+     "raw_p": 0.7026,
+     "market_p": 0.5127,
+     "dec": 1.901,
+     "edge": 0.0558,
+     "mean": 7.1,
+     "p_play": 1.0,
+     "p_appear": 0.904,
+     "tipoff_utc": "2026-12-20T00:00Z",
+     "event_id": "401910146",
+     "blend_p": 0.5554,
+     "all_lines": [
+      [
+       8.5,
+       -111,
+       100
+      ]
+     ],
+     "list": "value",
+     "frozen": "0",
+     "locked": false,
+     "logged_utc": "2026-12-19T05:28Z",
+     "calibration": "market blend only",
+     "level": null,
+     "market_label": "rebounds"
+    },
+    {
+     "game_date": "2026-12-19",
+     "team": "ATL",
+     "opp": "ORL",
+     "player": "Kingston Flemings",
+     "athlete_id": "5149077",
+     "market": "pa",
+     "line": 20.5,
+     "side": "u",
+     "book": "draftkings",
+     "price": -121,
+     "our_p": 0.5739,
+     "raw_p": 0.783,
+     "market_p": 0.5133,
+     "dec": 1.826,
+     "edge": 0.0483,
+     "mean": 15.85,
+     "p_play": 1.0,
+     "p_appear": 0.904,
+     "tipoff_utc": "2026-12-20T00:00Z",
+     "event_id": "401910146",
+     "blend_p": 0.5739,
+     "all_lines": [
+      [
+       19.5,
+       -104,
+       -128
+      ],
+      [
+       20.5,
+       -121,
+       -108
+      ]
+     ],
+     "list": "value",
+     "frozen": "0",
+     "locked": false,
+     "logged_utc": "2026-12-19T05:28Z",
+     "calibration": "market blend only",
+     "level": null,
+     "market_label": "P+A"
+    }
+   ],
+   "safe": []
+  }
+ ],
  "calibration": {
   "mode": "market blend only",
-  "rows": 14689,
-  "fitted_at": "19/12/2026 10:16 GMT+8"
+  "rows": 15719,
+  "fitted_at": "19/12/2026 13:28 GMT+8"
  },
  "rules": {
   "min_edge": 0.03,

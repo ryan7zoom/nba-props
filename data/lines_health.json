@@ -1,18 +1,10 @@
 {
-  "run": "19/12/2026 10:15 GMT+8",
-  "ok": false,
-  "errors": [
-    "no game had readable player lines (see warnings)"
-  ],
+  "run": "19/12/2026 13:28 GMT+8",
+  "ok": true,
+  "errors": [],
   "warnings": [
     "POR at CHA: nothing for the full market list, retrying points + PRA only",
     "POR at CHA: no player lines posted yet (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])",
-    "ORL at ATL: nothing for the full market list, retrying points + PRA only",
-    "ORL at ATL: no player lines posted yet (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])",
-    "CHI at DAL: nothing for the full market list, retrying points + PRA only",
-    "CHI at DAL: no player lines posted yet (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])",
-    "LAL at DEN: nothing for the full market list, retrying points + PRA only",
-    "LAL at DEN: no player lines posted yet (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])",
     "WSH at BKN: nothing for the full market list, retrying points + PRA only",
     "WSH at BKN: no player lines posted yet (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])",
     "HOU at TOR: nothing for the full market list, retrying points + PRA only",
@@ -34,25 +26,29 @@
     "IND at LAC: nothing for the full market list, retrying points + PRA only",
     "IND at LAC: no player lines posted yet (top keys ['away_team', 'away_team_id', 'away_team_key', 'away_team_logo_url', 'bookmakers', 'commence_time', 'home_team', 'home_team_id', 'home_team_key', 'home_team_logo_url', 'id', 'is_outright']; book keys []; market keys []; outcome keys [])"
   ],
-  "warning_count": 28,
-  "events_listed": 111,
+  "warning_count": 22,
+  "events_listed": 105,
   "events_upcoming": 14,
-  "games_with_lines": 0,
-  "players_with_lines": 0,
-  "book_players_unmatched": 0,
-  "unmatched_examples": [],
-  "requests_this_run": 29,
+  "games_with_lines": 3,
+  "players_with_lines": 26,
+  "book_players_unmatched": 3,
+  "unmatched_examples": [
+    "cam johnson",
+    "derrick jones",
+    "rui hachimura"
+  ],
+  "requests_this_run": 26,
   "games_reused_from_cache": 0,
-  "requests_left_today": 892,
+  "requests_left_today": 837,
   "daily_limit": 1000,
-  "history_rows_added": 0,
+  "history_rows_added": 277,
   "markets_priced": {
-    "pts": 0,
-    "pra": 0,
-    "reb": 0,
-    "ast": 0,
-    "pr": 0,
-    "pa": 0,
-    "ar": 0
+    "pts": 26,
+    "pra": 26,
+    "reb": 26,
+    "ast": 26,
+    "pr": 26,
+    "pa": 26,
+    "ar": 26
   }
 }
